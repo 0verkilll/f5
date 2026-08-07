@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "uara peta kei waho o te awhe (me 0-1)",
+      "calibration_failed": "i rahua te whakatikatika-QF",
+      "crop_too_large": "he nui rawa te rahi o te hua %d mo te %dx%d atahanga",
+      "decode_failed": "i rahua te wetewete i te ahua JPEG",
+      "empty_histogram": "kāore he raraunga i roto i te histogram",
+      "encoder_quality_failed": "i rahua te tautuhi i te kounga encoder",
+      "encoding_failed": "I rahua te whakawaehere JPEG",
+      "extraction_failed": "i rahua ki te tango whakarea DCT",
+      "final_quality_out_of_range": "te kounga whakamutunga i waho o te awhe (me 1-100)",
+      "invalid_beta": "kei waho te uara beta i te awhe whaimana [0, 1]",
+      "invalid_dimensions": "inenga atahanga muhu",
+      "invalid_dimensions_or_channels": "inenga muhu, hongere ranei",
+      "invalid_quality": "Ko te take kounga kei waho o te awhe whaimana [1, 100]",
+      "invalid_result": "i puta he hua nama muhu te tatauranga",
+      "matrix_k_range": "ko te matrix k kei waenganui i te 1 me te 9",
+      "negative_crop_size": "Ko te rahi o nga hua kaore e taea te kino",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "he kore te raraunga pika",
+      "nil_rgb_pixels": "Ko nga raraunga pika RGB he kore",
+      "nil_ycbcr_pixels": "Ko te raraunga pika YCbCr he kore",
+      "no_quality_factors": "karekau he take kounga e whakaratohia ana mo te whakatikatika",
+      "not_baseline_jpeg": "ehara i te JPEG turanga: Ko te tātaritanga F5 e hiahia ana kia JPEG (SOF0)",
+      "panic_in_analyze": "he hapa ohorere i puta i te wa tātari",
+      "panic_in_detect": "i puta he hapa ohorere i te wā e kitea ana",
+      "panic_recovered": "he hapa ohorere i ora ake",
+      "pixel_length_mismatch": "te roanga raraunga pika %d kaore i te rite ki te %d e tumanakohia ana mo %dx%d atahanga",
+      "quality_range": "me noho te kounga i waenga i te 1 ki te 100",
+      "stego_quality_out_of_range": "Ko te kounga stego kei waho o te awhe (me 1-100)",
+      "test_quality_out_of_range": "te kounga whakamatautau kei waho o te awhe (me 1-100)",
+      "unknown": "i puta he hapa e kore e mohiotia",
+      "validation_failed": "i rahua te whakamanatanga whakauru"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "i rahua te tono tātari purongo",
+      "convert_to_rgb_failed": "i rahua te huri ki te mokowā tae RGB",
+      "convert_to_ycbcr_failed": "i rahua te huri ki te mokowā tae YCbCr",
+      "crop_image_failed": "i rahua te tapahi i te ahua",
+      "decode_stego_image_failed": "i rahua te wetewete i te ahua stego",
+      "estimate_beta_failed": "i rahua te whakatau tata i te uara beta",
+      "estimate_cover_histogram_failed": "i rahua te whakatau tata histogram uhi",
+      "extract_cover_coefficients_failed": "i rahua ki te tango whakarea uhi",
+      "extract_stego_coefficients_failed": "i rahua ki te tango i nga whakarea stego",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "i rahua te kōpeke anō i te ahua"
+    },
+    "validation": {
+      "dimension_overflow": "puhake inenga: %dx %d ka nui ake i te uara tauoti morahi",
+      "dimension_too_large": "Ko te rahinga %s %d ka nui ake i te uara e whakaaetia ana mo te %d",
+      "image_empty": "he putua nga raraunga atahanga",
+      "image_nil": "he koha nga raraunga whakaahua",
+      "image_too_large": "te rahi o te atahanga %d ka nui ake i te rahinga e whakaaetia ana mo te %d paita",
+      "image_too_small": "kei raro iho te rahi o te ahua %d i te rahi iti rawa e hiahiatia ana o ngā paita %d",
+      "invalid_beta_value": "i puta he hua muhu te tatauranga beta (NaN, Inf ranei)",
+      "invalid_channels": "tatau hongere muhu: %d (me pai)",
+      "invalid_confidence": "i puta he hua muhu te tātaitanga māia (NaN, Inf rānei)",
+      "invalid_epsilon": "uara epsilon kore mana: %v (me mutunga kore, ā, me roto i te awhe [0, 1])",
+      "invalid_message_length": "Ko te tatauranga roa o te karere ka puta he hua muhu (kino, NaN/Inf ranei)",
+      "missing_eoi": "JPEG muhu: kei te ngaro te tohu EOI",
+      "missing_soi": "JPEG muhu: kei te ngaro te tohu SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

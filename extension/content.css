@@ -1,0 +1,297 @@
+/* F5 Scanner — in-page styles.
+ * All image outlines use outline + !important so site CSS can't override them.
+ * Panel + children are scoped under #f5sc-panel and use the dark token palette:
+ *   bg #14181f · panel #1b2330 · hover #232d3a · border #2a3340
+ *   text #e7ecf5 · muted #9aa6b6 · faint #6b7686
+ *   gold #ffd24a · gold-dim #caa636 · danger #ff7a7d · amber #ffc266 · green #7fc8a0
+ */
+
+/* ------------------------------------------------------------------ *
+ * Flagged-image outlines (the signature gold border)
+ * ------------------------------------------------------------------ */
+img.f5sc-flag {
+  outline-offset: 2px !important;
+}
+
+/* level 3 — strong: solid bright gold outline + soft gold glow */
+img.f5sc-strong {
+  outline: 3px solid #ffd24a !important;
+  box-shadow: 0 0 0 1px #ffd24a, 0 0 14px 2px rgba(255, 210, 74, 0.55) !important;
+}
+
+/* level 2 — partial: dashed gold outline */
+img.f5sc-partial {
+  outline: 3px dashed #ffd24a !important;
+}
+
+/* suspected — neural flags F5-like but no structural fingerprint confirms it.
+ * A solid AMBER outline + soft amber glow: a real on-page mark, cautionary,
+ * distinctly weaker than the gold f5sc-strong (lighter glow) and unlike the
+ * dashed f5sc-artifact. */
+img.f5sc-suspect {
+  outline: 3px solid #ffc266 !important;
+  outline-offset: 2px !important;
+  box-shadow: 0 0 0 1px #ffc266, 0 0 10px 1px rgba(255, 194, 102, 0.4) !important;
+}
+
+/* artifact — recompressed web re-save: F5 statistically unreliable. A distinct
+ * neutral/amber DASHED outline so it reads as "not a detection". */
+img.f5sc-artifact {
+  outline: 3px dashed #ffc266 !important;
+  outline-offset: 2px !important;
+  box-shadow: none !important;
+}
+
+/* P1-1: outline applied to a flagged non-<img> element (anchor / background
+ * div). Works on any element via outline; mirrors the gold flag colour. */
+.f5sc-el-flag {
+  outline: 3px solid #ffd24a !important;
+  outline-offset: 2px !important;
+}
+
+/* highlightAll coverage view — faint neutral outline on every scanned image */
+img.f5sc-seen {
+  outline: 1px solid #2a3340 !important;
+  outline-offset: 1px !important;
+}
+
+/* ------------------------------------------------------------------ *
+ * Summary panel (fixed bottom-right)
+ * ------------------------------------------------------------------ */
+#f5sc-panel {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  width: 320px;
+  max-height: 62vh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  background: #14181f;
+  color: #e7ecf5;
+  border: 1px solid #2a3340;
+  border-radius: 12px;
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.5);
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+/* Reset inherited site styles on every element we render. */
+#f5sc-panel,
+#f5sc-panel * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-align: left;
+  letter-spacing: normal;
+}
+
+/* Header */
+#f5sc-panel .f5sc-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  background: #1b2330;
+  border-bottom: 1px solid #2a3340;
+}
+#f5sc-panel .f5sc-head b {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #ffd24a;
+}
+#f5sc-panel .f5sc-x {
+  cursor: pointer;
+  opacity: 0.6;
+  padding: 0 4px;
+  font-size: 14px;
+  line-height: 1;
+  color: #9aa6b6;
+}
+#f5sc-panel .f5sc-x:hover {
+  opacity: 1;
+  color: #e7ecf5;
+}
+
+/* Sub line */
+#f5sc-panel .f5sc-sub {
+  padding: 9px 12px;
+  color: #c2cdda;
+  font-size: 12.5px;
+  border-bottom: 1px solid #2a3340;
+}
+
+/* In-flight scan state: a determinate progress bar that fills as each image is
+ * scanned, with the count + ETA above it. */
+#f5sc-panel .f5sc-progress {
+  padding: 12px;
+  border-bottom: 1px solid #2a3340;
+  background: #1b2330;
+}
+#f5sc-panel .f5sc-progress-label {
+  color: #ffd24a;
+  font-weight: 600;
+  font-size: 12.5px;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+#f5sc-panel .f5sc-bar {
+  position: relative;
+  height: 7px;
+  border-radius: 4px;
+  background: #0d1117;
+  border: 1px solid #2a3340;
+  overflow: hidden;
+}
+#f5sc-panel .f5sc-bar-fill {
+  position: relative;
+  height: 100%;
+  min-width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #caa636, #ffd24a);
+  transition: width 0.35s ease;
+  overflow: hidden;
+}
+/* Moving sheen so even a momentarily-stalled bar reads as "working". */
+#f5sc-panel .f5sc-bar-fill::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: f5sc-sheen 1.3s linear infinite;
+}
+@keyframes f5sc-sheen {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+/* Indeterminate (done == 0): a stripe sweeps across so the first image / model
+ * load never looks stuck at 0%. */
+#f5sc-panel .f5sc-bar-indeterminate .f5sc-bar-fill {
+  width: 35%;
+  animation: f5sc-indet 1.1s ease-in-out infinite;
+}
+@keyframes f5sc-indet {
+  0% { margin-left: -35%; }
+  100% { margin-left: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #f5sc-panel .f5sc-bar-fill::after { animation: none; }
+  #f5sc-panel .f5sc-bar-fill { transition: none; }
+  #f5sc-panel .f5sc-bar-indeterminate .f5sc-bar-fill {
+    animation: none;
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+/* Scrollable list */
+#f5sc-panel .f5sc-list {
+  overflow-y: auto;
+  flex: 1 1 auto;
+}
+
+/* Rows */
+#f5sc-panel .f5sc-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #1d242e;
+}
+#f5sc-panel .f5sc-row:hover {
+  background: #232d3a;
+}
+#f5sc-panel .f5sc-row img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex: none;
+  background: #0d1117;
+  border: 1px solid #2a3340;
+}
+
+/* Verdict label color by severity */
+#f5sc-panel .f5sc-row.f5sc-strong .f5sc-v {
+  color: #ff7a7d;
+}
+#f5sc-panel .f5sc-row.f5sc-partial .f5sc-v {
+  color: #ffc266;
+}
+/* Suspected rows (neural-flagged, unconfirmed) read amber with a left accent. */
+#f5sc-panel .f5sc-row.f5sc-suspect .f5sc-v {
+  color: #ffc266;
+}
+#f5sc-panel .f5sc-row.f5sc-suspect {
+  border-left: 3px solid #ffc266;
+}
+/* Artifact rows (recompressed) read muted/amber, not as a detection. */
+#f5sc-panel .f5sc-row.f5sc-artifact .f5sc-v {
+  color: #ffc266;
+}
+#f5sc-panel .f5sc-row.f5sc-artifact img {
+  border-style: dashed;
+}
+#f5sc-panel .f5sc-v {
+  font-weight: 600;
+  font-size: 13px;
+}
+#f5sc-panel .f5sc-d {
+  color: #aab6c6;
+  font-size: 11.5px;
+  margin-top: 2px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Footer actions */
+#f5sc-panel .f5sc-actions {
+  display: flex;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #1b2330;
+  border-top: 1px solid #2a3340;
+}
+#f5sc-panel .f5sc-btn {
+  flex: 1 1 0;
+  padding: 7px 10px;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+  color: #e7ecf5;
+  background: #232d3a;
+  border: 1px solid #2a3340;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.12s ease, border-color 0.12s ease;
+}
+#f5sc-panel .f5sc-btn:hover {
+  background: #2a3340;
+  border-color: #3a4658;
+}
+/* Primary button carries the gold accent. */
+#f5sc-panel .f5sc-btn-primary {
+  color: #14181f;
+  background: #ffd24a;
+  border-color: #caa636;
+}
+#f5sc-panel .f5sc-btn-primary:hover {
+  background: #ffdc68;
+  border-color: #ffd24a;
+}
+/* Disabled (mid-scan) — muted, not clickable. */
+#f5sc-panel .f5sc-btn:disabled,
+#f5sc-panel .f5sc-btn:disabled:hover {
+  opacity: 0.55;
+  cursor: default;
+  background: #232d3a;
+  border-color: #2a3340;
+  color: #9aa6b6;
+}

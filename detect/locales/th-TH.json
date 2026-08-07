@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "ค่าเบต้าอยู่นอกช่วงที่กำหนด (ต้องอยู่ในช่วง 0-1)",
+      "calibration_failed": "การสอบเทียบ multi-QF ล้มเหลว",
+      "crop_too_large": "ขนาดครอบตัด %d ใหญ่เกินไปสำหรับภาพ %dx%d",
+      "decode_failed": "ไม่สามารถถอดรหัสภาพ JPEG ได้",
+      "empty_histogram": "ฮิสโตแกรมไม่มีข้อมูล",
+      "encoder_quality_failed": "ไม่สามารถตั้งค่าคุณภาพของตัวเข้ารหัสได้",
+      "encoding_failed": "การเข้ารหัส JPEG ล้มเหลว",
+      "extraction_failed": "ไม่สามารถดึงค่าสัมประสิทธิ์ DCT ได้",
+      "final_quality_out_of_range": "คุณภาพสุดท้ายอยู่นอกช่วง (ต้องอยู่ในช่วง 1-100)",
+      "invalid_beta": "ค่าเบต้าอยู่นอกช่วงที่ถูกต้อง [0, 1]",
+      "invalid_dimensions": "ขนาดภาพไม่ถูกต้อง",
+      "invalid_dimensions_or_channels": "มิติหรือช่องสัญญาณไม่ถูกต้อง",
+      "invalid_quality": "ค่าคุณภาพอยู่นอกช่วงที่ถูกต้อง [1, 100]",
+      "invalid_result": "การคำนวณให้ผลลัพธ์ตัวเลขที่ไม่ถูกต้อง",
+      "matrix_k_range": "ค่าเมทริกซ์ k ต้องอยู่ระหว่าง 1 ถึง 9",
+      "negative_crop_size": "ขนาดของพืชผลไม่สามารถเป็นค่าลบได้",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "ข้อมูลพิกเซลเป็นค่าว่าง",
+      "nil_rgb_pixels": "ข้อมูลพิกเซล RGB เป็นค่าว่าง",
+      "nil_ycbcr_pixels": "ข้อมูลพิกเซล YCbCr เป็นค่าว่าง",
+      "no_quality_factors": "ไม่มีการระบุปัจจัยคุณภาพสำหรับการสอบเทียบ",
+      "not_baseline_jpeg": "ไม่ใช่ไฟล์ JPEG พื้นฐาน: การวิเคราะห์สเตกาโนกราฟี F5 ต้องการไฟล์ JPEG พื้นฐาน (SOF0)",
+      "panic_in_analyze": "เกิดข้อผิดพลาดที่ไม่คาดคิดระหว่างการวิเคราะห์",
+      "panic_in_detect": "เกิดข้อผิดพลาดที่ไม่คาดคิดระหว่างการตรวจจับ",
+      "panic_recovered": "แก้ไขข้อผิดพลาดที่ไม่คาดคิดได้แล้ว",
+      "pixel_length_mismatch": "ความยาวข้อมูลพิกเซล %d ไม่ตรงกับค่าที่คาดไว้ %d สำหรับภาพ %dx%d",
+      "quality_range": "คุณภาพต้องอยู่ระหว่าง 1 ถึง 100",
+      "stego_quality_out_of_range": "คุณภาพสเตโกอยู่นอกช่วงที่กำหนด (ต้องเป็น 1-100)",
+      "test_quality_out_of_range": "คุณภาพการทดสอบอยู่นอกช่วงที่กำหนด (ต้องอยู่ในช่วง 1-100)",
+      "unknown": "เกิดข้อผิดพลาดที่ไม่ทราบสาเหตุ",
+      "validation_failed": "การตรวจสอบความถูกต้องของข้อมูลป้อนเข้าล้มเหลว"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "ไม่สามารถใช้ฟิลเตอร์เบลอได้",
+      "convert_to_rgb_failed": "ไม่สามารถแปลงเป็นพื้นที่สี RGB ได้",
+      "convert_to_ycbcr_failed": "ไม่สามารถแปลงเป็นพื้นที่สี YCbCr ได้",
+      "crop_image_failed": "ไม่สามารถครอบตัดภาพได้",
+      "decode_stego_image_failed": "ไม่สามารถถอดรหัสภาพสเตโกได้",
+      "estimate_beta_failed": "ไม่สามารถประมาณค่าเบต้าได้",
+      "estimate_cover_histogram_failed": "ไม่สามารถประมาณฮิสโตแกรมการครอบคลุมได้",
+      "extract_cover_coefficients_failed": "ไม่สามารถดึงค่าสัมประสิทธิ์การปกคลุมได้",
+      "extract_stego_coefficients_failed": "ไม่สามารถดึงค่าสัมประสิทธิ์สเตโกได้",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "ไม่สามารถบีบอัดรูปภาพใหม่ได้"
+    },
+    "validation": {
+      "dimension_overflow": "มิติเกินขีดจำกัด: %dx %d จะเกินค่าจำนวนเต็มสูงสุด",
+      "dimension_too_large": "มิติ %s %d เกินค่าสูงสุดที่อนุญาตคือ %d",
+      "image_empty": "ข้อมูลรูปภาพว่างเปล่า",
+      "image_nil": "ข้อมูลรูปภาพเป็นค่าว่าง",
+      "image_too_large": "ขนาดภาพ %d เกินขนาดสูงสุดที่อนุญาต %d ไบต์",
+      "image_too_small": "ขนาดภาพ %d เล็กกว่าขนาดขั้นต่ำที่ต้องการ %d ไบต์",
+      "invalid_beta_value": "การคำนวณค่าเบต้าให้ผลลัพธ์ที่ไม่ถูกต้อง (NaN หรือ Inf)",
+      "invalid_channels": "จำนวนช่องสัญญาณไม่ถูกต้อง: %d (ต้องเป็นค่าบวก)",
+      "invalid_confidence": "การคำนวณความเชื่อมั่นให้ผลลัพธ์ที่ไม่ถูกต้อง (NaN หรือ Inf)",
+      "invalid_epsilon": "ค่าเอปซิลอนไม่ถูกต้อง: %v (ต้องเป็นค่าจำกัดและอยู่ในช่วง [0, 1])",
+      "invalid_message_length": "การคำนวณความยาวข้อความให้ผลลัพธ์ที่ไม่ถูกต้อง (ค่าลบ หรือ NaN/Inf)",
+      "missing_eoi": "ไฟล์ JPEG ไม่ถูกต้อง: ขาดเครื่องหมาย EOI",
+      "missing_soi": "ไฟล์ JPEG ไม่ถูกต้อง: ขาดเครื่องหมาย SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

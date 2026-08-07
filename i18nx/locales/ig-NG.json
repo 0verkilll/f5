@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "mkpa %d bits, ikike kachasị na k=1 bụ %d bits",
+      "empty_coefficients": "Iberibe ọnụọgụgụ enweghị ike ịbụ ihe efu",
+      "empty_password": "paswọọdụ enweghị ike ịbụ ihe efu",
+      "header_embed_failed": "enweghị ike itinye isi ozi: %v",
+      "insufficient_capacity": "ozi buru oke ibu maka ikike ọnụọgụgụ dị",
+      "insufficient_coefficients": "enweghị oke ọnụọgụgụ n&#39;oge itinye ihe: mkpa %d, nwetara %d",
+      "insufficient_header_coefficients": "enweghị oke ọnụọgụ ndị a na-eji eme ihe maka itinye isi okwu: achọrọ obere 32, achọtara naanị obere %d ndị a na-eji eme ihe",
+      "invalid_code_word": "okwu koodu enweghị ike ịbụ ihe efu",
+      "invalid_coefficient_range": "uru ọnụọgụgụ anaghị adị irè (-2048 ruo 2047)",
+      "invalid_force_k": "ForceK adịghị mma: ga-abụrịrị 0 (akpaaka) ma ọ bụ 1-8",
+      "invalid_k_parameter": "paramita k ga-adị n&#39;etiti 1 na 8",
+      "matrix_encode_failed": "Ntinye matrix agaghị arụ ọrụ maka okwu koodu: %v",
+      "message_embed_failed": "enweghị ike itinye ozi: %v",
+      "message_too_large": "Nha ozi gafere oke akwadoro (byte 8,388,607)",
+      "nil_random_source": "isi mmalite enweghị usoro enweghị usoro: jiri InitializePRNG(paswọọdụ) ma ọ bụ nye RandomSource nke a na-amịpụta mkpụrụ mbụ",
+      "permutation_failed": "enweghị ike ịmepụta mgbanwe nke coefficient: %v"
+    },
+    "log": {
+      "capacity_calculated": "A gbakọọ ikike ọnụọgụgụ",
+      "coefficient_modified": "Mgbanwe nke ọnụọgụgụ",
+      "embed_complete": "Emechaala itinye F5",
+      "embed_start": "Ịmalite itinye F5",
+      "header_embedded": "Etinyere isi ozi",
+      "k_selected": "Ahọpụtara paramita k kacha mma",
+      "permutation_generated": "Mgbanwe ọnụọgụgụ nke e mepụtara",
+      "shrinkage_detected": "Achọpụtara mbelata, tinyegharịa obere ihe"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "nhazi ọnụọgụgụ tọgbọ chakoo",
+      "empty_password": "paswọọdụ enweghị ike ịbụ ihe efu",
+      "file_size_exceeds_max": "Nha faịlụ %d gafere oke nha akwadoro %d",
+      "incomplete_extraction": "Mwepụta ezughị ezu: naanị %d nke %d bytes ewepụtara",
+      "insufficient_coefficients": "enweghị oke ọnụọgụgụ ndị a na-eji eme ihe maka mwepụta: mkpa %d, nwetara %d",
+      "invalid_coefficient_range": "Uru ọnụọgụgụ %d na index %d anọghị n&#39;ókè dị irè (-2048 ruo 2047)",
+      "invalid_file_size": "Nha faịlụ na-adịghị mma %d na isi okwu (ọ ga-abụrịrị nke ziri ezi ma &lt;= %d)",
+      "invalid_k_parameter": "k paramita %d n&#39;èzí oke dị irè [1, 8]",
+      "permutation_failed": "enweghị ike ịmepụta mgbanwe nke coefficient: %v"
+    }
+  }
+}

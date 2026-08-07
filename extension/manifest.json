@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "F5 Scanner",
+  "version": "0.2.0",
+  "description": "Scans page JPEGs for the f5.jar / PixelKnot steganography fingerprint as you browse — on-device, no image leaves your browser.",
+  "permissions": ["offscreen", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "sw.js" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["settings.js", "imagefinder.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "F5 Scanner" },
+  "options_ui": { "page": "options.html", "open_in_tab": true },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

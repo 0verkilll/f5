@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "beta chani hawa (0-1 kanan tiyan) .",
+      "calibration_failed": "achka QF calibración mana atisqachu",
+      "crop_too_large": "tarpuypa sayaynin %d ancha hatunmi %dx%d siq\u0026#39;ipaq",
+      "decode_failed": "JPEG siq\u0026#39;ita mana descodificayta atirqanchu",
+      "empty_histogram": "histograma nisqapiqa manam ima willakuypas kanchu",
+      "encoder_quality_failed": "mana codificadorpa allin kayninta churayta atirqanchu",
+      "encoding_failed": "JPEG codificación mana atikunchu",
+      "extraction_failed": "mana coeficientes DCT nisqakunata hurquyta atirqakuchu",
+      "final_quality_out_of_range": "qhipa kaq calidad mana llimp\u0026#39;iyuq (1-100 kanan tiyan) .",
+      "invalid_beta": "beta chaniqa mana allinchu [0, 1].",
+      "invalid_dimensions": "mana allin siq’i dimensiones",
+      "invalid_dimensions_or_channels": "mana allin dimensiones utaq canales nisqakuna",
+      "invalid_quality": "factor de calidad mana validochu kachkan [1, 100].",
+      "invalid_result": "yupayqa mana allin yupayniyuq ruwaytam paqarichirqa",
+      "matrix_k_range": "matriz k nisqa 1manta 9kama kanan",
+      "negative_crop_size": "tarpuypa sayayninqa manam mana allinchu kanman",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "pixel nisqamanta willakuykunaqa nil nisqa",
+      "nil_rgb_pixels": "RGB pixel nisqa willaykunaqa nil nisqa",
+      "nil_ycbcr_pixels": "YCbCr pixel nisqa willaykunaqa nil nisqa",
+      "no_quality_factors": "mana factores de calidad nisqakuna qusqachu calibración nisqapaq",
+      "not_baseline_jpeg": "mana JPEG base kaqmantachu: F5 esteganalisis JPEG base kaqmanta (SOF0) munan .",
+      "panic_in_analyze": "t’aqwiypi mana suyasqa pantaymi karqan",
+      "panic_in_detect": "mana suyasqa pantaymi tarikurqa tariypi",
+      "panic_recovered": "mana suyasqa pantaymi kutichisqa karqan",
+      "pixel_length_mismatch": "pixel willaypa sayaynin %d mana %dx%d siq\u0026#39;ipaq suyasqa %d kaqwan tupanchu",
+      "quality_range": "calidad nisqa 1manta 100kama kanan",
+      "stego_quality_out_of_range": "stego calidad hawapi (1-100 kanan tiyan) .",
+      "test_quality_out_of_range": "prueba calidad hawapi (1-100 kanan tiyan) .",
+      "unknown": "mana riqsisqa pantaymi rikurirqa",
+      "validation_failed": "yaykusqa chiqapchayqa manam atirqanchu"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "mana filtro de desenfoque nisqa churayta atisqachu",
+      "convert_to_rgb_failed": "mana RGB llimp\u0026#39;i espacioman tikrayta atirqanchu",
+      "convert_to_ycbcr_failed": "mana YCbCr llimp\u0026#39;i espacioman tikrayta atirqanchu",
+      "crop_image_failed": "mana atirqanchu siq\u0026#39;ita kuchuyta",
+      "decode_stego_image_failed": "mana stego siq\u0026#39;ita descodificayta atirqanchu",
+      "estimate_beta_failed": "mana beta chanin yupayta atisqachu",
+      "estimate_cover_histogram_failed": "mana histograma de tapa nisqa chaninchayta atirqachu",
+      "extract_cover_coefficients_failed": "mana coeficientes de tapa nisqakunata hurquyta atirqachu",
+      "extract_stego_coefficients_failed": "mana coeficientes stego nisqakunata hurquyta atirqakuchu",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "mana atirqanchu siq\u0026#39;ita wakmanta ñit\u0026#39;iyta"
+    },
+    "validation": {
+      "dimension_overflow": "dimensionpa hunt\u0026#39;aynin: %dx %d aswan hatun hunt\u0026#39;asqa yupay chaninmanta aswan hatun kanman",
+      "dimension_too_large": "%s dimension %d %d kaqmanta aswan saqisqa chaninmanta aswan hatun",
+      "image_empty": "siq’imanta willakuykunaqa ch’usaqmi",
+      "image_nil": "siq’imanta willakuykunaqa mana imayuqmi",
+      "image_too_large": "siq\u0026#39;i sayaynin %d %d bytekuna aswan saqisqa sayayninmanta aswan hatun",
+      "image_too_small": "siq\u0026#39;i sayaynin %d %d byte nisqamanta aswan pisi mañasqa sayayninmanta uraypi kachkan",
+      "invalid_beta_value": "beta yupayqa mana allin ruwaytam ruwarqa (NaN utaq Inf) .",
+      "invalid_channels": "mana allin kanal yupay: %d (allin kanan tiyan) .",
+      "invalid_confidence": "confianza yupayqa mana allin ruwaytam ruwarqa (NaN utaq Inf) .",
+      "invalid_epsilon": "mana allin epsilon chani: %v (tukusqa kanan tiyan chaymanta [0, 1] rangopi kanan tiyan)",
+      "invalid_message_length": "willakuypa sayaynin yupayqa mana allin ruwaytam ruruchirqa (negativo utaq NaN/Inf) .",
+      "missing_eoi": "mana allin JPEG: EOI markaq faltan",
+      "missing_soi": "mana allin JPEG: SOI markaq faltan",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

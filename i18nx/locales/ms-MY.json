@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "memerlukan %d bit, kapasiti maksimum pada k=1 ialah %d bit",
+      "empty_coefficients": "keping pekali tidak boleh kosong",
+      "empty_password": "kata laluan tidak boleh kosong",
+      "header_embed_failed": "gagal membenamkan pengepala mesej: %v",
+      "insufficient_capacity": "mesej terlalu besar untuk kapasiti pekali yang tersedia",
+      "insufficient_coefficients": "pekali tidak mencukupi semasa pembenaman: perlu %d, dapat %d",
+      "insufficient_header_coefficients": "pekali boleh guna yang tidak mencukupi untuk pembenaman pengepala: memerlukan 32 bit, hanya %d pekali boleh guna yang ditemui",
+      "invalid_code_word": "perkataan kod tidak boleh kosong",
+      "invalid_coefficient_range": "nilai pekali di luar julat yang sah (-2048 hingga 2047)",
+      "invalid_force_k": "ForceK tidak sah: mestilah 0 (auto) atau 1-8",
+      "invalid_k_parameter": "parameter k mestilah antara 1 dan 8",
+      "matrix_encode_failed": "Pengekodan matriks gagal untuk perkataan kod: %v",
+      "message_embed_failed": "gagal membenamkan mesej: %v",
+      "message_too_large": "saiz mesej melebihi maksimum yang dibenarkan (8,388,607 bait)",
+      "nil_random_source": "sumber rawak tidak boleh sifar: gunakan InitializePRNG(kata laluan) atau sediakan RandomSource yang telah diprioritaskan",
+      "permutation_failed": "gagal menjana pekali permutasi: %v"
+    },
+    "log": {
+      "capacity_calculated": "Kapasiti pekali dikira",
+      "coefficient_modified": "Pekali diubah suai",
+      "embed_complete": "Penyematan F5 selesai",
+      "embed_start": "Memulakan penyematan F5",
+      "header_embedded": "Pengepala mesej terbenam",
+      "k_selected": "Parameter k optimum dipilih",
+      "permutation_generated": "Permutasi pekali yang dijana",
+      "shrinkage_detected": "Pengecutan dikesan, bit terbenam semula"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "tatasusunan pekali kosong",
+      "empty_password": "kata laluan tidak boleh kosong",
+      "file_size_exceeds_max": "Saiz fail %d melebihi saiz maksimum yang dibenarkan %d",
+      "incomplete_extraction": "pengekstrakan tidak lengkap: hanya %d daripada %d bait diekstrak",
+      "insufficient_coefficients": "pekali boleh guna yang tidak mencukupi untuk pengekstrakan: perlu %d, dapat %d",
+      "invalid_coefficient_range": "Nilai pekali %d pada indeks %d berada di luar julat yang sah (-2048 hingga 2047)",
+      "invalid_file_size": "Saiz fail %d dalam pengepala tidak sah (mesti positif dan &lt;= %d)",
+      "invalid_k_parameter": "parameter k %d di luar julat yang sah [1, 8]",
+      "permutation_failed": "gagal menjana pekali permutasi: %v"
+    }
+  }
+}

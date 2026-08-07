@@ -1,0 +1,752 @@
+/* F5 Scanner — gallery page styles.
+ *
+ * Standalone extension page (gallery.html?tab=<tabId>). Unlike content.css this
+ * is NOT injected into a host page, so there are no !important / scoping rules to
+ * fight site CSS — it owns the whole document.
+ *
+ * Dark token palette (kept in sync with popup / content / options):
+ *   bg #14181f · panel #1b2330 · hover #232d3a · border #2a3340
+ *   text #e7ecf5 · secondary #c2cdda · muted/de-emphasized #aab6c6
+ *   gold #ffd24a · gold-dim #caa636 · danger/strong #ff7a7d
+ *   partial/amber #ffc266 · green #7fc8a0
+ *
+ * Readability: body/label text never dimmer than --muted (#aab6c6, ~4.5:1 on
+ * panel). Secondary values use --secondary; primary values use --text.
+ */
+
+:root {
+  --bg: #14181f;
+  --panel: #1b2330;
+  --hover: #232d3a;
+  --border: #2a3340;
+  --border-strong: #3a4658;
+  --text: #e7ecf5;
+  --secondary: #c2cdda;
+  --muted: #aab6c6;
+  --faint: #aab6c6;
+  --gold: #ffd24a;
+  --gold-dim: #caa636;
+  --strong: #ff7a7d;
+  --partial: #ffc266;
+  --green: #7fc8a0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--gold);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* ------------------------------------------------------------------ *
+ * Header
+ * ------------------------------------------------------------------ */
+.gx-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 14px 20px;
+  background: linear-gradient(180deg, #161b23 0%, #14181f 100%);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.35);
+}
+
+.gx-title-row {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.gx-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.gx-title .gx-brand {
+  color: var(--gold);
+}
+.gx-page-url {
+  font-size: 12.5px;
+  color: var(--secondary);
+  max-width: 60vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.gx-ts {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Summary count chips */
+.gx-chips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.gx-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 12.5px;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+}
+.gx-chip b {
+  font-weight: 700;
+  color: var(--text);
+}
+.gx-chip .gx-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--muted);
+  flex: none;
+}
+.gx-chip.strong .gx-dot {
+  background: var(--gold);
+}
+.gx-chip.strong b {
+  color: var(--gold);
+}
+.gx-chip.partial .gx-dot {
+  background: var(--partial);
+}
+.gx-chip.partial b {
+  color: var(--partial);
+}
+.gx-chip.clean .gx-dot {
+  background: var(--green);
+}
+.gx-chip.clean b {
+  color: var(--green);
+}
+.gx-chip.unreachable .gx-dot {
+  background: var(--faint);
+}
+/* Neural chips: F5 detected (gold, authoritative) and Recompressed (muted). */
+.gx-chip.f5detected .gx-dot {
+  background: var(--gold);
+}
+.gx-chip.f5detected b {
+  color: var(--gold);
+}
+.gx-chip.f5detected {
+  border-color: var(--gold-dim);
+}
+/* Suspected chip — amber, ranks just below F5 detected. */
+.gx-chip.suspected .gx-dot {
+  background: var(--partial);
+}
+.gx-chip.suspected b {
+  color: var(--partial);
+}
+.gx-chip.suspected {
+  border-color: var(--partial);
+}
+.gx-chip.artifact .gx-dot {
+  background: var(--partial);
+}
+.gx-chip.artifact b {
+  color: var(--partial);
+}
+
+/* ------------------------------------------------------------------ *
+ * Filter / sort toolbar
+ * ------------------------------------------------------------------ */
+.gx-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 12px 20px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 9;
+}
+
+.gx-filters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.gx-filter {
+  padding: 7px 13px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--secondary);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+  transition: background 0.12s ease, color 0.12s ease, border-color 0.12s ease;
+}
+.gx-filter:hover {
+  background: var(--hover);
+  color: var(--text);
+  border-color: var(--border-strong);
+}
+.gx-filter.active {
+  color: var(--bg);
+  background: var(--gold);
+  border-color: var(--gold-dim);
+  font-weight: 700;
+}
+.gx-filter.active:hover {
+  background: #ffdc68;
+  color: var(--bg);
+}
+.gx-filter:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.gx-filter .gx-count {
+  opacity: 0.85;
+  font-weight: 700;
+  margin-left: 5px;
+}
+
+.gx-spacer {
+  flex: 1 1 auto;
+}
+
+.gx-search {
+  padding: 7px 11px;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  min-width: 180px;
+}
+.gx-search::placeholder {
+  color: var(--muted);
+}
+.gx-search:hover {
+  border-color: var(--border-strong);
+}
+.gx-search:focus {
+  outline: none;
+  border-color: var(--gold-dim);
+  box-shadow: 0 0 0 2px rgba(255, 210, 74, 0.25);
+}
+
+.gx-sort {
+  padding: 7px 11px;
+  font: inherit;
+  font-size: 12.5px;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.gx-sort:hover {
+  border-color: var(--border-strong);
+}
+.gx-sort:focus {
+  outline: none;
+  border-color: var(--gold-dim);
+  box-shadow: 0 0 0 2px rgba(255, 210, 74, 0.25);
+}
+
+/* ------------------------------------------------------------------ *
+ * Thumbnail grid
+ * ------------------------------------------------------------------ */
+.gx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 14px;
+  padding: 18px 20px 60px;
+}
+
+.gx-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.1s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+}
+.gx-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+.gx-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Flagged accents — the signature gold border/glow. */
+.gx-card.flag-strong {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 1px var(--gold), 0 0 16px 1px rgba(255, 210, 74, 0.4);
+}
+.gx-card.flag-strong:hover {
+  box-shadow: 0 0 0 1px var(--gold), 0 0 22px 3px rgba(255, 210, 74, 0.55);
+}
+.gx-card.flag-partial {
+  border-style: dashed;
+  border-color: var(--gold);
+}
+/* Neural SUSPECTED — solid amber border + soft amber glow. A positive but
+ * UNCONFIRMED signal: weaker than gold flag-strong, distinct from dashed. */
+.gx-card.flag-suspect {
+  border-color: var(--partial);
+  box-shadow: 0 0 0 1px var(--partial), 0 0 12px 1px rgba(255, 194, 102, 0.32);
+}
+.gx-card.flag-suspect:hover {
+  box-shadow: 0 0 0 1px var(--partial), 0 0 18px 2px rgba(255, 194, 102, 0.45);
+}
+/* Neural ARTIFACT (recompressed) — dashed muted/amber, NOT a detection. */
+.gx-card.flag-artifact {
+  border-style: dashed;
+  border-color: var(--partial);
+  box-shadow: none;
+}
+.gx-card.flag-artifact:hover {
+  border-color: var(--partial);
+}
+
+/* Fixed-aspect thumbnail box with dark placeholder bg. */
+.gx-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: #0d1117;
+  display: block;
+  overflow: hidden;
+}
+.gx-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* Shown when the thumbnail image fails to load. */
+.gx-thumb .gx-broken {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 11.5px;
+  text-align: center;
+  padding: 8px;
+}
+
+/* Corner verdict badge */
+.gx-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  padding: 3px 9px;
+  font-size: 11.5px;
+  font-weight: 700;
+  border-radius: 999px;
+  background: rgba(13, 17, 23, 0.92);
+  border: 1px solid var(--border);
+  color: var(--secondary);
+  backdrop-filter: blur(2px);
+  letter-spacing: 0.01em;
+}
+.gx-badge.v-strong {
+  color: var(--bg);
+  background: var(--gold);
+  border-color: var(--gold-dim);
+}
+.gx-badge.v-partial {
+  color: var(--partial);
+  border-color: var(--partial);
+  background: rgba(20, 24, 31, 0.9);
+}
+.gx-badge.v-clean {
+  color: var(--green);
+  border-color: rgba(127, 200, 160, 0.5);
+}
+.gx-badge.v-muted {
+  color: var(--faint);
+}
+/* Neural "suspected" badge — solid amber, reads as a real (if unconfirmed) flag. */
+.gx-badge.gx-badge-suspect {
+  color: var(--bg);
+  background: var(--partial);
+  border-color: var(--partial);
+}
+/* Neural "recompressed" badge — muted/amber, dashed, reads as not-a-detection. */
+.gx-badge.gx-badge-artifact {
+  color: var(--partial);
+  border: 1px dashed var(--partial);
+  background: rgba(20, 24, 31, 0.9);
+}
+
+/* Card meta footer */
+.gx-meta {
+  padding: 10px 12px 12px;
+}
+.gx-meta .gx-dims {
+  font-size: 13px;
+  color: var(--text);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.gx-meta .gx-detail {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--secondary);
+  margin-top: 4px;
+  word-break: break-word;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ------------------------------------------------------------------ *
+ * Empty state
+ * ------------------------------------------------------------------ */
+.gx-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--secondary);
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.gx-empty .gx-empty-icon {
+  font-size: 40px;
+  opacity: 0.6;
+}
+.gx-empty h2 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--text);
+}
+.gx-empty p {
+  margin: 0;
+  max-width: 420px;
+  line-height: 1.6;
+}
+
+/* ------------------------------------------------------------------ *
+ * Detail modal / overlay
+ * ------------------------------------------------------------------ */
+.gx-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(7, 10, 14, 0.78);
+  backdrop-filter: blur(3px);
+}
+.gx-overlay[hidden] {
+  display: none;
+}
+
+.gx-modal {
+  display: flex;
+  flex-direction: column;
+  width: min(960px, 100%);
+  max-height: 90vh;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  overflow: hidden;
+}
+.gx-modal.flag-strong {
+  border-color: var(--gold);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--gold);
+}
+.gx-modal.flag-suspect {
+  border-color: var(--partial);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--partial);
+}
+.gx-modal.flag-artifact {
+  border-style: dashed;
+  border-color: var(--partial);
+}
+
+.gx-modal-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: #161b23;
+}
+.gx-modal-head .gx-modal-title {
+  font-weight: 700;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.gx-modal-x {
+  margin-left: auto;
+  cursor: pointer;
+  color: var(--secondary);
+  font-size: 18px;
+  line-height: 1;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+.gx-modal-x:hover {
+  color: var(--text);
+  background: var(--hover);
+}
+.gx-modal-x:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+/* Two-column body: preview + fields. Stacks on narrow screens. */
+.gx-modal-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 0;
+  overflow: hidden;
+  min-height: 0;
+}
+@media (max-width: 720px) {
+  .gx-modal-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.gx-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0d1117;
+  padding: 16px;
+  overflow: auto;
+  min-height: 240px;
+}
+.gx-preview img {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 6px;
+}
+.gx-preview .gx-broken {
+  color: var(--muted);
+  font-size: 12.5px;
+  text-align: center;
+}
+
+.gx-fields {
+  padding: 14px 16px;
+  overflow-y: auto;
+  border-left: 1px solid var(--border);
+}
+@media (max-width: 720px) {
+  .gx-fields {
+    border-left: none;
+    border-top: 1px solid var(--border);
+  }
+}
+
+.gx-verdict-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.gx-verdict-line .gx-vdot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+.gx-verdict-line.v-strong {
+  color: var(--gold);
+}
+.gx-verdict-line.v-strong .gx-vdot {
+  background: var(--gold);
+}
+.gx-verdict-line.v-partial {
+  color: var(--partial);
+}
+.gx-verdict-line.v-partial .gx-vdot {
+  background: var(--partial);
+}
+.gx-verdict-line.v-clean {
+  color: var(--green);
+}
+.gx-verdict-line.v-clean .gx-vdot {
+  background: var(--green);
+}
+.gx-verdict-line.v-muted {
+  color: var(--muted);
+}
+
+/* Field table */
+.gx-field {
+  display: grid;
+  grid-template-columns: 116px 1fr;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12.5px;
+  line-height: 1.45;
+}
+.gx-field .gx-k {
+  color: var(--muted);
+  font-weight: 600;
+}
+.gx-field .gx-val {
+  color: var(--text);
+  word-break: break-all;
+  font-variant-numeric: tabular-nums;
+}
+.gx-field .gx-val.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  color: var(--secondary);
+}
+
+/* ------------------------------------------------------------------ *
+ * Neural detector section (detail modal)
+ * ------------------------------------------------------------------ */
+.gx-section-head {
+  margin-top: 14px;
+  margin-bottom: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--gold);
+}
+.gx-section-sub {
+  margin-top: 10px;
+  margin-bottom: 2px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--secondary);
+}
+.gx-model-row .gx-k {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  color: var(--text);
+  font-weight: 400;
+}
+.gx-model-row .gx-val {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+}
+.gx-model-row .gx-val.gx-fired {
+  color: var(--strong);
+  font-weight: 700;
+}
+
+.gx-rationale {
+  display: grid;
+  grid-template-columns: 116px 1fr;
+  gap: 10px;
+  padding: 10px 0 2px;
+  font-size: 12.5px;
+}
+.gx-rationale .gx-k {
+  color: var(--muted);
+  font-weight: 600;
+}
+.gx-rationale-text {
+  color: var(--text);
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+.gx-modal-actions {
+  display: flex;
+  gap: 8px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--border);
+  background: #161b23;
+  flex-wrap: wrap;
+}
+.gx-action {
+  padding: 9px 14px;
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--hover);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+.gx-action:hover {
+  background: #2a3340;
+  border-color: var(--border-strong);
+  text-decoration: none;
+}
+.gx-action:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+.gx-action[disabled] {
+  opacity: 0.55;
+  cursor: default;
+}
+.gx-action.primary {
+  color: var(--bg);
+  background: var(--gold);
+  border-color: var(--gold-dim);
+}
+.gx-action.primary:hover {
+  background: #ffdc68;
+  border-color: var(--gold);
+}

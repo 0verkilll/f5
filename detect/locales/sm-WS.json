@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "le tau o le beta i fafo o le lautele (e tatau ona 0-1)",
+      "calibration_failed": "ua le manuia le fa\u0026#39;avasegaina o multi-QF",
+      "crop_too_large": "lapopoa tele %d mo ata %dx%d",
+      "decode_failed": "ua le mafai ona fa\u0026#39;aliliu le ata JPEG",
+      "empty_histogram": "histogram e leai ni fa\u0026#39;amatalaga",
+      "encoder_quality_failed": "ua le mafai ona seti le tulaga lelei encoder",
+      "encoding_failed": "Ua lē manuia le fa\u0026#39;ailogaina o le JPEG",
+      "extraction_failed": "ua le mafai ona aveese mai le DCT coefficients",
+      "final_quality_out_of_range": "tulaga lelei mulimuli mai fafo (e tatau ona 1-100)",
+      "invalid_beta": "O le tau o le beta e le o iai i se tulaga aoga [0, 1]",
+      "invalid_dimensions": "le aoga o fua ata",
+      "invalid_dimensions_or_channels": "le aoga o fua po\u0026#39;o alavai",
+      "invalid_quality": "tulaga lelei o lo\u0026#39;o i fafo o le tulaga fa\u0026#39;amaonia [1, 100]",
+      "invalid_result": "o le fa\u0026#39;atusatusaga na maua ai fa\u0026#39;ai\u0026#39;uga fa\u0026#39;anumera le aoga",
+      "matrix_k_range": "matrix k e tatau ona i le va o le 1 ma le 9",
+      "negative_crop_size": "e le mafai ona leaga le tele o le seleselega",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "fa\u0026#39;amatalaga pika e leai",
+      "nil_rgb_pixels": "RGB pixel fa\u0026#39;amatalaga e leai",
+      "nil_ycbcr_pixels": "YCbCr pixel fa\u0026#39;amatalaga e leai",
+      "no_quality_factors": "leai ni mea taua e tu\u0026#39;uina atu mo le fa\u0026#39;avasegaina",
+      "not_baseline_jpeg": "e le o se laina faavae JPEG: F5 steganalysis e mana\u0026#39;omia le laina faavae JPEG (SOF0)",
+      "panic_in_analyze": "na tupu se mea sese e leʻi mafaufauina i le taimi o le suʻesuʻega",
+      "panic_in_detect": "na tupu se mea sese e le\u0026#39;i mafaufauina i le taimi na maua ai",
+      "panic_recovered": "ua toe maua mai se mea sese e lei faamoemoeina",
+      "pixel_length_mismatch": "umi fa\u0026#39;amatalaga pika %d e le fetaui %d fa\u0026#39;amoemoe mo %dx%d ata",
+      "quality_range": "lelei e tatau ona i le va o le 1 ma le 100",
+      "stego_quality_out_of_range": "tulaga lelei stego i fafo o le lautele (e tatau ona 1-100)",
+      "test_quality_out_of_range": "tulaga lelei ole su\u0026#39;ega i fafo (e tatau ona 1-100)",
+      "unknown": "na tupu se mea sese e le iloa",
+      "validation_failed": "ua le manuia le fa\u0026#39;amaoniaina o mea"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "ua le mafai ona fa\u0026#39;aogaina le faamama faanenefu",
+      "convert_to_rgb_failed": "ua le mafai ona liliu i le avanoa lanu RGB",
+      "convert_to_ycbcr_failed": "ua le mafai ona liliu i le avanoa lanu YCbCr",
+      "crop_image_failed": "ua le mafai ona tipi le ata",
+      "decode_stego_image_failed": "ua le mafai ona fa\u0026#39;avasega le ata stego",
+      "estimate_beta_failed": "ua le mafai ona fuaina le tau o le beta",
+      "estimate_cover_histogram_failed": "ua le mafai ona fuaina le histogram faavaa",
+      "extract_cover_coefficients_failed": "le mafai ona maua ni fua fa\u0026#39;atatau o le ufiufi",
+      "extract_stego_coefficients_failed": "ua le mafai ona aveese mai stego coefficients",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "le mafai ona toe fa\u0026#39;amalo ata"
+    },
+    "validation": {
+      "dimension_overflow": "fua tele: %dx %d o le a sili atu le tau aofa\u0026#39;i aupito maualuga",
+      "dimension_too_large": "%s fua %d e sili atu le maualuga fa\u0026#39;atagaina o le %d",
+      "image_empty": "fa\u0026#39;amatalaga ata e gaogao",
+      "image_nil": "fa\u0026#39;amatalaga ata e leai",
+      "image_too_large": "Ua sili atu le telē o le ata %d i le telē fa\u0026#39;atagaina o %d bytes",
+      "image_too_small": "O le tele o le ata %d e itiiti ifo i le lapo\u0026#39;a maualalo mana\u0026#39;omia o le %d bytes",
+      "invalid_beta_value": "fa\u0026#39;atatau ile beta na maua ai le fa\u0026#39;ai\u0026#39;uga le aoga (NaN po\u0026#39;o le Inf)",
+      "invalid_channels": "numera ole alalaupapa: %d (e tatau ona lelei)",
+      "invalid_confidence": "fa\u0026#39;atusatusaga mautinoa na maua ai le fa\u0026#39;ai\u0026#39;uga le aoga (NaN po\u0026#39;o le Inf)",
+      "invalid_epsilon": "le aoga o le epsilon tau: %v (e tatau ona fa\u0026#39;agata ma i le lautele [0, 1])",
+      "invalid_message_length": "fua le umi o fe\u0026#39;au na maua ai le fa\u0026#39;ai\u0026#39;uga le lelei (le lelei po\u0026#39;o le NaN/Inf)",
+      "missing_eoi": "le aoga JPEG: leai se faailoga EOI",
+      "missing_soi": "le aoga JPEG: misi le maka SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

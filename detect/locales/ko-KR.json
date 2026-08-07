@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "베타 값이 허용 범위를 벗어났습니다(0~1 사이여야 함).",
+      "calibration_failed": "멀티QF 교정 실패",
+      "crop_too_large": "자르기 크기 %d는 %dx%d 이미지에 비해 너무 큽니다.",
+      "decode_failed": "JPEG 이미지 디코딩에 실패했습니다.",
+      "empty_histogram": "히스토그램에 데이터가 없습니다.",
+      "encoder_quality_failed": "인코더 품질 설정에 실패했습니다.",
+      "encoding_failed": "JPEG 인코딩 실패",
+      "extraction_failed": "DCT 계수를 추출하는 데 실패했습니다.",
+      "final_quality_out_of_range": "최종 품질 값이 허용 범위를 벗어났습니다 (1~100 사이여야 함).",
+      "invalid_beta": "베타 값이 유효 범위 [0, 1]를 벗어났습니다.",
+      "invalid_dimensions": "잘못된 이미지 크기",
+      "invalid_dimensions_or_channels": "잘못된 크기 또는 채널",
+      "invalid_quality": "품질 계수가 유효 범위 [1, 100]를 벗어났습니다.",
+      "invalid_result": "계산 결과가 잘못된 숫자로 나왔습니다.",
+      "matrix_k_range": "행렬 k는 1에서 9 사이의 값이어야 합니다.",
+      "negative_crop_size": "작물 크기는 음수가 될 수 없습니다.",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "픽셀 데이터는 0입니다.",
+      "nil_rgb_pixels": "RGB 픽셀 데이터는 없습니다.",
+      "nil_ycbcr_pixels": "YCbCr 픽셀 데이터는 0입니다.",
+      "no_quality_factors": "교정에 필요한 품질 계수가 제공되지 않았습니다.",
+      "not_baseline_jpeg": "기본 JPEG 형식이 아닙니다. F5 스테가노그래피 분석에는 기본 JPEG(SOF0) 형식이 필요합니다.",
+      "panic_in_analyze": "분석 중에 예기치 않은 오류가 발생했습니다.",
+      "panic_in_detect": "탐지 과정에서 예기치 않은 오류가 발생했습니다.",
+      "panic_recovered": "예기치 않은 오류가 복구되었습니다.",
+      "pixel_length_mismatch": "이미지의 픽셀 데이터 길이 %d가 예상 %d와 일치하지 않습니다.",
+      "quality_range": "품질 값은 1에서 100 사이여야 합니다.",
+      "stego_quality_out_of_range": "스테고 품질이 허용 범위를 벗어났습니다 (1~100 사이여야 합니다).",
+      "test_quality_out_of_range": "테스트 품질이 허용 범위를 벗어났습니다(1~100 사이여야 함).",
+      "unknown": "알 수 없는 오류가 발생했습니다.",
+      "validation_failed": "입력 유효성 검사 실패"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "흐림 필터를 적용하는 데 실패했습니다.",
+      "convert_to_rgb_failed": "RGB 색 공간으로 변환하는 데 실패했습니다.",
+      "convert_to_ycbcr_failed": "YCbCr 색 공간으로 변환하는 데 실패했습니다.",
+      "crop_image_failed": "이미지 자르기에 실패했습니다",
+      "decode_stego_image_failed": "스테고 이미지 디코딩에 실패했습니다.",
+      "estimate_beta_failed": "베타 값을 추정하는 데 실패했습니다.",
+      "estimate_cover_histogram_failed": "커버리지 히스토그램을 추정하는 데 실패했습니다.",
+      "extract_cover_coefficients_failed": "피복 계수를 추출하는 데 실패했습니다.",
+      "extract_stego_coefficients_failed": "스테고 계수 추출에 실패했습니다.",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "이미지 재압축에 실패했습니다."
+    },
+    "validation": {
+      "dimension_overflow": "차원 오버플로: %dx %d가 최대 정수 값을 초과합니다.",
+      "dimension_too_large": "%s 차원 %d가 허용된 최대값 %d를 초과합니다.",
+      "image_empty": "이미지 데이터가 비어 있습니다",
+      "image_nil": "이미지 데이터는 nil입니다.",
+      "image_too_large": "이미지 크기가 %d바이트의 최대 허용 크기를 초과했습니다.",
+      "image_too_small": "이미지 크기 %d가 최소 요구 크기인 %d바이트보다 작습니다.",
+      "invalid_beta_value": "베타 계산 결과가 유효하지 않습니다(NaN 또는 Inf).",
+      "invalid_channels": "잘못된 채널 수: %d (양수여야 함)",
+      "invalid_confidence": "신뢰도 계산 결과가 유효하지 않습니다(NaN 또는 Inf).",
+      "invalid_epsilon": "잘못된 엡실론 값: %v (유한해야 하며 [0, 1] 범위 내에 있어야 합니다)",
+      "invalid_message_length": "메시지 길이 계산 결과가 잘못되었습니다(음수 또는 NaN/Inf).",
+      "missing_eoi": "잘못된 JPEG 이미지입니다: EOI 마커가 누락되었습니다.",
+      "missing_soi": "잘못된 JPEG: SOI 마커가 누락되었습니다.",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

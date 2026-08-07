@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "beta valyu aut ɔf rɛnj (i fɔ bi 0-1)",
+      "calibration_failed": "multi-QF kalibreshɔn nɔ bin wok",
+      "crop_too_large": "krop saiz %d tu big fɔ %dx%d imej",
+      "decode_failed": "nɔ bin ebul fɔ dikɔd JPEG imej",
+      "empty_histogram": "histogram nɔ gɛt ɛni data",
+      "encoder_quality_failed": "nɔ bin ebul fɔ sɛt di kwaliti fɔ di ɛnkɔda",
+      "encoding_failed": "JPEG ɛnkɔdin nɔ bin wok",
+      "extraction_failed": "nɔ bin ebul fɔ pul DCT kɔfishin dɛn",
+      "final_quality_out_of_range": "fayn kwaliti we nɔ de na di rɛnj (i fɔ bi 1-100) .",
+      "invalid_beta": "beta valyu de aut ɔf valid rɛnj [0, 1].",
+      "invalid_dimensions": "invalid imej dimɛnshɔn dɛn",
+      "invalid_dimensions_or_channels": "dimɛnshɔn ɔ chanɛl dɛn we nɔ valid",
+      "invalid_quality": "kwaliti fכktכ de aut כf valid rεnj [1, 100].",
+      "invalid_result": "kɔmpyutishɔn bin prodyuz invalid nɔmba rizɔlt",
+      "matrix_k_range": "matris k fɔ de bitwin 1 ɛn 9",
+      "negative_crop_size": "di krop saiz nɔ kin bi negatif",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "piksɛl data na nil",
+      "nil_rgb_pixels": "RGB piksɛl data na nil",
+      "nil_ycbcr_pixels": "YCbCr piksɛl data na nil",
+      "no_quality_factors": "no kwaliti factors we dɛn gi fɔ kalibreshɔn",
+      "not_baseline_jpeg": "nɔto beslayn JPEG: F5 steganalysis nid beslayn JPEG (SOF0) .",
+      "panic_in_analyze": "wan mistek we dɛn nɔ bin de ɛkspɛkt bin apin we dɛn bin de du analisis",
+      "panic_in_detect": "wan mistek we dɛn nɔ bin de ɛkspɛkt bin apin we dɛn bin de no",
+      "panic_recovered": "wan mistek we dɛn nɔ bin de ɛkspɛkt bin gɛt bak",
+      "pixel_length_mismatch": "piksɛl data lɔng %d nɔ de mach di %d we dɛn bin de op fɔ fɔ %dx%d imej",
+      "quality_range": "kwaliti fɔ de bitwin 1 ɛn 100",
+      "stego_quality_out_of_range": "stego kwaliti aut of renj (i fɔ bi 1-100)",
+      "test_quality_out_of_range": "test kwaliti aut of renj (i fɔ bi 1-100) .",
+      "unknown": "wan mistek we wi nɔ no bin apin",
+      "validation_failed": "input validɛshɔn nɔ bin wok"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "nɔ bin ebul fɔ aplay blur filta",
+      "convert_to_rgb_failed": "nɔ bin ebul fɔ kɔnvɔyt to RGB kɔlɔ spɛs",
+      "convert_to_ycbcr_failed": "nɔ bin ebul fɔ kɔnvɔyt to YCbCr kɔlɔ spɛs",
+      "crop_image_failed": "nɔ bin ebul fɔ krop di pikchɔ",
+      "decode_stego_image_failed": "nɔ bin ebul fɔ dikɔd stego imej",
+      "estimate_beta_failed": "nɔ bin ebul fɔ ɛstimat di beta valyu",
+      "estimate_cover_histogram_failed": "nɔ bin ebul fɔ ɛstimat kɔva histogram",
+      "extract_cover_coefficients_failed": "nɔ bin ebul fɔ pul di kɔva kɔfishin dɛn",
+      "extract_stego_coefficients_failed": "fail fɔ pul stego kɔfishin dɛn",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "nɔ bin ebul fɔ kɔmprɛs di pikchɔ bak"
+    },
+    "validation": {
+      "dimension_overflow": "dimɛnshɔn ɔvaflɔ: %dx %d go pas maksimal intaj valyu",
+      "dimension_too_large": "%s dimɛnshɔn %d pas maksimal valyu we dɛn alaw fɔ %d",
+      "image_empty": "imej data na ɛmti",
+      "image_nil": "imej data na nil",
+      "image_too_large": "imej saiz %d pas maksimal saiz we dɛn alaw fɔ %d bayt",
+      "image_too_small": "imej saiz %d de dɔŋ di minim saiz we dɛn nid fɔ %d bayt",
+      "invalid_beta_value": "beta kɔlkyulɛshɔn prodyuz invalid rizɔlt (NaN ɔ Inf) .",
+      "invalid_channels": "invalid chanɛl kɔnt: %d (i fɔ bi pɔsitiv)",
+      "invalid_confidence": "kɔnfidɛns kɔlkyulɛshɔn prodyuz invalid rizɔlt (NaN ɔ Inf) .",
+      "invalid_epsilon": "invalid epsilon valyu: %v (i fɔ bi finit ɛn insay rɛnj [0, 1])",
+      "invalid_message_length": "mɛsej lɔng kɔlkyulɛshɔn prodyuz invalid rizɔlt (nɛgitiv ɔ NaN/Inf) .",
+      "missing_eoi": "invalid JPEG: EOI mak we nɔ de",
+      "missing_soi": "invalid JPEG: SOI mak we nɔ de",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

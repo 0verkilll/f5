@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "hodnota beta mimo rozsahu (musí byť 0-1)",
+      "calibration_failed": "Kalibrácia viacerých QF zlyhala",
+      "crop_too_large": "Veľkosť orezania %d je príliš veľká pre obrázok %dx%d",
+      "decode_failed": "nepodarilo sa dekódovať obrázok JPEG",
+      "empty_histogram": "histogram neobsahuje žiadne údaje",
+      "encoder_quality_failed": "nepodarilo sa nastaviť kvalitu kódovača",
+      "encoding_failed": "Kódovanie JPEG zlyhalo",
+      "extraction_failed": "nepodarilo sa extrahovať DCT koeficienty",
+      "final_quality_out_of_range": "konečná kvalita mimo rozsahu (musí byť 1-100)",
+      "invalid_beta": "Hodnota beta je mimo platného rozsahu [0, 1]",
+      "invalid_dimensions": "neplatné rozmery obrázka",
+      "invalid_dimensions_or_channels": "neplatné dimenzie alebo kanály",
+      "invalid_quality": "faktor kvality je mimo platného rozsahu [1, 100]",
+      "invalid_result": "výpočet priniesol neplatný číselný výsledok",
+      "matrix_k_range": "matica k musí byť medzi 1 a 9",
+      "negative_crop_size": "veľkosť plodiny nemôže byť záporná",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "údaje o pixeloch sú nulové",
+      "nil_rgb_pixels": "Údaje o pixeloch RGB sú nulové",
+      "nil_ycbcr_pixels": "Údaje o pixeloch YCbCr sú nulové",
+      "no_quality_factors": "pre kalibráciu neboli poskytnuté žiadne faktory kvality",
+      "not_baseline_jpeg": "nie je to základný JPEG: stegnoanalýza F5 vyžaduje základný JPEG (SOF0)",
+      "panic_in_analyze": "počas analýzy sa vyskytla neočakávaná chyba",
+      "panic_in_detect": "počas detekcie sa vyskytla neočakávaná chyba",
+      "panic_recovered": "bola odstránená neočakávaná chyba",
+      "pixel_length_mismatch": "Dĺžka pixelových dát %d nezodpovedá očakávanej dĺžke %d pre obrázok %dx%d",
+      "quality_range": "kvalita musí byť medzi 1 a 100",
+      "stego_quality_out_of_range": "kvalita stego mimo rozsahu (musí byť 1-100)",
+      "test_quality_out_of_range": "kvalita testu mimo rozsahu (musí byť 1-100)",
+      "unknown": "vyskytla sa neznáma chyba",
+      "validation_failed": "overenie vstupu zlyhalo"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "nepodarilo sa použiť filter rozmazania",
+      "convert_to_rgb_failed": "Nepodarilo sa previesť do farebného priestoru RGB",
+      "convert_to_ycbcr_failed": "Nepodarilo sa previesť do farebného priestoru YCbCr",
+      "crop_image_failed": "nepodarilo sa orezať obrázok",
+      "decode_stego_image_failed": "Nepodarilo sa dekódovať stego obraz",
+      "estimate_beta_failed": "nepodarilo sa odhadnúť hodnotu beta",
+      "estimate_cover_histogram_failed": "nepodarilo sa odhadnúť histogram pokrytia",
+      "extract_cover_coefficients_failed": "Nepodarilo sa extrahovať koeficienty krytia",
+      "extract_stego_coefficients_failed": "Nepodarilo sa extrahovať stego koeficienty",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "nepodarilo sa znova komprimovať obrázok"
+    },
+    "validation": {
+      "dimension_overflow": "Pretečenie dimenzie: %dx %d by prekročilo maximálnu celočíselnú hodnotu",
+      "dimension_too_large": "%s rozmer %d prekračuje maximálnu povolenú hodnotu %d",
+      "image_empty": "obrazové údaje sú prázdne",
+      "image_nil": "obrazové dáta sú nulové",
+      "image_too_large": "Veľkosť obrázka %d presahuje maximálnu povolenú veľkosť %d bajtov",
+      "image_too_small": "Veľkosť obrázka %d je menšia ako minimálna požadovaná veľkosť %d bajtov",
+      "invalid_beta_value": "Výpočet beta priniesol neplatný výsledok (NaN alebo Inf)",
+      "invalid_channels": "neplatný počet kanálov: %d (musí byť kladné)",
+      "invalid_confidence": "Výpočet spoľahlivosti priniesol neplatný výsledok (NaN alebo Inf)",
+      "invalid_epsilon": "neplatná hodnota epsilónu: %v (musí byť konečná a v rozsahu [0, 1])",
+      "invalid_message_length": "Výpočet dĺžky správy priniesol neplatný výsledok (záporný alebo NaN/Inf)",
+      "missing_eoi": "neplatný JPEG: chýba značka EOI",
+      "missing_soi": "neplatný JPEG: chýba značka SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

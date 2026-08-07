@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "Beta-Wert außerhalb des zulässigen Bereichs (muss zwischen 0 und 1 liegen)",
+      "calibration_failed": "Multi-QF-Kalibrierung fehlgeschlagen",
+      "crop_too_large": "Die Beschnittgröße %d ist zu groß für das %dx%d Bild",
+      "decode_failed": "JPEG-Bild konnte nicht dekodiert werden",
+      "empty_histogram": "Das Histogramm enthält keine Daten.",
+      "encoder_quality_failed": "Fehler beim Einstellen der Encoderqualität",
+      "encoding_failed": "JPEG-Codierung fehlgeschlagen",
+      "extraction_failed": "DCT-Koeffizienten konnten nicht extrahiert werden",
+      "final_quality_out_of_range": "Die Endqualität liegt außerhalb des zulässigen Bereichs (muss zwischen 1 und 100 liegen).",
+      "invalid_beta": "Der Beta-Wert liegt außerhalb des gültigen Bereichs [0, 1].",
+      "invalid_dimensions": "Ungültige Bildabmessungen",
+      "invalid_dimensions_or_channels": "Ungültige Dimensionen oder Kanäle",
+      "invalid_quality": "Der Qualitätsfaktor liegt außerhalb des gültigen Bereichs [1, 100].",
+      "invalid_result": "Die Berechnung lieferte ein ungültiges numerisches Ergebnis.",
+      "matrix_k_range": "Die Matrix k muss zwischen 1 und 9 liegen.",
+      "negative_crop_size": "Die Erntegröße darf nicht negativ sein.",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "Pixeldaten sind null.",
+      "nil_rgb_pixels": "RGB-Pixeldaten sind null.",
+      "nil_ycbcr_pixels": "Die YCbCr-Pixeldaten sind null.",
+      "no_quality_factors": "Für die Kalibrierung wurden keine Qualitätsfaktoren angegeben.",
+      "not_baseline_jpeg": "Kein Basis-JPEG: Für die Steganalyse mit F5 ist ein Basis-JPEG (SOF0) erforderlich.",
+      "panic_in_analyze": "Bei der Analyse ist ein unerwarteter Fehler aufgetreten.",
+      "panic_in_detect": "Bei der Erkennung ist ein unerwarteter Fehler aufgetreten.",
+      "panic_recovered": "Es wurde ein unerwarteter Fehler behoben",
+      "pixel_length_mismatch": "Die Pixeldatenlänge %d stimmt nicht mit der erwarteten Länge %d für das %dx%d Bild überein.",
+      "quality_range": "Die Qualität muss zwischen 1 und 100 liegen.",
+      "stego_quality_out_of_range": "Stego-Qualität außerhalb des zulässigen Bereichs (muss zwischen 1 und 100 liegen)",
+      "test_quality_out_of_range": "Testqualität außerhalb des zulässigen Bereichs (muss zwischen 1 und 100 liegen)",
+      "unknown": "Es ist ein unbekannter Fehler aufgetreten",
+      "validation_failed": "Eingabevalidierung fehlgeschlagen"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "Unschärfefilter konnte nicht angewendet werden",
+      "convert_to_rgb_failed": "Die Konvertierung in den RGB-Farbraum ist fehlgeschlagen.",
+      "convert_to_ycbcr_failed": "Die Konvertierung in den YCbCr-Farbraum ist fehlgeschlagen.",
+      "crop_image_failed": "Bild konnte nicht zugeschnitten werden",
+      "decode_stego_image_failed": "Stego-Bild konnte nicht dekodiert werden",
+      "estimate_beta_failed": "Beta-Wert konnte nicht geschätzt werden",
+      "estimate_cover_histogram_failed": "Die Schätzung des Deckungshistogramms ist fehlgeschlagen.",
+      "extract_cover_coefficients_failed": "Die Extraktion der Überdeckungskoeffizienten ist fehlgeschlagen.",
+      "extract_stego_coefficients_failed": "Stego-Koeffizienten konnten nicht extrahiert werden",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "Bild konnte nicht neu komprimiert werden"
+    },
+    "validation": {
+      "dimension_overflow": "Dimensionsüberlauf: %dx %d würde den maximalen ganzzahligen Wert überschreiten",
+      "dimension_too_large": "Die Dimension %s %d überschreitet den maximal zulässigen Wert von %d.",
+      "image_empty": "Die Bilddaten sind leer.",
+      "image_nil": "Bilddaten sind null.",
+      "image_too_large": "Die Bildgröße %d überschreitet die maximal zulässige Größe von %d Bytes.",
+      "image_too_small": "Die Bildgröße %d liegt unter der Mindestgröße von %d Bytes.",
+      "invalid_beta_value": "Die Beta-Berechnung lieferte ein ungültiges Ergebnis (NaN oder Inf).",
+      "invalid_channels": "Ungültige Kanalanzahl: %d (muss positiv sein)",
+      "invalid_confidence": "Die Konfidenzberechnung lieferte ein ungültiges Ergebnis (NaN oder Inf).",
+      "invalid_epsilon": "Ungültiger Epsilon-Wert: %v (muss endlich und im Bereich [0, 1] liegen)",
+      "invalid_message_length": "Die Berechnung der Nachrichtenlänge lieferte ein ungültiges Ergebnis (negativ oder NaN/Inf).",
+      "missing_eoi": "Ungültiges JPEG: EOI-Markierung fehlt.",
+      "missing_soi": "Ungültiges JPEG: SOI-Markierung fehlt.",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

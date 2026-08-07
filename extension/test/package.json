@@ -1,0 +1,21 @@
+{
+  "name": "f5-extension-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright end-to-end tests for the F5 Scanner Chrome MV3 extension (wasm detector + imagefinder DOM logic + best-effort full extension load).",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:wasm": "playwright test tests/wasm.spec.js",
+    "test:imagefinder": "playwright test tests/imagefinder.spec.js",
+    "test:extension": "playwright test tests/extension.spec.js",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "oikotevẽ %d bits, capacidad máximo k=1-pe haꞌehína %d bits",
+      "empty_coefficients": "coeficiente rebanada ndaikatúi oî nandi",
+      "empty_password": "ñe’ẽñemi ndaikatúi oĩ nandi",
+      "header_embed_failed": "ndoikói oñemoinge hag̃ua marandu iñakãrapu’ãva: %v",
+      "insufficient_capacity": "marandu tuichaitereíva capacidad coeficiente ojeguerekóvape g̃uarã",
+      "insufficient_coefficients": "coeficiente insuficiente oñemboguapy jave: oikotevẽ %d, ohupyty %d",
+      "insufficient_header_coefficients": "coeficiente ojepurukuaa’ỹva insuficiente iñakãrapu’ã ñemboguapyrã: oikotevẽ 32 bits, ojejuhu %d coeficiente ojepurukuaáva añoite",
+      "invalid_code_word": "ñe’ẽ código ndaikatúi oĩ nandi",
+      "invalid_coefficient_range": "valor coeficiente osẽva rango válido-gui (-2048 guive 2047 peve) .",
+      "invalid_force_k": "ndojeporúiva FuerzaK: haꞌevaꞌerã 0 (auto) térã 1-8",
+      "invalid_k_parameter": "k parámetro oîva&#39;erâ 1 ha 8 mbytépe",
+      "matrix_encode_failed": "codificación matriz rehegua ndoikói ñe’ẽ kódigo-pe g̃uarã: %v",
+      "message_embed_failed": "ndoikói oñemoinge hag̃ua marandu: %v",
+      "message_too_large": "marandu tuichakue ohasa máximo ojehejáva (8.388.607 byte) .",
+      "nil_random_source": "fuente aleatoria ndaikatúi nil: eipuru InitializePRNG(ñe’ẽñemi) térã eme’ẽ peteĩ RandomSource oñeñotỹ mboyve",
+      "permutation_failed": "ndohupytýi omoheñóivo permutación coeficiente rehegua: %v"
+    },
+    "log": {
+      "capacity_calculated": "Capacidad coeficiente rehegua ojekalkuláva",
+      "coefficient_modified": "Coeficiente oñemoambuéva",
+      "embed_complete": "F5 incrustación oñembotýma",
+      "embed_start": "Oñepyrũvo F5 ñembohysýi",
+      "header_embedded": "Marandu iñakãrapu’ãva oñemboguapýva",
+      "k_selected": "Parámetro k óptimo ojeporavóva",
+      "permutation_generated": "Permutación coeficiente rehegua ojejapóva",
+      "shrinkage_detected": "Ojejuhúva encogimiento, oñemoinge jey bit"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "matriz coeficiente rehegua oĩ vacío",
+      "empty_password": "ñe’ẽñemi ndaikatúi oĩ nandi",
+      "file_size_exceeds_max": "vore tuichakue %d ohasa %d tuichakue ojehejáva tuichavéva",
+      "incomplete_extraction": "extracción noñemohu’ãi: %d añoite %d byte ojeipe’ávagui",
+      "insufficient_coefficients": "coeficientes ojeporúva insuficiente ojeipeꞌa hag̃ua: oikotevẽ %d, ohupyty %d",
+      "invalid_coefficient_range": "coeficiente valor %d índice %d-pe osẽ rango válido-gui (-2048 guive 2047 peve) .",
+      "invalid_file_size": "vore tuichakue ndoikóiva %d iñakãrapu’ãvape (oĩporãva’erã ha &lt;= %d) .",
+      "invalid_k_parameter": "k parámetro %d okápe rango válido [1, 8] .",
+      "permutation_failed": "ndohupytýi omoheñóivo permutación coeficiente rehegua: %v"
+    }
+  }
+}

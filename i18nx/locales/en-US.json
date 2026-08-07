@@ -1,0 +1,44 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "need %d bits, maximum capacity at k=1 is %d bits",
+      "empty_coefficients": "coefficient slice cannot be empty",
+      "empty_password": "password cannot be empty",
+      "header_embed_failed": "failed to embed message header: %v",
+      "insufficient_capacity": "message too large for available coefficient capacity",
+      "insufficient_coefficients": "insufficient coefficients during embedding: need %d, got %d",
+      "insufficient_header_coefficients": "insufficient usable coefficients for header embedding: need 32 bits, found only %d usable coefficients",
+      "invalid_coefficient_range": "coefficient value out of valid range (-2048 to 2047)",
+      "invalid_force_k": "invalid ForceK: must be 0 (auto) or 1-8",
+      "invalid_k_parameter": "k parameter must be between 1 and 8",
+      "matrix_encode_failed": "matrix encoding failed for code word: %v",
+      "message_embed_failed": "failed to embed message: %v",
+      "message_too_large": "message size exceeds maximum allowed (8,388,607 bytes)",
+      "nil_random_source": "random source cannot be nil: use InitializePRNG(password) or provide a pre-seeded RandomSource",
+      "permutation_failed": "failed to generate coefficient permutation: %v"
+    },
+    "log": {
+      "capacity_calculated": "Coefficient capacity calculated",
+      "coefficient_modified": "Coefficient modified",
+      "embed_complete": "F5 embedding completed",
+      "embed_start": "Starting F5 embedding",
+      "header_embedded": "Message header embedded",
+      "k_selected": "Optimal k parameter selected",
+      "permutation_generated": "Coefficient permutation generated",
+      "shrinkage_detected": "Shrinkage detected, re-embedding bit"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "coefficient array is empty",
+      "empty_password": "password cannot be empty",
+      "file_size_exceeds_max": "file size %d exceeds maximum allowed size %d",
+      "incomplete_extraction": "extraction incomplete: only %d of %d bytes extracted",
+      "insufficient_coefficients": "insufficient usable coefficients for extraction: need %d, got %d",
+      "invalid_coefficient_range": "coefficient value %d at index %d is out of valid range (-2048 to 2047)",
+      "invalid_file_size": "invalid file size %d in header (must be positive and <= %d)",
+      "invalid_k_parameter": "k parameter %d outside valid range [1, 8]",
+      "permutation_failed": "failed to generate coefficient permutation: %v"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "ביתא ווערט נישט אין די ריינדזש (מוז זיין 0-1)",
+      "calibration_failed": "מולטי-QF קאליבראציע איז דורכגעפאלן",
+      "crop_too_large": "שניט גרייס %d איז צו גרויס פאר %dx%d בילד",
+      "decode_failed": "נישט געקענט דעקאדירן JPEG בילד",
+      "empty_histogram": "היסטאָגראַם אנטהאלט נישט קיין דאַטן",
+      "encoder_quality_failed": "קען נישט שטעלן ענקאָדער קוואַליטעט",
+      "encoding_failed": "JPEG קאָדירונג איז דורכגעפֿאַלן",
+      "extraction_failed": "נישט געקענט עקסטראַקטירן DCT קאָעפיציענטן",
+      "final_quality_out_of_range": "לעצט קוואַליטעט אַרויס פון קייט (מוז זיין 1-100)",
+      "invalid_beta": "ביתא ווערט איז אינדרויסן פון גילטיקן ראַנג [0, 1]",
+      "invalid_dimensions": "אומגילטיגע בילד דימענסיעס",
+      "invalid_dimensions_or_channels": "אומגילטיגע דימענסיעס אדער קאַנאַלן",
+      "invalid_quality": "קוואַליטעט פאַקטאָר איז אַרויס פון גילטיק קייט [1, 100]",
+      "invalid_result": "די חשבון האט געגעבן א אומגילטיגע נומערישע רעזולטאט",
+      "matrix_k_range": "מאַטריץ k מוז זיין צווישן 1 און 9",
+      "negative_crop_size": "די גרייס פון די גערעטעניש קען נישט זיין נעגאַטיוו",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "פּיקסעל דאַטן איז נול",
+      "nil_rgb_pixels": "RGB פּיקסעל דאַטן איז נול",
+      "nil_ycbcr_pixels": "YCbCr פּיקסעל דאַטן איז נול",
+      "no_quality_factors": "קיין קוואַליטעט פאַקטאָרן צוגעשטעלט פֿאַר קאַליבראַציע",
+      "not_baseline_jpeg": "נישט קיין באַזיס־JPEG: F5 סטעגאַנאַליז פארלאנגט באַזיס־JPEG (SOF0)",
+      "panic_in_analyze": "אַן אומגעריכטע טעות איז געשען בעת אַנאַליז",
+      "panic_in_detect": "אַן אומגעריכטע טעות איז געשען בעת דער דעטעקציע",
+      "panic_recovered": "אַן אומגעריכטע טעות איז געוואָרן צוריקגעכאפט",
+      "pixel_length_mismatch": "פּיקסעל דאַטן לענג %d שטימט נישט מיט דער ערוואַרטעטער %d פֿאַר %dx%d בילד",
+      "quality_range": "קוואַליטעט מוז זיין צווישן 1 און 100",
+      "stego_quality_out_of_range": "סטעגאָ קוואַליטעט אַרויס פון קייט (מוז זיין 1-100)",
+      "test_quality_out_of_range": "טעסט קוואַליטעט אַרויס פון קייט (מוז זיין 1-100)",
+      "unknown": "אַן אומבאַקאַנטע טעות איז געשען",
+      "validation_failed": "איינגאַבע וואַלידאַציע איז דורכגעפאַלן"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "נישט געקענט צולייגן די פארשווימעניש פילטער",
+      "convert_to_rgb_failed": "נישט געקענט קאָנווערטירן צו RGB קאָליר פּלאַץ",
+      "convert_to_ycbcr_failed": "נישט געקענט קאנווערטירן צו YCbCr קאליר ספעיס",
+      "crop_image_failed": "נישט געקענט שניידן בילד",
+      "decode_stego_image_failed": "נישט געקענט דעקאדירן סטעגא בילד",
+      "estimate_beta_failed": "נישט געקענט אפשאצן ביתא ווערט",
+      "estimate_cover_histogram_failed": "נישט געקענט אָפּשאַצן דעקל היסטאָגראַם",
+      "extract_cover_coefficients_failed": "נישט געקענט עקסטראַקטירן דעקונג קאָעפֿיציענטן",
+      "extract_stego_coefficients_failed": "נישט געקענט עקסטראַקטירן סטעגאָ קאָעפיציענטן",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "נישט געקענט ווידער קאמפרעסירן בילד"
+    },
+    "validation": {
+      "dimension_overflow": "דימענסיע איבערפלוס: %dx %d וואָלט איבערשטיגן דעם מאַקסימום גאַנצע ווערט",
+      "dimension_too_large": "%s דימענסיע %d איז גרעסער ווי די מאַקסימום ערלויבטע ווערט פון %d",
+      "image_empty": "בילד דאַטן איז ליידיק",
+      "image_nil": "בילד דאַטן איז נול",
+      "image_too_large": "בילד גרייס %d איז גרעסער ווי די מאקסימום ערלויבטע גרייס פון %d בייטן",
+      "image_too_small": "בילד גרייס %d איז נידעריגער ווי די מינימום פארלאנגטע גרייס פון %d בייטן",
+      "invalid_beta_value": "ביתא קאַלקולאַציע האט געגעבן אומגילטיק רעזולטאַט (NaN אדער Inf)",
+      "invalid_channels": "אומגילטיגע קאַנאַל צייל: %d (מוז זיין פּאָזיטיוו)",
+      "invalid_confidence": "זיכערהייט קאַלקולאַציע האט געגעבן אומגילטיק רעזולטאַט (NaN אדער Inf)",
+      "invalid_epsilon": "אומגילטיקער עפּסילאָן ווערט: %v (מוז זיין ענדלעך און אין קייט [0, 1])",
+      "invalid_message_length": "מעסעדזש לענג קאַלקולאַציע האט געגעבן אומגילטיק רעזולטאַט (נעגאַטיוו אָדער NaN/Inf)",
+      "missing_eoi": "אומגילטיקער JPEG: פעלנדיקער EOI מאַרקער",
+      "missing_soi": "אומגילטיקער JPEG: פעלנדיקער SOI מאַרקער",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

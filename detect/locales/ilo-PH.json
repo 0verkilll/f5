@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "beta value out of range (masapul nga 0-1) .",
+      "calibration_failed": "napaay ti multi-QF a kalibrasion",
+      "crop_too_large": "ti kadakkel ti apit a %d ket dakkel unay para iti %dx%d a ladawan",
+      "decode_failed": "napaay a mang-decode iti ladawan ti JPEG",
+      "empty_histogram": "awan ti linaon ti histogram a datos",
+      "encoder_quality_failed": "napaay a mangikeddeng ti kalidad ti encoder",
+      "encoding_failed": "Napaay ti JPEG encoding",
+      "extraction_failed": "napaay a mangala kadagiti DCT a koepisiente",
+      "final_quality_out_of_range": "maudi a kalidad iti ruar ti sakup (masapul a 1-100) .",
+      "invalid_beta": "ti pateg ti beta ket adda iti ruar ti balido a sakop [0, 1].",
+      "invalid_dimensions": "saan nga umiso a dimension ti ladawan",
+      "invalid_dimensions_or_channels": "saan nga umiso a dimension wenno kanal",
+      "invalid_quality": "ti quality factor ket adda iti ruar ti balido a sakup [1, 100].",
+      "invalid_result": "ti panagkuenta ket nangpataud ti saan nga umiso a numeriko a resulta",
+      "matrix_k_range": "ti matrix k ket masapul nga adda iti nagbaetan ti 1 ken 9",
+      "negative_crop_size": "saan a mabalin a negatibo ti kadakkel ti apit",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "ti datos ti pixel ket nil",
+      "nil_rgb_pixels": "Ti datos ti pixel ti RGB ket nil",
+      "nil_ycbcr_pixels": "Ti datos ti pixel ti YCbCr ket nil",
+      "no_quality_factors": "awan dagiti naited a banag ti kalidad para iti kalibrasion",
+      "not_baseline_jpeg": "saan a maysa a batayan a JPEG: Ti F5 steganalysis ket kasapulanna ti batayan a JPEG (SOF0) .",
+      "panic_in_analyze": "napasamak ti di ninamnama a biddut bayat ti panaganalisar",
+      "panic_in_detect": "napasamak ti di ninamnama a biddut bayat ti pannakaduktal",
+      "panic_recovered": "naala manen ti di ninamnama a biddut",
+      "pixel_length_mismatch": "ti kaatiddog ti datos ti pixel a %d ket saan a maipada iti manamnama a %d para iti %dx%d a ladawan",
+      "quality_range": "masapul nga adda iti nagbaetan ti 1 ken 100 ti kalidad",
+      "stego_quality_out_of_range": "stego quality out of range (masapul nga 1-100) .",
+      "test_quality_out_of_range": "kalidad ti pagsubok iti ruar ti sakup (masapul a 1-100) .",
+      "unknown": "napasamak ti di ammo a biddut",
+      "validation_failed": "napaay ti panangipaneknek ti input"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "napaay a mangikabil iti blur filter",
+      "convert_to_rgb_failed": "napaay a nagbalbaliw iti RGB nga espasio ti kolor",
+      "convert_to_ycbcr_failed": "napaay a nagbalbaliw iti YCbCr nga espasio ti kolor",
+      "crop_image_failed": "napaay a mang-crop iti ladawan",
+      "decode_stego_image_failed": "napaay a mang-decode iti ladawan ti stego",
+      "estimate_beta_failed": "napaay a mangpattapatta iti beta value",
+      "estimate_cover_histogram_failed": "napaay a mangpattapatta iti cover histogram",
+      "extract_cover_coefficients_failed": "napaay a mangala kadagiti cover coefficients",
+      "extract_stego_coefficients_failed": "napaay a mangala kadagiti stego a koepisiente",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "napaay a mang-recompress iti ladawan"
+    },
+    "validation": {
+      "dimension_overflow": "dimension overflow: %dx %d ket lumablabas koma iti kangatuan a pateg ti intero a bilang",
+      "dimension_too_large": "Ti %s a dimension ti %d ket lumablabas ti kangatuan a maipalubos a pateg ti %d",
+      "image_empty": "awan ti kargana ti datos ti ladawan",
+      "image_nil": "ti datos ti ladawan ket nil",
+      "image_too_large": "ti kadakkel ti ladawan a %d ket lumablabas ti kangatuan a maipalubos a kadakkel ti %d a byte",
+      "image_too_small": "ti kadakkel ti ladawan a %d ket adda iti baba ti kabassitan a kasapulan a kadakkel dagiti %d a byte",
+      "invalid_beta_value": "ti beta a panagkalkula ket nangpataud ti saan nga umiso a resulta (NaN wenno Inf) .",
+      "invalid_channels": "saan nga umiso a bilang ti kanal: %d (masapul a positibo) .",
+      "invalid_confidence": "ti panagkuenta ti panagtalek ket nangpataud ti saan nga umiso a resulta (NaN wenno Inf) .",
+      "invalid_epsilon": "saan nga umiso a pateg ti epsilon: %v (masapul nga addaan patingga ken adda iti sakop [0, 1]) .",
+      "invalid_message_length": "ti panagkarkulo ti kaatiddog ti mensahe ket nangpataud ti saan nga umiso a resulta (negatibo wenno NaN/Inf) .",
+      "missing_eoi": "saan nga umiso a JPEG: awan ti markador ti EOI",
+      "missing_soi": "saan nga umiso a JPEG: awan ti SOI marker",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

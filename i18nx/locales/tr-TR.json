@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "%d bit gerekiyor, k=1&#39;deki maksimum kapasite %d bittir.",
+      "empty_coefficients": "katsayı dilimi boş olamaz",
+      "empty_password": "Parola boş bırakılamaz.",
+      "header_embed_failed": "Mesaj başlığını yerleştirme başarısız oldu: %v",
+      "insufficient_capacity": "Mesaj, mevcut katsayı kapasitesi için çok büyük.",
+      "insufficient_coefficients": "Gömme işlemi sırasında yetersiz katsayılar: %d&#39;ye ihtiyaç var, %d elde edildi.",
+      "insufficient_header_coefficients": "Başlık yerleştirme için yetersiz kullanılabilir katsayı: 32 bit gerekiyor, yalnızca %d kullanılabilir katsayı bulundu.",
+      "invalid_code_word": "Kod kelimesi boş bırakılamaz.",
+      "invalid_coefficient_range": "Katsayı değeri geçerli aralığın dışında (-2048 ila 2047)",
+      "invalid_force_k": "Geçersiz ForceK: 0 (otomatik) veya 1-8 arasında olmalıdır.",
+      "invalid_k_parameter": "k parametresi 1 ile 8 arasında olmalıdır.",
+      "matrix_encode_failed": "Kod sözcüğü %v için matris kodlaması başarısız oldu.",
+      "message_embed_failed": "Mesaj yerleştirme başarısız oldu: %v",
+      "message_too_large": "Mesaj boyutu izin verilen maksimum boyutu (8.388.607 bayt) aşıyor.",
+      "nil_random_source": "Rastgele kaynak boş olamaz: InitializePRNG(password) kullanın veya önceden tanımlanmış bir RandomSource sağlayın.",
+      "permutation_failed": "Katsayı permütasyonu oluşturulamadı: %v"
+    },
+    "log": {
+      "capacity_calculated": "hesaplanan kapasite katsayısı",
+      "coefficient_modified": "Katsayı değiştirildi",
+      "embed_complete": "F5 yerleştirme işlemi tamamlandı.",
+      "embed_start": "F5 yerleştirme işlemi başlatılıyor",
+      "header_embedded": "Mesaj başlığı gömülü",
+      "k_selected": "En uygun k parametresi seçildi.",
+      "permutation_generated": "Katsayı permütasyonu oluşturuldu",
+      "shrinkage_detected": "Küçülme tespit edildi, bit yeniden yerleştiriliyor."
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "katsayı dizisi boş.",
+      "empty_password": "Parola boş bırakılamaz.",
+      "file_size_exceeds_max": "Dosya boyutu %d, izin verilen maksimum boyut olan %d&#39;yi aşıyor.",
+      "incomplete_extraction": "Çıkarma işlemi tamamlanmadı: %d bayttan yalnızca %d bayt çıkarıldı.",
+      "insufficient_coefficients": "Çıkarma için yetersiz kullanılabilir katsayı: %d&#39;ye ihtiyaç var, %d elde edildi",
+      "invalid_coefficient_range": "%d indeksindeki %d katsayı değeri geçerli aralığın (-2048 ila 2047) dışındadır.",
+      "invalid_file_size": "Başlıkta geçersiz dosya boyutu %d (pozitif ve &lt;= %d olmalıdır)",
+      "invalid_k_parameter": "k parametresi %d geçerli aralığın dışında [1, 8]",
+      "permutation_failed": "Katsayı permütasyonu oluşturulamadı: %v"
+    }
+  }
+}

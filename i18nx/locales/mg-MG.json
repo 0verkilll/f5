@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "mila %d bits, ny fahafaha-mamokatra ambony indrindra amin&#39;ny k=1 dia %d bits",
+      "empty_coefficients": "tsy mety ho foana ny sombin-koefficient",
+      "empty_password": "tsy tokony ho foana ny tenimiafina",
+      "header_embed_failed": "tsy nahomby ny fampidirana ny lohatenin&#39;ny hafatra: %v",
+      "insufficient_capacity": "Lehibe loatra ny hafatra raha oharina amin&#39;ny fahafahan&#39;ny coefficient azo ampiasaina",
+      "insufficient_coefficients": "tsy ampy ny coefficient nandritra ny fampidirana: mila %d, nahazo %d",
+      "insufficient_header_coefficients": "tsy ampy ny coefficient azo ampiasaina amin&#39;ny fampidirana lohateny: mila 32 bits, %d coefficient azo ampiasaina ihany no hita",
+      "invalid_code_word": "tsy tokony ho foana ny teny kaody",
+      "invalid_coefficient_range": "tsy tafiditra ao anatin&#39;ny elanelana azo ampiasaina ny sandan&#39;ny koefisiena (-2048 hatramin&#39;ny 2047)",
+      "invalid_force_k": "ForceK tsy manan-kery: tsy maintsy 0 (auto) na 1-8",
+      "invalid_k_parameter": "Tsy maintsy eo anelanelan&#39;ny 1 sy 8 ny masontsivana k",
+      "matrix_encode_failed": "Tsy nahomby ny fandikana matrisa ho an&#39;ny teny kaody: %v",
+      "message_embed_failed": "tsy nahomby ny fampidirana hafatra: %v",
+      "message_too_large": "Mihoatra ny fetran&#39;ny haben&#39;ny hafatra azo atao (8,388,607 bytes)",
+      "nil_random_source": "Tsy tokony ho aotra ny loharano kisendrasendra: ampiasao ny InitializePRNG (tenimiafina) na omeo RandomSource efa voafafy mialoha",
+      "permutation_failed": "tsy nahavita namorona permutation coefficient: %v"
+    },
+    "log": {
+      "capacity_calculated": "Kajy ny fahafaha-mitahiry",
+      "coefficient_modified": "Koefisiena novaina",
+      "embed_complete": "Vita ny fametrahana F5",
+      "embed_start": "Manomboka ny fametrahana F5",
+      "header_embedded": "Lohatenin&#39;ny hafatra tafiditra",
+      "k_selected": "Voafantina ny masontsivana k tsara indrindra",
+      "permutation_generated": "Koefisiena permutation novokarina",
+      "shrinkage_detected": "Hita ny fihenan&#39;ny bit, mametraka azy indray"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "foana ny filaharan&#39;ny koefisiena",
+      "empty_password": "tsy tokony ho foana ny tenimiafina",
+      "file_size_exceeds_max": "Mihoatra ny habe ambony indrindra azo atao %d ny haben&#39;ny rakitra %d",
+      "incomplete_extraction": "tsy vita ny fitrandrahana: %d amin&#39;ny %d bytes ihany no nalaina",
+      "insufficient_coefficients": "tsy ampy ny coefficient azo ampiasaina amin&#39;ny fitrandrahana: mila %d, nahazo %d",
+      "invalid_coefficient_range": "Ny sandan&#39;ny koefisiena %d amin&#39;ny fanondroana %d dia ivelan&#39;ny elanelana azo ampiasaina (-2048 hatramin&#39;ny 2047)",
+      "invalid_file_size": "tsy mety ny haben&#39;ny rakitra %d ao amin&#39;ny lohateny (tsy maintsy tsara ary &lt;= %d)",
+      "invalid_k_parameter": "k parameter %d ivelan&#39;ny elanelana manan-kery [1, 8]",
+      "permutation_failed": "tsy nahavita namorona permutation coefficient: %v"
+    }
+  }
+}

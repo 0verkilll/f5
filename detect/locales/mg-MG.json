@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "sanda beta ivelan\u0026#39;ny faritra (tsy maintsy 0-1)",
+      "calibration_failed": "tsy nahomby ny calibration multi-QF",
+      "crop_too_large": "lehibe loatra ny haben\u0026#39;ny vokatra %d ho an\u0026#39;ny sary %dx%d",
+      "decode_failed": "tsy nahavita namaky ny sary JPEG",
+      "empty_histogram": "tsy misy data ny histograma",
+      "encoder_quality_failed": "tsy nahavita nametraka kalitao encoder",
+      "encoding_failed": "JPEG encoding tsy nahomby",
+      "extraction_failed": "tsy nahavita namoaka coefficient DCT",
+      "final_quality_out_of_range": "tsy tafiditra ao anatin\u0026#39;ny fetra ny kalitao farany (tsy maintsy 1-100)",
+      "invalid_beta": "Ny sandan\u0026#39;ny beta dia tsy ao anatin\u0026#39;ny fetra mety [0, 1]",
+      "invalid_dimensions": "refy sary tsy mety",
+      "invalid_dimensions_or_channels": "refy na fantsona tsy mety",
+      "invalid_quality": "Ny lafin-toetran\u0026#39;ny kalitao dia tsy ao anatin\u0026#39;ny faritra manan-kery [1, 100]",
+      "invalid_result": "kajy dia namoaka valiny isa tsy manan-kery",
+      "matrix_k_range": "matrix k dia tsy maintsy eo anelanelan\u0026#39;ny 1 sy 9",
+      "negative_crop_size": "tsy mety ho ratsy ny haben\u0026#39;ny vokatra",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "ny angona pixel dia nil",
+      "nil_rgb_pixels": "Ny angona pixel RGB dia tsy misy",
+      "nil_ycbcr_pixels": "Ny angona piksel YCbCr dia tsy misy",
+      "no_quality_factors": "tsy misy anton-javatra kalitao omena ho an\u0026#39;ny calibration",
+      "not_baseline_jpeg": "fa tsy JPEG fototra: F5 steganalysis dia mitaky JPEG fototra (SOF0)",
+      "panic_in_analyze": "nisy hadisoana tsy nampoizina nitranga nandritra ny fanadihadiana",
+      "panic_in_detect": "nisy lesoka tsy nampoizina nitranga nandritra ny fisavana",
+      "panic_recovered": "nisy hadisoana tsy nampoizina naverina",
+      "pixel_length_mismatch": "Ny halavan\u0026#39;ny angona piksel %d dia tsy mifanaraka amin\u0026#39;ny %d nandrasana ho an\u0026#39;ny sary %dx%d",
+      "quality_range": "tsy maintsy eo anelanelan\u0026#39;ny 1 sy 100 ny kalitao",
+      "stego_quality_out_of_range": "stego kalitao ivelan\u0026#39;ny faritra (tokony ho 1-100)",
+      "test_quality_out_of_range": "kalitaon\u0026#39;ny fitsapana ivelan\u0026#39;ny faritra (tokony ho 1-100)",
+      "unknown": "nisy lesoka tsy fantatra",
+      "validation_failed": "tsy nahomby ny fanamafisana ny fampidirana"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "tsy nampihatra sivana blur",
+      "convert_to_rgb_failed": "tsy nahavita niova ho toerana loko RGB",
+      "convert_to_ycbcr_failed": "tsy nahavita niova ho habaka loko YCbCr",
+      "crop_image_failed": "tsy nahavita nanapaka sary",
+      "decode_stego_image_failed": "tsy nahavita namadika sary stego",
+      "estimate_beta_failed": "tsy nahavita nanombana ny sandan\u0026#39;ny beta",
+      "estimate_cover_histogram_failed": "tsy nahavita nanombantombana ny histograma fonony",
+      "extract_cover_coefficients_failed": "tsy nahavita naka ny coefficient fonony",
+      "extract_stego_coefficients_failed": "tsy nahavita naka coefficient stego",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "tsy nahavita namerina ny sary"
+    },
+    "validation": {
+      "dimension_overflow": "fihoaran\u0026#39;ny refy: %dx %d dia mihoatra ny sanda integer ambony indrindra",
+      "dimension_too_large": "Ny haben\u0026#39;ny %s %d dia mihoatra ny sanda ambony indrindra azo atao amin\u0026#39;ny %d",
+      "image_empty": "banga ny angona sary",
+      "image_nil": "tsy misy angon-drakitra momba ny sary",
+      "image_too_large": "Ny haben\u0026#39;ny sary %d dia mihoatra ny haben\u0026#39;ny %d bytes ambony indrindra",
+      "image_too_small": "Ny haben\u0026#39;ny sary %d dia eo ambanin\u0026#39;ny haben\u0026#39;ny %d bytes kely indrindra ilaina",
+      "invalid_beta_value": "Ny kajy beta dia niteraka valiny tsy mety (NaN na Inf)",
+      "invalid_channels": "isan\u0026#39;ny fantsona tsy mety: %d (tokony ho tsara)",
+      "invalid_confidence": "Ny kajy fahatokisana dia niteraka valiny tsy mety (NaN na Inf)",
+      "invalid_epsilon": "sanda epsilon tsy mety: %v (tokony ho voafetra sy amin\u0026#39;ny elanelana [0, 1])",
+      "invalid_message_length": "Ny kajy ny halavan\u0026#39;ny hafatra dia niteraka valiny tsy mety (ratsy na NaN/Inf)",
+      "missing_eoi": "JPEG tsy mety: tsy hita ny marika EOI",
+      "missing_soi": "JPEG tsy mety: tsy misy marika SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "የቅድመ-ይሁንታ ዋጋ ከክልል ውጭ (0-1 መሆን አለበት)",
+      "calibration_failed": "ባለብዙ-QF ልኬት አልተሳካም።",
+      "crop_too_large": "የሰብል መጠን %d ለ%dx%d ምስል በጣም ትልቅ ነው።",
+      "decode_failed": "የJPEG ምስልን መፍታት አልተሳካም።",
+      "empty_histogram": "ሂስቶግራም ምንም ውሂብ የለውም",
+      "encoder_quality_failed": "የመቀየሪያ ጥራት ማዘጋጀት አልተሳካም።",
+      "encoding_failed": "JPEG ኮድ ማድረግ አልተሳካም።",
+      "extraction_failed": "የዲሲቲ ውህዶችን ማውጣት አልቻለም",
+      "final_quality_out_of_range": "የመጨረሻው ጥራት ከክልል ውጪ (ከ1-100 መሆን አለበት)",
+      "invalid_beta": "የቅድመ-ይሁንታ ዋጋ ከትክክለኛ ክልል ውጭ ነው [0, 1]",
+      "invalid_dimensions": "ልክ ያልሆነ የምስል ልኬቶች",
+      "invalid_dimensions_or_channels": "ልክ ያልሆኑ ልኬቶች ወይም ሰርጦች",
+      "invalid_quality": "የጥራት ደረጃ ከትክክለኛ ክልል ውጭ ነው [1, 100]",
+      "invalid_result": "ስሌት ልክ ያልሆነ የቁጥር ውጤት አስገኝቷል።",
+      "matrix_k_range": "ማትሪክስ k በ1 እና 9 መካከል መሆን አለበት።",
+      "negative_crop_size": "የሰብል መጠን አሉታዊ ሊሆን አይችልም",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "የፒክሰል መረጃ ዜሮ ነው።",
+      "nil_rgb_pixels": "RGB ፒክሴል ዳታ ዜሮ ነው።",
+      "nil_ycbcr_pixels": "የYCbCr ፒክሰል ውሂብ ዜሮ ነው።",
+      "no_quality_factors": "ለካሊብሬሽን ምንም የጥራት ምክንያቶች አልተሰጡም።",
+      "not_baseline_jpeg": "የመነሻ መስመር አይደለም JPEG፡ F5 steganalysis የመነሻ መስመር JPEG (SOF0) ያስፈልገዋል",
+      "panic_in_analyze": "በመተንተን ወቅት ያልተጠበቀ ስህተት ተከስቷል",
+      "panic_in_detect": "በማግኘቱ ወቅት ያልተጠበቀ ስህተት ተፈጥሯል።",
+      "panic_recovered": "ያልተጠበቀ ስህተት ተመልሷል",
+      "pixel_length_mismatch": "የፒክሰል ውሂብ ርዝመት %d ከተጠበቀው %d ለ%dx%d ምስል ጋር አይዛመድም።",
+      "quality_range": "ጥራት በ 1 እና 100 መካከል መሆን አለበት",
+      "stego_quality_out_of_range": "የስቴጎ ጥራት ከክልል ውጪ (ከ1-100 መሆን አለበት)",
+      "test_quality_out_of_range": "የሙከራ ጥራት ከክልል ውጪ (ከ1-100 መሆን አለበት)",
+      "unknown": "ያልታወቀ ስህተት ተከስቷል።",
+      "validation_failed": "የግቤት ማረጋገጫ አልተሳካም።"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "ብዥታ ማጣሪያን መተግበር አልተሳካም።",
+      "convert_to_rgb_failed": "ወደ RGB የቀለም ቦታ መቀየር አልተሳካም።",
+      "convert_to_ycbcr_failed": "ወደ YCbCr የቀለም ቦታ መቀየር አልተሳካም",
+      "crop_image_failed": "ምስል መከርከም አልተሳካም።",
+      "decode_stego_image_failed": "የስቲጎ ምስልን መፍታት አልተሳካም።",
+      "estimate_beta_failed": "የቅድመ-ይሁንታ ዋጋ መገመት አልቻለም",
+      "estimate_cover_histogram_failed": "የሽፋን ሂስቶግራምን መገመት አልቻለም",
+      "extract_cover_coefficients_failed": "የሽፋን ቅንጅቶችን ማውጣት አልተሳካም",
+      "extract_stego_coefficients_failed": "ስቴጎ ኮፊፊሸንስ ማውጣት አልተሳካም።",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "ምስልን እንደገና መጫን አልተሳካም።"
+    },
+    "validation": {
+      "dimension_overflow": "ልኬት የትርፍ ፍሰት፡ %dx %d ከፍተኛውን የኢንቲጀር እሴት ይበልጣል",
+      "dimension_too_large": "%s ልኬት %d ከሚፈቀደው %d እሴት ይበልጣል",
+      "image_empty": "የምስል ውሂብ ባዶ ነው።",
+      "image_nil": "የምስል መረጃ ዜሮ ነው",
+      "image_too_large": "የምስል መጠን %d ከሚፈቀደው %d ባይት መጠን ይበልጣል",
+      "image_too_small": "የምስል መጠን %d ከሚፈለገው ዝቅተኛው የ%d ባይት መጠን በታች ነው።",
+      "invalid_beta_value": "የቅድመ-ይሁንታ ስሌት ልክ ያልሆነ ውጤት አስገኝቷል (NaN ወይም Inf)",
+      "invalid_channels": "ልክ ያልሆነ የሰርጥ ብዛት፡ %d (አዎንታዊ መሆን አለበት)",
+      "invalid_confidence": "የመተማመን ስሌት ልክ ያልሆነ ውጤት አስገኝቷል (NaN ወይም Inf)",
+      "invalid_epsilon": "ልክ ያልሆነ የኤፒሲሎን እሴት፡ %v (የተወሰነ እና በክልል ውስጥ መሆን አለበት [0, 1])",
+      "invalid_message_length": "የመልእክት ርዝመት ስሌት ልክ ያልሆነ ውጤት አስገኝቷል (አሉታዊ ወይም ኤንኤን/ኢንፍ)",
+      "missing_eoi": "ልክ ያልሆነ JPEG፡ የEOI ምልክት ማድረጊያ ይጎድላል",
+      "missing_soi": "ልክ ያልሆነ JPEG፡ የ SOI ምልክት ማድረጊያ ይጎድላል",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

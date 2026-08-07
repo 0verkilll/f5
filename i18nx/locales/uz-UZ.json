@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "%d bit kerak, k=1 da maksimal sig&#39;im %d bit",
+      "empty_coefficients": "koeffitsient bo&#39;lagi bo&#39;sh bo&#39;lmasligi kerak",
+      "empty_password": "parol bo&#39;sh bo&#39;lmasligi kerak",
+      "header_embed_failed": "Xabar sarlavhasini joylashtirishda xatolik yuz berdi: %v",
+      "insufficient_capacity": "Xabar mavjud koeffitsient sig&#39;imi uchun juda katta",
+      "insufficient_coefficients": "joylashtirish paytida koeffitsientlar yetarli emas: %d kerak, %d olindi",
+      "insufficient_header_coefficients": "Sarlavha joylashtirish uchun yetarli bo&#39;lmagan foydalanish koeffitsientlari: 32 bit kerak, faqat %d ta foydalanish koeffitsienti topildi",
+      "invalid_code_word": "kod so&#39;zi bo&#39;sh bo&#39;lmasligi kerak",
+      "invalid_coefficient_range": "koeffitsient qiymati amal qiladigan diapazondan tashqarida (-2048 dan 2047 gacha)",
+      "invalid_force_k": "ForceK noto&#39;g&#39;ri: 0 (avtomatik) yoki 1-8 bo&#39;lishi kerak",
+      "invalid_k_parameter": "k parametri 1 va 8 orasida bo&#39;lishi kerak",
+      "matrix_encode_failed": "%v kod so&#39;zi uchun matritsa kodlash muvaffaqiyatsiz tugadi",
+      "message_embed_failed": "%v xabarini joylashtirishda xatolik yuz berdi",
+      "message_too_large": "xabar hajmi ruxsat etilgan maksimal hajmdan oshib ketdi (8,388,607 bayt)",
+      "nil_random_source": "tasodifiy manba nolga teng bo&#39;lishi mumkin emas: InitializePRNG(password) dan foydalaning yoki oldindan urug&#39;langan RandomSource ni taqdim eting",
+      "permutation_failed": "%v koeffitsient permutatsiyasini yaratishda xatolik yuz berdi"
+    },
+    "log": {
+      "capacity_calculated": "Koeffitsient sig&#39;imi hisoblandi",
+      "coefficient_modified": "Koeffitsient o&#39;zgartirildi",
+      "embed_complete": "F5 joylash tugallandi",
+      "embed_start": "F5 ichki o&#39;rnatish boshlanmoqda",
+      "header_embedded": "Xabar sarlavhasi joylashtirilgan",
+      "k_selected": "Optimal k parametri tanlandi",
+      "permutation_generated": "Koeffitsient permutatsiyasi yaratildi",
+      "shrinkage_detected": "Qisqarish aniqlandi, bit qayta joylashtirildi"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "koeffitsientlar massivi bo&#39;sh",
+      "empty_password": "parol bo&#39;sh bo&#39;lmasligi kerak",
+      "file_size_exceeds_max": "%d fayl hajmi ruxsat etilgan maksimal hajmdan %d dan oshib ketdi",
+      "incomplete_extraction": "ajratib olish tugallanmagan: faqat %d baytdan %d tasi ajratib olindi",
+      "insufficient_coefficients": "ajratib olish uchun yetarli bo&#39;lmagan foydalanish koeffitsientlari: %d kerak, %d oldim",
+      "invalid_coefficient_range": "%d indeksidagi %d koeffitsient qiymati amal qiladigan diapazondan tashqarida (-2048 dan 2047 gacha)",
+      "invalid_file_size": "Sarlavhada noto&#39;g&#39;ri fayl hajmi %d (musbat va &lt;= %d bo&#39;lishi kerak)",
+      "invalid_k_parameter": "k parametri %d amal qilish muddati tugagan diapazondan tashqarida [1, 8]",
+      "permutation_failed": "%v koeffitsient permutatsiyasini yaratishda xatolik yuz berdi"
+    }
+  }
+}

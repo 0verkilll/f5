@@ -1,0 +1,346 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      :root {
+        --bg: #14181f;
+        --panel: #1b2330;
+        --hover: #232d3a;
+        --well: #0d1117;
+        --border: #2a3340;
+        --border-hi: #3a4658;
+        --text: #e7ecf5;
+        --muted: #c2cdda;
+        --faint: #aab6c6;
+        --gold: #ffd24a;
+        --gold-dim: #caa636;
+        --strong: #ff7a7d;
+        --partial: #ffc266;
+        --green: #7fc8a0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        width: 300px;
+        margin: 0;
+        font: 13px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: var(--bg);
+        color: var(--text);
+      }
+      header {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        padding: 12px 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      header .brand b {
+        font-size: 15px;
+        letter-spacing: 0.02em;
+        color: var(--gold);
+      }
+      header .sub {
+        color: var(--faint);
+        font-size: 12px;
+        margin-top: 2px;
+      }
+      .gear {
+        flex: none;
+        margin-left: 8px;
+        padding: 4px 6px;
+        border: 1px solid transparent;
+        border-radius: 8px;
+        background: transparent;
+        color: var(--muted);
+        cursor: pointer;
+        font: inherit;
+        font-size: 15px;
+        line-height: 1;
+      }
+      .gear:hover {
+        background: var(--hover);
+        border-color: var(--border-hi);
+        color: var(--text);
+      }
+      .gear:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 1px;
+      }
+
+      /* --- live summary --- */
+      #summary {
+        padding: 10px 14px;
+        border-bottom: 1px solid var(--border);
+      }
+      .muted-line {
+        color: var(--muted);
+        font-size: 12.5px;
+        padding: 4px 0;
+      }
+      .stat {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        padding: 5px 0;
+      }
+      .stat span {
+        color: var(--muted);
+      }
+      .stat b {
+        font-variant-numeric: tabular-nums;
+        color: var(--text);
+      }
+      .stat.big b {
+        font-size: 20px;
+        line-height: 1;
+      }
+      .stat b.strong {
+        color: var(--strong);
+      }
+      .stat b.partial {
+        color: var(--partial);
+      }
+      .stat b.suspect {
+        color: var(--partial);
+      }
+      .stat b.gold {
+        color: var(--gold);
+      }
+      .stat b.muted {
+        color: var(--faint);
+      }
+      .ok-line {
+        color: var(--green);
+        font-size: 12px;
+        padding: 5px 0 1px;
+      }
+
+      /* --- live deep-scan progress --- */
+      .progress-wrap {
+        padding: 4px 0 2px;
+      }
+      .progress-label {
+        color: var(--gold);
+        font-size: 12.5px;
+        font-variant-numeric: tabular-nums;
+        margin-bottom: 6px;
+        line-height: 1.3;
+      }
+      .progress-track {
+        position: relative;
+        height: 7px;
+        background: var(--well);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .progress-fill {
+        position: relative;
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, #caa636, #ffd24a);
+        border-radius: 4px;
+        transition: width 0.35s ease;
+      }
+      .progress-fill::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          rgba(255, 255, 255, 0) 0%,
+          rgba(255, 255, 255, 0.35) 50%,
+          rgba(255, 255, 255, 0) 100%
+        );
+        transform: translateX(-100%);
+        animation: sheen 1.4s linear infinite;
+      }
+      @keyframes sheen {
+        to {
+          transform: translateX(100%);
+        }
+      }
+      .f5-live {
+        color: var(--gold);
+        font-size: 12.5px;
+        font-variant-numeric: tabular-nums;
+        padding: 8px 0 2px;
+      }
+      .f5-live b {
+        font-variant-numeric: tabular-nums;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .progress-fill {
+          transition: none;
+        }
+        .progress-fill::after {
+          animation: none;
+        }
+      }
+
+      /* --- toggles --- */
+      .toggles {
+        padding: 6px 14px 8px;
+        border-bottom: 1px solid var(--border);
+      }
+      .toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 8px 0;
+      }
+      .toggle .label {
+        min-width: 0;
+      }
+      .toggle .t-title {
+        font-size: 12.5px;
+        color: var(--text);
+      }
+      .toggle .t-desc {
+        color: var(--faint);
+        font-size: 12px;
+        margin-top: 1px;
+        line-height: 1.4;
+      }
+      /* iOS-style switch built from a checkbox */
+      .switch {
+        position: relative;
+        flex: none;
+        width: 38px;
+        height: 22px;
+        display: inline-block;
+      }
+      .switch input {
+        position: absolute;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        cursor: pointer;
+      }
+      .switch .track {
+        position: absolute;
+        inset: 0;
+        background: var(--hover);
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        transition: background 0.15s, border-color 0.15s;
+      }
+      .switch .knob {
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 16px;
+        height: 16px;
+        background: var(--faint);
+        border-radius: 50%;
+        transition: transform 0.15s, background 0.15s;
+      }
+      .switch input:checked + .track {
+        background: var(--gold-dim);
+        border-color: var(--gold);
+      }
+      .switch input:checked + .track + .knob {
+        transform: translateX(16px);
+        background: var(--gold);
+      }
+      .switch input:focus-visible + .track {
+        outline: 2px solid var(--gold);
+        outline-offset: 1px;
+      }
+
+      /* --- actions --- */
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 14px 6px;
+      }
+      button.act {
+        flex: 1 1 calc(50% - 4px);
+        padding: 9px;
+        border: 1px solid var(--border);
+        background: var(--panel);
+        color: var(--text);
+        border-radius: 10px;
+        cursor: pointer;
+        font: inherit;
+        font-size: 12.5px;
+        transition: background 0.12s, border-color 0.12s;
+      }
+      button.act:hover:not(:disabled) {
+        background: var(--hover);
+        border-color: var(--border-hi);
+      }
+      button.act:focus-visible {
+        outline: 2px solid var(--gold);
+        outline-offset: 1px;
+      }
+      button.act:disabled {
+        opacity: 0.55;
+        cursor: default;
+      }
+      button.act.primary {
+        flex-basis: 100%;
+        background: var(--gold);
+        border-color: var(--gold);
+        color: #1a1405;
+        font-weight: 600;
+      }
+      button.act.primary:hover:not(:disabled) {
+        background: var(--gold-dim);
+        border-color: var(--gold-dim);
+      }
+      button.act.primary .hint {
+        font-weight: 400;
+        opacity: 0.8;
+      }
+      button.act.wide {
+        flex-basis: 100%;
+      }
+
+      #note {
+        padding: 8px 14px 12px;
+        color: var(--faint);
+        font-size: 12px;
+        line-height: 1.45;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <b>F5 Scanner</b>
+        <div class="sub">f5.jar / PixelKnot fingerprint detector</div>
+      </div>
+      <button id="gear" class="gear" title="Settings" aria-label="Settings">⚙</button>
+    </header>
+
+    <div id="summary">
+      <div class="muted-line">scanning…</div>
+    </div>
+
+    <div id="toggles" class="toggles"></div>
+
+    <div class="actions">
+      <button id="deep" class="act primary">
+        Neural deep scan <span class="hint">— slower, full analysis</span>
+      </button>
+      <button id="rescan" class="act">Rescan</button>
+      <button id="gallery" class="act">View all images</button>
+    </div>
+
+    <div id="note">
+      A fingerprint means an image <i>could</i> carry F5 — it was made by an F5
+      tool. Neural deep scan is slower but matches the full <code>f5</code>
+      analysis (neural ensemble + recompression gate). All scanning is
+      on-device; no image leaves your browser.
+    </div>
+
+    <script src="settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

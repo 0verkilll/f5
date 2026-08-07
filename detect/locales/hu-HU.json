@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "a béta érték a tartományon kívül esik (0-1-nek kell lennie)",
+      "calibration_failed": "több QF kalibráció sikertelen",
+      "crop_too_large": "A %d kivágási méret túl nagy %dx%d képhez",
+      "decode_failed": "Nem sikerült dekódolni a JPEG képet",
+      "empty_histogram": "hisztogram nem tartalmaz adatokat",
+      "encoder_quality_failed": "nem sikerült beállítani a kódoló minőségét",
+      "encoding_failed": "JPEG kódolás sikertelen",
+      "extraction_failed": "nem sikerült kinyerni a DCT együtthatókat",
+      "final_quality_out_of_range": "a végső minőség a tartományon kívül esik (1-100 között kell lennie)",
+      "invalid_beta": "A béta érték kívül esik az érvényes tartományon [0, 1]",
+      "invalid_dimensions": "érvénytelen képméretek",
+      "invalid_dimensions_or_channels": "érvénytelen dimenziók vagy csatornák",
+      "invalid_quality": "a minőségi tényező kívül esik az érvényes tartományon [1, 100]",
+      "invalid_result": "a számítás érvénytelen numerikus eredményt adott",
+      "matrix_k_range": "a k mátrixnak 1 és 9 között kell lennie",
+      "negative_crop_size": "a termésméret nem lehet negatív",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "a pixeladatok nullák",
+      "nil_rgb_pixels": "Az RGB pixeladatok nullák",
+      "nil_ycbcr_pixels": "Az YCbCr pixeladatok nullák",
+      "no_quality_factors": "nincsenek megadva minőségi tényezők a kalibráláshoz",
+      "not_baseline_jpeg": "nem alap JPEG: az F5 szteganalízishez alap JPEG (SOF0) szükséges",
+      "panic_in_analyze": "váratlan hiba történt az elemzés során",
+      "panic_in_detect": "váratlan hiba történt az észlelés során",
+      "panic_recovered": "egy váratlan hibát sikerült helyreállítani",
+      "pixel_length_mismatch": "A %d pixel adathossz nem egyezik a várt %d-vel a %dx%d kép esetében",
+      "quality_range": "a minőségnek 1 és 100 között kell lennie",
+      "stego_quality_out_of_range": "A stego minősége a tartományon kívül esik (1-100 között kell lennie)",
+      "test_quality_out_of_range": "a teszt minősége a tartományon kívül esik (1-100 között kell lennie)",
+      "unknown": "ismeretlen hiba történt",
+      "validation_failed": "beviteli ellenőrzés sikertelen"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "nem sikerült alkalmazni az elmosódás szűrőt",
+      "convert_to_rgb_failed": "nem sikerült RGB színtérbe konvertálni",
+      "convert_to_ycbcr_failed": "nem sikerült YCbCr színtérbe konvertálni",
+      "crop_image_failed": "nem sikerült a képet kivágni",
+      "decode_stego_image_failed": "Nem sikerült dekódolni a stego képet",
+      "estimate_beta_failed": "nem sikerült megbecsülni a béta értéket",
+      "estimate_cover_histogram_failed": "nem sikerült megbecsülni a fedési hisztogramot",
+      "extract_cover_coefficients_failed": "nem sikerült kinyerni a fedési együtthatókat",
+      "extract_stego_coefficients_failed": "nem sikerült kinyerni a stego-együtthatókat",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "nem sikerült újratömöríteni a képet"
+    },
+    "validation": {
+      "dimension_overflow": "dimenzió túlcsordulás: %dx %d meghaladná a maximális egész számot",
+      "dimension_too_large": "%s méret %d meghaladja a maximálisan megengedett %d értéket",
+      "image_empty": "a képadatok üresek",
+      "image_nil": "a képadatok nullák",
+      "image_too_large": "A kép mérete (%d) meghaladja a maximálisan megengedett %d bájtot",
+      "image_too_small": "A kép mérete (%d) a minimálisan szükséges %d bájt alatt van.",
+      "invalid_beta_value": "A béta számítás érvénytelen eredményt adott (NaN vagy Inf)",
+      "invalid_channels": "érvénytelen csatornaszám: %d (pozitívnak kell lennie)",
+      "invalid_confidence": "A megbízhatósági számítás érvénytelen eredményt adott (NaN vagy Inf)",
+      "invalid_epsilon": "érvénytelen epszilon érték: %v (végesnek kell lennie és a [0, 1] tartományban kell lennie)",
+      "invalid_message_length": "Az üzenethossz kiszámítása érvénytelen eredményt adott (negatív vagy NaN/Inf)",
+      "missing_eoi": "érvénytelen JPEG: hiányzik az EOI-jelölő",
+      "missing_soi": "érvénytelen JPEG: hiányzó SOI-jelölő",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

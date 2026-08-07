@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "ngidinga ama-bits angu-%d, umthamo omkhulu ku-k=1 yi-bits engu-%d",
+      "empty_coefficients": "isilayidi se-coefficient asikwazi ukungabi nalutho",
+      "empty_password": "iphasiwedi ayikwazi ukungabi nalutho",
+      "header_embed_failed": "yehlulekile ukushumeka isihloko somlayezo: %v",
+      "insufficient_capacity": "umlayezo mkhulu kakhulu kumthamo we-coefficient otholakalayo",
+      "insufficient_coefficients": "ama-coefficient anganele ngesikhathi sokushumeka: kudingeka %d, ngithole %d",
+      "insufficient_header_coefficients": "ama-coefficient anganele okusebenziseka kokushumeka kwekhanda: kudingeka ama-bits angu-32, kutholakale ama-coefficients asebenzisekayo angu-%d kuphela",
+      "invalid_code_word": "ikhodi yegama ayikwazi ukungabi nalutho",
+      "invalid_coefficient_range": "inani le-coefficient lingaphandle kobubanzi obuvumelekile (-2048 kuya ku-2047)",
+      "invalid_force_k": "I-ForceK engavumelekile: kumele ibe ngu-0 (ngokuzenzakalela) noma u-1-8",
+      "invalid_k_parameter": "ipharamitha ka-k kumele ibe phakathi kuka-1 no-8",
+      "matrix_encode_failed": "ukufaka ikhodi ye-matrix kwehlulekile ku-code word: %v",
+      "message_embed_failed": "yehlulekile ukushumeka umlayezo: %v",
+      "message_too_large": "usayizi womlayezo udlula inani eliphezulu elivunyelwe (amabhayithi angu-8,388,607)",
+      "nil_random_source": "umthombo ongahleliwe awukwazi ukuba yize: sebenzisa i-InitializePRNG(password) noma unikeze i-RandomSource ehlwanyelwe kusengaphambili",
+      "permutation_failed": "yehlulekile ukukhiqiza i-coefficient permutation: %v"
+    },
+    "log": {
+      "capacity_calculated": "Umthamo we-coefficient ubaliwe",
+      "coefficient_modified": "I-Coefficient ishintshiwe",
+      "embed_complete": "Ukushumeka kwe-F5 kuqediwe",
+      "embed_start": "Ukuqala ukushumeka kwe-F5",
+      "header_embedded": "Isihloko somlayezo sifakiwe",
+      "k_selected": "Kukhethwe ipharamitha ye-k efanele",
+      "permutation_generated": "I-Coefficient permutation ekhiqizwe",
+      "shrinkage_detected": "Kutholwe ukushwabana, kufakwa kabusha i-bit"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "uhlu lwe-coefficient alunalutho",
+      "empty_password": "iphasiwedi ayikwazi ukungabi nalutho",
+      "file_size_exceeds_max": "usayizi wefayela %d udlula usayizi omkhulu ovunyelwe %d",
+      "incomplete_extraction": "ukukhishwa akukaqedwa: kukhishwe ama-byte angu-%d kuphela angu-%d",
+      "insufficient_coefficients": "ama-coefficient anganele okusetshenziswa ukuze kukhishwe: kudingeka %d, ngithole %d",
+      "invalid_coefficient_range": "inani le-coefficient %d ku-index %d alikho ebangeni elivumelekile (-2048 kuya ku-2047)",
+      "invalid_file_size": "usayizi wefayela ongavumelekile %d kusihloko (kumele ube mhlophe futhi &lt;= %d)",
+      "invalid_k_parameter": "ipharamitha ka-k %d ngaphandle kobubanzi obuvumelekile [1, 8]",
+      "permutation_failed": "yehlulekile ukukhiqiza i-coefficient permutation: %v"
+    }
+  }
+}

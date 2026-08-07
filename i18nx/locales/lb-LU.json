@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "brauch %d Bits, maximal Kapazitéit bei k=1 ass %d Bits",
+      "empty_coefficients": "Koeffizient-Scheif däerf net eidel sinn",
+      "empty_password": "Passwuert däerf net eidel sinn",
+      "header_embed_failed": "Konnt d&#39;Noriicht-Header net abannen: %v",
+      "insufficient_capacity": "Message ze grouss fir déi verfügbar Koeffizientkapazitéit",
+      "insufficient_coefficients": "net genuch Koeffizienten beim Embedding: %d gebraucht, %d kritt",
+      "insufficient_header_coefficients": "net genuch brauchbar Koeffizienten fir Header-Embedding: brauch 32 Bits, nëmmen %d brauchbar Koeffizienten fonnt",
+      "invalid_code_word": "Codewuert däerf net eidel sinn",
+      "invalid_coefficient_range": "Koeffizientwäert ausserhalb vum gültege Beräich (-2048 bis 2047)",
+      "invalid_force_k": "Ongülteg ForceK: muss 0 (automatesch) oder 1-8 sinn",
+      "invalid_k_parameter": "De Parameter k muss tëscht 1 an 8 leien",
+      "matrix_encode_failed": "Matrixkodéierung fir Codewuert feelgeschloen: %v",
+      "message_embed_failed": "Konnt d&#39;Noriicht net abannen: %v",
+      "message_too_large": "D&#39;Gréisst vun der Noriicht iwwerschreit déi maximal erlaabt Gréisst (8.388.607 Bytes)",
+      "nil_random_source": "Zoufälleg Quell kann net null sinn: benotzt InitializePRNG(Passwuert) oder gitt eng virgesiedete RandomSource un.",
+      "permutation_failed": "Konnt d&#39;Koeffizientpermutatioun net generéieren: %v"
+    },
+    "log": {
+      "capacity_calculated": "Koeffizientkapazitéit berechent",
+      "coefficient_modified": "Koeffizient geännert",
+      "embed_complete": "F5 Embeddedung ofgeschloss",
+      "embed_start": "F5 Embedding starten",
+      "header_embedded": "Message Header agebett",
+      "k_selected": "Optimalen k-Parameter ausgewielt",
+      "permutation_generated": "Generéiert Koeffizientpermutatioun",
+      "shrinkage_detected": "Schrumpfung festgestallt, Bit nees agebaut"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "Koeffizientarray ass eidel",
+      "empty_password": "Passwuert däerf net eidel sinn",
+      "file_size_exceeds_max": "Dateigréisst %d iwwerschreit déi maximal erlaabt Gréisst %d",
+      "incomplete_extraction": "Extraktioun onkomplett: nëmmen %d vun %d Bytes extrahéiert",
+      "insufficient_coefficients": "net genuch brauchbar Koeffizienten fir d&#39;Extraktioun: %d gebraucht, %d kritt",
+      "invalid_coefficient_range": "De Koeffizientwäert %d beim Index %d ass ausserhalb vum gültege Beräich (-2048 bis 2047)",
+      "invalid_file_size": "Ongülteg Dateigréisst %d am Header (muss positiv sinn a &lt;= %d)",
+      "invalid_k_parameter": "k Parameter %d baussent dem gültege Beräich [1, 8]",
+      "permutation_failed": "Konnt d&#39;Koeffizientpermutatioun net generéieren: %v"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "арзиши бета берун аз диапазон (бояд 0-1 бошад)",
+      "calibration_failed": "калибровкаи чандкаратаи QF ноком шуд",
+      "crop_too_large": "Андозаи буридани %d барои %dx%d тасвир хеле калон аст",
+      "decode_failed": "рамзи JPEG-ро кушода натавонист",
+      "empty_histogram": "гистограмма ягон маълумот надорад",
+      "encoder_quality_failed": "сифати рамзгузорро муқаррар карда натавонист",
+      "encoding_failed": "Рамзгузории JPEG ноком шуд",
+      "extraction_failed": "коэффициентхои ДКТ-ро бароварда натавонист",
+      "final_quality_out_of_range": "сифати ниҳоӣ берун аз диапазон (бояд 1-100 бошад)",
+      "invalid_beta": "арзиши бета аз доираи эътибор берун аст [0, 1]",
+      "invalid_dimensions": "андозаҳои тасвири нодуруст",
+      "invalid_dimensions_or_channels": "андозаҳо ё каналҳои нодуруст",
+      "invalid_quality": "омили сифат аз диапазони эътиборнок берун аст [1, 100]",
+      "invalid_result": "ҳисоб натиҷаи рақамии беэътибор дод",
+      "matrix_k_range": "матритсаи k бояд аз 1 то 9 бошад",
+      "negative_crop_size": "андозаи зироат манфӣ буда наметавонад",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "маълумоти пиксел сифр аст",
+      "nil_rgb_pixels": "Маълумоти пикселии RGB сифр аст",
+      "nil_ycbcr_pixels": "Маълумоти пикселии YCbCr сифр аст",
+      "no_quality_factors": "омилҳои сифат барои калибрченкунӣ пешбинӣ нашудаанд",
+      "not_baseline_jpeg": "на JPEG ибтидоӣ: стеганализи F5 JPEG асосиро талаб мекунад (SOF0)",
+      "panic_in_analyze": "ҳангоми таҳлил хатогии ғайричашмдошт рух дод",
+      "panic_in_detect": "ҳангоми ошкор хатои ғайричашмдошт рух дод",
+      "panic_recovered": "хатои ғайричашмдошт барқарор карда шуд",
+      "pixel_length_mismatch": "дарозии маълумоти пикселии %d ба %d барои %dx%d тасвири пешбинишуда мувофиқат намекунад",
+      "quality_range": "сифат бояд аз 1 то 100 бошад",
+      "stego_quality_out_of_range": "сифати stego берун аз диапазон (бояд 1-100 бошад)",
+      "test_quality_out_of_range": "сифати санҷиш берун аз диапазон (бояд 1-100 бошад)",
+      "unknown": "хатои номаълум ба амал омад",
+      "validation_failed": "тасдиқи вуруд натавонист"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "филтри норавшанро татбиқ карда натавонист",
+      "convert_to_rgb_failed": "ба фазои ранги RGB табдил дода натавонист",
+      "convert_to_ycbcr_failed": "ба фазои ранги YCbCr табдил дода натавонист",
+      "crop_image_failed": "ба буридани тасвир муяссар нашуд",
+      "decode_stego_image_failed": "тасвири стегоро рамзкушоӣ карда натавонист",
+      "estimate_beta_failed": "арзиши бетаро ҳисоб карда натавонист",
+      "estimate_cover_histogram_failed": "гистограммаи сарпӯшро ҳисоб карда натавонист",
+      "extract_cover_coefficients_failed": "коэффи-циентхои коэффициентро бароварда натавонист",
+      "extract_stego_coefficients_failed": "коэффициентхои стегоро бароварда натавонист",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "тасвирро аз нав фишурда натавонист"
+    },
+    "validation": {
+      "dimension_overflow": "изофабори андоза: %dx %d аз арзиши ҳадди бутун зиёд хоҳад буд",
+      "dimension_too_large": "Андозаи %s %d аз ҳадди иҷозатдодашудаи %d зиёд аст",
+      "image_empty": "маълумоти тасвир холӣ аст",
+      "image_nil": "маълумоти тасвирӣ сифр аст",
+      "image_too_large": "андозаи тасвир %d аз андозаи ҳадди иҷозатдодашудаи %d байт зиёд аст",
+      "image_too_small": "андозаи тасвир %d аз андозаи ҳадди ақали талабшавандаи %d байт камтар аст",
+      "invalid_beta_value": "Ҳисобкунии бета натиҷаи беэътибор дод (NaN ё Inf)",
+      "invalid_channels": "Шумораи каналҳои нодуруст: %d (бояд мусбат бошад)",
+      "invalid_confidence": "Ҳисобкунии эътимод натиҷаи беэътибор дод (NaN ё Inf)",
+      "invalid_epsilon": "арзиши эпсилон беэътибор: %v (бояд ниҳоӣ ва дар доираи [0, 1] бошад)",
+      "invalid_message_length": "Ҳисобкунии дарозии паём натиҷаи нодуруст дод (манфӣ ё NaN/Inf)",
+      "missing_eoi": "JPEG нодуруст: нишони EOI гум шудааст",
+      "missing_soi": "JPEG нодуруст: нишони SOI гум шудааст",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

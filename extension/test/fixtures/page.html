@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>F5 Scanner test page</title>
+    <style>
+      img { width: 400px; height: auto; display: block; margin: 12px 0; }
+    </style>
+  </head>
+  <body>
+    <h1>Page with one stego JPEG and one clean JPEG</h1>
+    <!-- Same-origin (served by test/server.js) so the content script + offscreen
+         doc can fetch the real bytes. The f5jar image carries the f5.jar
+         fingerprint (level 3); the clean image does not. -->
+    <img id="stego" src="f5jar.jpg" alt="stego" />
+    <img id="clean" src="clean.jpg" alt="clean" />
+  </body>
+</html>

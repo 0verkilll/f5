@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "manaʻomia %d bits, o le gafatia aupito maualuga i le k=1 o le %d bits",
+      "empty_coefficients": "E le mafai ona gaogao le vaega o le coefficient",
+      "empty_password": "e le mafai ona gaogao le upu faataga",
+      "header_embed_failed": "ua le manuia le fa&#39;apipi&#39;iina o le ulutala o le savali: %v",
+      "insufficient_capacity": "tele naua le savali mo le gafatia o le coefficient o loʻo avanoa",
+      "insufficient_coefficients": "le lava o fua fa&#39;atatau i le taimi o le fa&#39;apipi&#39;iina: mana&#39;omia %d, maua %d",
+      "insufficient_header_coefficients": "le lava o fua fa&#39;atatau e mafai ona fa&#39;aaogaina mo le fa&#39;apipi&#39;iina o le ulutala: mana&#39;omia le 32 bits, ua na&#39;o le %d fua fa&#39;atatau e mafai ona fa&#39;aaogaina ua maua",
+      "invalid_code_word": "e le mafai ona gaogao le upu fa&#39;akomepiuta",
+      "invalid_coefficient_range": "tau o le coefficient i fafo atu o le vaega talafeagai (-2048 i le 2047)",
+      "invalid_force_k": "le aoga le ForceK: e tatau ona 0 (auto) pe 1-8",
+      "invalid_k_parameter": "e tatau ona i le va o le 1 ma le 8 le parakalafa k",
+      "matrix_encode_failed": "Ua le manuia le fa&#39;ailogaina o le matrix mo le code word: %v",
+      "message_embed_failed": "ua le manuia le fa&#39;apipi&#39;iina o le savali: %v",
+      "message_too_large": "ua sili atu le tele o le savali i le maualuga e fa&#39;atagaina (8,388,607 bytes)",
+      "nil_random_source": "e le mafai ona leai se puna fa&#39;afuase&#39;i: fa&#39;aaoga le InitializePRNG (upu fa&#39;alilolilo) pe tu&#39;uina atu se RandomSource ua uma ona fa&#39;aputuina",
+      "permutation_failed": "ua le mafai ona fa&#39;atupuina le fa&#39;asologa o le coefficient: %v"
+    },
+    "log": {
+      "capacity_calculated": "Fuafuaina o le gafatia o le coefficient",
+      "coefficient_modified": "Fa&#39;asologa ua suia",
+      "embed_complete": "Ua mae&#39;a le fa&#39;apipi&#39;iina o le F5",
+      "embed_start": "Amataina o le fa&#39;apipi&#39;iina o le F5",
+      "header_embedded": "Ulutala o le savali ua fa&#39;apipi&#39;iina",
+      "k_selected": "Ua filifilia le parakalafa sili ona lelei k",
+      "permutation_generated": "Fa&#39;asologa fa&#39;asolosolo ua gaosia",
+      "shrinkage_detected": "Ua iloa le fa&#39;aitiitiga, ua toe fa&#39;apipi&#39;i le vaega"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "e gaogao le fa&#39;asologa o le coefficient",
+      "empty_password": "e le mafai ona gaogao le upu faataga",
+      "file_size_exceeds_max": "Ua sili atu le tele o le faila %d i le tele aupito maualuga e fa&#39;atagaina %d",
+      "incomplete_extraction": "e le&#39;i mae&#39;a le fa&#39;a&#39;esea: na&#39;o le %d o le %d bytes ua fa&#39;a&#39;esea",
+      "insufficient_coefficients": "le lava o fua fa&#39;atatau e mafai ona fa&#39;aaogaina mo le fa&#39;a&#39;esea: mana&#39;omia le %d, maua le %d",
+      "invalid_coefficient_range": "O le tau o le coefficient %d i le index %d ua i fafo atu o le vaega aoga (-2048 i le 2047)",
+      "invalid_file_size": "e le sa&#39;o le tele o le faila %d i le ulutala (e tatau ona lelei ma &lt;= %d)",
+      "invalid_k_parameter": "k parakalafa %d i fafo atu o le vaega talafeagai [1, 8]",
+      "permutation_failed": "ua le mafai ona fa&#39;atupuina le fa&#39;asologa o le coefficient: %v"
+    }
+  }
+}

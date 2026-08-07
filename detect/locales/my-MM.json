@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "ဘီတာတန်ဖိုးသည် အပိုင်းအခြားပြင်ပ (0-1 ဖြစ်ရမည်)",
+      "calibration_failed": "Multi-QF ချိန်ညှိခြင်း မအောင်မြင်ပါ။",
+      "crop_too_large": "%d ဖြတ်ယူမှုအရွယ်အစားသည် %dx%d ပုံအတွက် ကြီးလွန်းသည်",
+      "decode_failed": "JPEG ပုံကို ကုဒ်ဖျက်၍မရပါ။",
+      "empty_histogram": "ဟီစတိုဂရမ်တွင် ဒေတာမပါဝင်ပါ။",
+      "encoder_quality_failed": "ကုဒ်ဒါအရည်အသွေးကို သတ်မှတ်၍မရပါ။",
+      "encoding_failed": "JPEG ကုဒ်ပြောင်းခြင်း မအောင်မြင်ပါ။",
+      "extraction_failed": "DCT coefficients များကို ထုတ်ယူ၍မရပါ။",
+      "final_quality_out_of_range": "အကွာအဝေး၏နောက်ဆုံးအရည်အသွေး (1-100 ဖြစ်ရမည်)",
+      "invalid_beta": "ဘီတာတန်ဖိုးသည် မှန်ကန်သောအပိုင်းအခြား [0၊ 1]",
+      "invalid_dimensions": "မမှန်ကန်သော ပုံအတိုင်းအတာများ",
+      "invalid_dimensions_or_channels": "မမှန်ကန်သောအတိုင်းအတာများ သို့မဟုတ် ချန်နယ်များ",
+      "invalid_quality": "အရည်အသွေးအချက်သည် မှန်ကန်သောအပိုင်းအခြားမဟုတ် [1၊ 100]",
+      "invalid_result": "တွက်ချက်မှုတွင် မမှန်ကန်သော ကိန်းဂဏာန်းရလဒ်ကို ထုတ်ပေးသည်။",
+      "matrix_k_range": "matrix k သည် 1 နှင့် 9 ကြားရှိရမည်။",
+      "negative_crop_size": "ဖြတ်တောက်မှုအရွယ်အစားသည် အနုတ်လက္ခဏာဖြစ်၍မရပါ",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "pixel data သည် nil ဖြစ်သည်။",
+      "nil_rgb_pixels": "RGB pixel ဒေတာသည် မရှိပေ။",
+      "nil_ycbcr_pixels": "YCbCr ပစ်ဇယ်ဒေတာသည် သုညဖြစ်သည်",
+      "no_quality_factors": "စံကိုက်ညှိခြင်းအတွက် အရည်အသွေးဆိုင်ရာအချက်များ မရှိပါ။",
+      "not_baseline_jpeg": "အခြေခံ JPEG မဟုတ်ပါ- F5 steganalysis သည် အခြေခံ JPEG (SOF0) လိုအပ်သည်",
+      "panic_in_analyze": "ခွဲခြမ်းစိတ်ဖြာမှုအတွင်း မမျှော်လင့်ထားသော အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။",
+      "panic_in_detect": "ရှာဖွေတွေ့ရှိစဉ်တွင် မမျှော်လင့်ထားသော အမှားတစ်ခု ဖြစ်ပေါ်ခဲ့သည်။",
+      "panic_recovered": "မမျှော်လင့်ထားသော အမှားတစ်ခုကို ပြန်လည်တွေ့ရှိခဲ့သည်။",
+      "pixel_length_mismatch": "pixel ဒေတာအရှည် %d သည် %dx%d ပုံအတွက် မျှော်လင့်ထားသည့် %d နှင့် မကိုက်ညီပါ။",
+      "quality_range": "အရည်အသွေး 1 နှင့် 100 ကြားရှိရမည်။",
+      "stego_quality_out_of_range": "stego အရည်အသွေးသည် အပိုင်းအခြားပြင်ပ (1-100 ဖြစ်ရမည်)",
+      "test_quality_out_of_range": "အကွာအဝေး ပြင်ပ စမ်းသပ်မှု အရည်အသွေး (1-100 ဖြစ်ရမည်)",
+      "unknown": "အမည်မသိ အမှားတစ်ခု ဖြစ်ပွားခဲ့သည်။",
+      "validation_failed": "ထည့်သွင်းမှု အတည်ပြုခြင်း မအောင်မြင်ပါ။"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "မှုန်ဝါးသော စစ်ထုတ်မှုကို အသုံးပြု၍မရပါ။",
+      "convert_to_rgb_failed": "RGB အရောင်နေရာကို ပြောင်း၍မရပါ။",
+      "convert_to_ycbcr_failed": "YCbCr အရောင်နေရာကို ပြောင်း၍မရပါ။",
+      "crop_image_failed": "ပုံကိုဖြတ်တောက်၍မရပါ။",
+      "decode_stego_image_failed": "stego ပုံအား ကုဒ်ဖျက်၍မရပါ။",
+      "estimate_beta_failed": "ဘီတာတန်ဖိုးကို ခန့်မှန်း၍မရပါ။",
+      "estimate_cover_histogram_failed": "ကာဗာဟစ်စတိုဂရမ်ကို ခန့်မှန်း၍မရပါ။",
+      "extract_cover_coefficients_failed": "cover coefficients ကို ထုတ်ယူ၍မရပါ။",
+      "extract_stego_coefficients_failed": "stego coefficients ကို ထုတ်ယူ၍မရပါ။",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "ပုံကို ထပ်ချုံ့၍မရပါ။"
+    },
+    "validation": {
+      "dimension_overflow": "dimension overflow- %dx %d သည် အများဆုံး ကိန်းပြည့်တန်ဖိုးထက် ကျော်လွန်နေလိမ့်မည်။",
+      "dimension_too_large": "%s အတိုင်းအတာ %d သည် ခွင့်ပြုထားသော အများဆုံးတန်ဖိုး %d ထက် ကျော်လွန်နေသည်",
+      "image_empty": "ပုံဒေတာသည် ဗလာဖြစ်နေသည်။",
+      "image_nil": "ရုပ်ပုံဒေတာသည် သုညဖြစ်သည်",
+      "image_too_large": "ပုံအရွယ်အစား %d သည် အများဆုံးခွင့်ပြုထားသော အရွယ်အစား %d bytes ထက် ကျော်လွန်နေပါသည်။",
+      "image_too_small": "ပုံအရွယ်အစား %d သည် အနည်းဆုံးလိုအပ်သောအရွယ်အစား %d bytes အောက်ဖြစ်သည်။",
+      "invalid_beta_value": "ဘီတာတွက်ချက်မှုကြောင့် မမှန်ကန်သောရလဒ် (NaN သို့မဟုတ် Inf) ထုတ်ပေးခဲ့သည်။",
+      "invalid_channels": "မမှန်ကန်သောချန်နယ်အရေအတွက်- %d (အပြုသဘောဖြစ်ရမည်)",
+      "invalid_confidence": "မမှန်ကန်သောရလဒ် (NaN သို့မဟုတ် Inf) ကို ထုတ်ပေးသည့် ယုံကြည်မှု တွက်ချက်မှု",
+      "invalid_epsilon": "မမှန်ကန်သော Epsilon တန်ဖိုး- %v (ကန့်သတ်ချက်ဖြစ်ရမည် [0၊ 1])",
+      "invalid_message_length": "မက်ဆေ့ဂျ်အရှည်တွက်ချက်မှု မမှန်ကန်သောရလဒ် (အနုတ်လက္ခဏာ သို့မဟုတ် NaN/Inf)",
+      "missing_eoi": "မမှန်ကန်သော JPEG- EOI အမှတ်အသား ပျောက်နေပါသည်။",
+      "missing_soi": "မမှန်ကန်သော JPEG- SOI အမှတ်အသား ပျောက်နေပါသည်။",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

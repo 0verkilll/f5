@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "ベータ値が範囲外です（0～1である必要があります）",
+      "calibration_failed": "マルチQFキャリブレーションに失敗しました",
+      "crop_too_large": "切り抜きサイズ %d は %dx%d 画像に対して大きすぎます",
+      "decode_failed": "JPEG画像のデコードに失敗しました",
+      "empty_histogram": "ヒストグラムにはデータが含まれていない",
+      "encoder_quality_failed": "エンコーダ品質の設定に失敗しました",
+      "encoding_failed": "JPEGエンコードに失敗しました",
+      "extraction_failed": "DCT係数の抽出に失敗しました",
+      "final_quality_out_of_range": "最終品質が範囲外です（1～100 の範囲でなければなりません）",
+      "invalid_beta": "ベータ値が有効な範囲外です [0, 1]",
+      "invalid_dimensions": "画像の寸法が無効です",
+      "invalid_dimensions_or_channels": "無効なディメンションまたはチャネル",
+      "invalid_quality": "品質係数が有効範囲外です [1, 100]",
+      "invalid_result": "計算によって無効な数値結果が生成されました",
+      "matrix_k_range": "行列kは1から9の間でなければなりません",
+      "negative_crop_size": "切り抜きサイズは負の値にできません",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "ピクセルデータはゼロです",
+      "nil_rgb_pixels": "RGBピクセルデータはゼロです",
+      "nil_ycbcr_pixels": "YCbCrピクセルデータはゼロです",
+      "no_quality_factors": "校正用の品質係数が提供されていない",
+      "not_baseline_jpeg": "ベースラインJPEGではありません: F5ステガナリシスにはベースラインJPEG (SOF0)が必要です",
+      "panic_in_analyze": "分析中に予期しないエラーが発生しました",
+      "panic_in_detect": "検出中に予期しないエラーが発生しました",
+      "panic_recovered": "予期しないエラーが回復されました",
+      "pixel_length_mismatch": "ピクセルデータ長 %d が %dx%d 画像の期待値 %d と一致しません",
+      "quality_range": "品質は1から100の間でなければなりません",
+      "stego_quality_out_of_range": "ステゴ品質が範囲外です（1～100 の範囲でなければなりません）",
+      "test_quality_out_of_range": "テスト品質が範囲外です（1～100の範囲でなければなりません）",
+      "unknown": "不明なエラーが発生しました",
+      "validation_failed": "入力検証に失敗しました"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "ぼかしフィルタを適用できませんでした",
+      "convert_to_rgb_failed": "RGBカラースペースへの変換に失敗しました",
+      "convert_to_ycbcr_failed": "YCbCrカラースペースへの変換に失敗しました",
+      "crop_image_failed": "画像の切り抜きに失敗しました",
+      "decode_stego_image_failed": "ステゴ画像のデコードに失敗しました",
+      "estimate_beta_failed": "ベータ値の推定に失敗した",
+      "estimate_cover_histogram_failed": "カバーヒストグラムの推定に失敗した",
+      "extract_cover_coefficients_failed": "被覆係数の抽出に失敗した",
+      "extract_stego_coefficients_failed": "ステゴ係数の抽出に失敗しました",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "画像の再圧縮に失敗しました"
+    },
+    "validation": {
+      "dimension_overflow": "次元オーバーフロー: %dx %d が最大整数値を超えます",
+      "dimension_too_large": "%s ディメンション %d が最大許容値 %d を超えています",
+      "image_empty": "画像データが空です",
+      "image_nil": "画像データはゼロです",
+      "image_too_large": "画像サイズ %d が最大許容サイズ %d バイトを超えています",
+      "image_too_small": "画像サイズ %d は、必要な最小サイズ %d バイトを下回っています",
+      "invalid_beta_value": "ベータ計算で無効な結果 (NaN または Inf) が生成されました",
+      "invalid_channels": "無効なチャンネル数: %d (正の数である必要があります)",
+      "invalid_confidence": "信頼度計算で無効な結果 (NaN または Inf) が生成されました",
+      "invalid_epsilon": "無効なイプシロン値: %v (有限かつ範囲 [0, 1] 内である必要があります)",
+      "invalid_message_length": "メッセージ長の計算で無効な結果（負または NaN/Inf）が生成されました",
+      "missing_eoi": "無効なJPEG: EOIマーカーがありません",
+      "missing_soi": "無効なJPEG: SOIマーカーがありません",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

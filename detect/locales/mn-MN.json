@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "бета утга мужаас гадуур (0-1 байх ёстой)",
+      "calibration_failed": "олон QF тохируулга амжилтгүй болсон",
+      "crop_too_large": "%d тайрах хэмжээ %dx%d зурагт хэт том байна",
+      "decode_failed": "JPEG зургийг тайлж чадсангүй",
+      "empty_histogram": "гистограмд өгөгдөл агуулаагүй болно",
+      "encoder_quality_failed": "кодлогчийн чанарыг тохируулж чадсангүй",
+      "encoding_failed": "JPEG кодчилол амжилтгүй боллоо",
+      "extraction_failed": "DCT коэффициентийг гаргаж чадаагүй",
+      "final_quality_out_of_range": "эцсийн чанар хязгаараас гадуур (1-100 байх ёстой)",
+      "invalid_beta": "бета утга хүчинтэй мужаас гадуур байна [0, 1]",
+      "invalid_dimensions": "зургийн хэмжээ буруу",
+      "invalid_dimensions_or_channels": "буруу хэмжээс эсвэл суваг",
+      "invalid_quality": "Чанарын хүчин зүйл хүчин төгөлдөр хязгаараас хэтэрсэн байна [1, 100]",
+      "invalid_result": "тооцоолол хүчингүй тоон үр дүн гаргалаа",
+      "matrix_k_range": "k матриц 1-ээс 9-ийн хооронд байх ёстой",
+      "negative_crop_size": "газар тариалангийн хэмжээ сөрөг байж болохгүй",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "пикселийн өгөгдөл нь тэг байна",
+      "nil_rgb_pixels": "RGB пикселийн өгөгдөл тэг байна",
+      "nil_ycbcr_pixels": "YCbCr пикселийн өгөгдөл тэг байна",
+      "no_quality_factors": "шалгалт тохируулга хийхэд чанарын хүчин зүйл байхгүй",
+      "not_baseline_jpeg": "үндсэн JPEG биш: F5 стеганализ нь үндсэн JPEG (SOF0) шаарддаг",
+      "panic_in_analyze": "дүн шинжилгээ хийх явцад гэнэтийн алдаа гарлаа",
+      "panic_in_detect": "илрүүлэх явцад гэнэтийн алдаа гарлаа",
+      "panic_recovered": "гэнэтийн алдааг сэргээсэн",
+      "pixel_length_mismatch": "%d пикселийн өгөгдлийн урт нь %dx%d зургийн хүлээгдэж буй %d утгатай таарахгүй байна",
+      "quality_range": "чанар нь 1-ээс 100 хооронд байх ёстой",
+      "stego_quality_out_of_range": "stego чанар хязгаараас гадуур (1-100 байх ёстой)",
+      "test_quality_out_of_range": "туршилтын чанар хязгаараас гадуур (1-100 байх ёстой)",
+      "unknown": "үл мэдэгдэх алдаа гарлаа",
+      "validation_failed": "оролтын баталгаажуулалт амжилтгүй болсон"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "Бүдгэрүүлэх шүүлтүүрийг ашиглаж чадсангүй",
+      "convert_to_rgb_failed": "RGB өнгөний орон зай руу хөрвүүлж чадсангүй",
+      "convert_to_ycbcr_failed": "YCbCr өнгөний орон зай руу хөрвүүлж чадсангүй",
+      "crop_image_failed": "зургийг тайрч чадсангүй",
+      "decode_stego_image_failed": "stego дүрсийг тайлж чадсангүй",
+      "estimate_beta_failed": "бета утгыг тооцоолж чадсангүй",
+      "estimate_cover_histogram_failed": "бүрхүүлийн гистограммыг тооцоолж чадсангүй",
+      "extract_cover_coefficients_failed": "хамгаалах коэффициентийг гаргаж чадаагүй",
+      "extract_stego_coefficients_failed": "стего коэффициентийг гаргаж чадаагүй",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "зургийг дахин шахаж чадсангүй"
+    },
+    "validation": {
+      "dimension_overflow": "хэмжээсийн халилт: %dx %d нь бүхэл утгын дээд хэмжээнээс хэтэрнэ",
+      "dimension_too_large": "%s хэмжээс %d нь %d-н зөвшөөрөгдсөн хамгийн их утгаас хэтэрсэн",
+      "image_empty": "зургийн өгөгдөл хоосон байна",
+      "image_nil": "зургийн өгөгдөл нь тэг байна",
+      "image_too_large": "зургийн хэмжээ %d нь зөвшөөрөгдөх дээд хэмжээ болох %d байтаас хэтэрсэн",
+      "image_too_small": "зургийн хэмжээ %d нь шаардлагатай доод хэмжээ нь %d байтаас доогуур байна",
+      "invalid_beta_value": "бета тооцоолол буруу үр дүн гаргасан (NaN эсвэл Inf)",
+      "invalid_channels": "буруу сувгийн тоо: %d (эерэг байх ёстой)",
+      "invalid_confidence": "итгэлцлийн тооцоолол буруу үр дүн гаргасан (NaN эсвэл Inf)",
+      "invalid_epsilon": "хүчингүй epsilon утга: %v (хязгаарлагдмал бөгөөд [0, 1] мужид байх ёстой)",
+      "invalid_message_length": "мессежийн уртын тооцоо буруу үр дүн гаргасан (сөрөг эсвэл NaN/Inf)",
+      "missing_eoi": "хүчингүй JPEG: EOI тэмдэглэгээ алга",
+      "missing_soi": "хүчингүй JPEG: SOI тэмдэглэгээ алга",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

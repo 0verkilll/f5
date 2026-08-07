@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "beta-waarde buite bereik (moet 0-1 wees)",
+      "calibration_failed": "multi-QF-kalibrasie het misluk",
+      "crop_too_large": "Snygrootte %d is te groot vir %dx%d beeld",
+      "decode_failed": "kon nie JPEG-beeld dekodeer nie",
+      "empty_histogram": "histogram bevat geen data nie",
+      "encoder_quality_failed": "kon nie enkodeerderkwaliteit stel nie",
+      "encoding_failed": "JPEG-kodering het misluk",
+      "extraction_failed": "kon nie DCT-koëffisiënte onttrek nie",
+      "final_quality_out_of_range": "finale kwaliteit buite bereik (moet 1-100 wees)",
+      "invalid_beta": "beta-waarde is buite geldige reeks [0, 1]",
+      "invalid_dimensions": "ongeldige beeldafmetings",
+      "invalid_dimensions_or_channels": "ongeldige afmetings of kanale",
+      "invalid_quality": "kwaliteitsfaktor is buite geldige reeks [1, 100]",
+      "invalid_result": "berekening het ongeldige numeriese resultaat opgelewer",
+      "matrix_k_range": "matriks k moet tussen 1 en 9 wees",
+      "negative_crop_size": "oesgrootte kan nie negatief wees nie",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "pixeldata is nul",
+      "nil_rgb_pixels": "RGB-pikseldata is nul",
+      "nil_ycbcr_pixels": "YCbCr-pixeldata is nul",
+      "no_quality_factors": "geen kwaliteitsfaktore vir kalibrasie verskaf nie",
+      "not_baseline_jpeg": "nie \u0026#39;n basislyn-JPEG nie: F5 steganalise vereis basislyn-JPEG (SOF0)",
+      "panic_in_analyze": "\u0026#39;n Onverwagte fout het tydens ontleding voorgekom",
+      "panic_in_detect": "\u0026#39;n Onverwagte fout het tydens opsporing voorgekom",
+      "panic_recovered": "\u0026#39;n onverwagte fout is herstel",
+      "pixel_length_mismatch": "pikseldatalengte %d stem nie ooreen met verwagte %d vir %dx%d beeld nie",
+      "quality_range": "kwaliteit moet tussen 1 en 100 wees",
+      "stego_quality_out_of_range": "stego-kwaliteit buite bereik (moet 1-100 wees)",
+      "test_quality_out_of_range": "toetskwaliteit buite bereik (moet 1-100 wees)",
+      "unknown": "\u0026#39;n onbekende fout het voorgekom",
+      "validation_failed": "invoervalidering het misluk"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "kon nie die vaagfilter toepas nie",
+      "convert_to_rgb_failed": "kon nie na RGB-kleurruimte omskakel nie",
+      "convert_to_ycbcr_failed": "kon nie na YCbCr-kleurruimte omskakel nie",
+      "crop_image_failed": "kon nie beeld snoei nie",
+      "decode_stego_image_failed": "kon nie stego-beeld dekodeer nie",
+      "estimate_beta_failed": "kon nie beta-waarde skat nie",
+      "estimate_cover_histogram_failed": "kon nie die dekkinghistogram skat nie",
+      "extract_cover_coefficients_failed": "kon nie dekkingskoëffisiënte onttrek nie",
+      "extract_stego_coefficients_failed": "kon nie stego-koëffisiënte onttrek nie",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "kon nie beeld herkomprimeer nie"
+    },
+    "validation": {
+      "dimension_overflow": "dimensie-oorloop: %dx %d sou die maksimum heelgetalwaarde oorskry",
+      "dimension_too_large": "%s dimensie %d oorskry die maksimum toegelate waarde van %d",
+      "image_empty": "beelddata is leeg",
+      "image_nil": "beelddata is nul",
+      "image_too_large": "beeldgrootte %d oorskry maksimum toegelate grootte van %d grepe",
+      "image_too_small": "beeldgrootte %d is onder die minimum vereiste grootte van %d grepe",
+      "invalid_beta_value": "beta-berekening het ongeldige resultaat opgelewer (NaN of Inf)",
+      "invalid_channels": "ongeldige kanaaltelling: %d (moet positief wees)",
+      "invalid_confidence": "vertrouensberekening het ongeldige resultaat opgelewer (NaN of Inf)",
+      "invalid_epsilon": "ongeldige epsilonwaarde: %v (moet eindig wees en binne die reeks [0, 1])",
+      "invalid_message_length": "boodskaplengteberekening het ongeldige resultaat opgelewer (negatief of NaN/Inf)",
+      "missing_eoi": "ongeldige JPEG: ontbrekende EOI-merker",
+      "missing_soi": "ongeldige JPEG: ontbrekende SOI-merker",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

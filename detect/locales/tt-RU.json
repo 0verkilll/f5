@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "бета бәясе диапазоннан (0-1 булырга тиеш)",
+      "calibration_failed": "күп QF калибрлау уңышсыз",
+      "crop_too_large": "үсемлек күләме% d% dx% d рәсем өчен бик зур",
+      "decode_failed": "JPEG рәсемен декодлый алмады",
+      "empty_histogram": "гистограммада мәгълүмат юк",
+      "encoder_quality_failed": "Кодлагыч сыйфатын көйләүдә уңышсызлыклар булды",
+      "encoding_failed": "JPEG кодлау уңышсыз",
+      "extraction_failed": "DCT коэффициентларын чыгара алмады",
+      "final_quality_out_of_range": "соңгы сыйфат диапазоннан (1-100 булырга тиеш)",
+      "invalid_beta": "бета бәясе дөрес диапазонда түгел [0, 1]",
+      "invalid_dimensions": "дөрес булмаган рәсем үлчәмнәре",
+      "invalid_dimensions_or_channels": "яраксыз үлчәмнәр яки каналлар",
+      "invalid_quality": "сыйфат факторы диапазоннан читтә [1, 100]",
+      "invalid_result": "исәпләү дөрес булмаган сан нәтиҗәләрен китерде",
+      "matrix_k_range": "k матрицасы 1 белән 9 арасында булырга тиеш",
+      "negative_crop_size": "уңыш күләме тискәре була алмый",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "пиксель мәгълүматлары нил",
+      "nil_rgb_pixels": "RGB пиксель мәгълүматлары нил",
+      "nil_ycbcr_pixels": "YCbCr пиксель мәгълүматлары нил",
+      "no_quality_factors": "калибрлау өчен сыйфат факторлары юк",
+      "not_baseline_jpeg": "төп JPEG түгел: F5 стеганализ JPEG (SOF0) базасын таләп итә.",
+      "panic_in_analyze": "анализ вакытында көтелмәгән хата килеп чыкты",
+      "panic_in_detect": "ачыклау вакытында көтелмәгән хата килеп чыкты",
+      "panic_recovered": "көтелмәгән хата торгызылды",
+      "pixel_length_mismatch": "пиксель мәгълүмат озынлыгы% d% dx% d рәсем өчен көтелгән% d белән туры килми",
+      "quality_range": "сыйфаты 1 дән 100 арасында булырга тиеш",
+      "stego_quality_out_of_range": "stego сыйфаты диапазоннан тыш (1-100 булырга тиеш)",
+      "test_quality_out_of_range": "тест сыйфаты диапазоннан читтә (1-100 булырга тиеш)",
+      "unknown": "билгесез хата килеп чыкты",
+      "validation_failed": "кертүне тикшерү уңышсыз"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "төссез фильтр куллана алмады",
+      "convert_to_rgb_failed": "RGB төс киңлегенә әйләндерә алмады",
+      "convert_to_ycbcr_failed": "YCbCr төс киңлегенә әйләндерә алмады",
+      "crop_image_failed": "образны чәчеп бетерә алмады",
+      "decode_stego_image_failed": "стего рәсемен декодлый алмады",
+      "estimate_beta_failed": "бета бәясен бәяли алмады",
+      "estimate_cover_histogram_failed": "каплау гистограммасын бәяли алмады",
+      "extract_cover_coefficients_failed": "каплау коэффициентларын чыгара алмады",
+      "extract_stego_coefficients_failed": "стего коэффициентларын чыгара алмады",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "образны кабатлый алмады"
+    },
+    "validation": {
+      "dimension_overflow": "үлчәм ташуы:% dx% d максималь саннан артып китәр иде",
+      "dimension_too_large": "% s үлчәме% d максималь рөхсәт ителгән кыйммәттән артып китә",
+      "image_empty": "рәсем мәгълүматлары буш",
+      "image_nil": "рәсем мәгълүматлары нил",
+      "image_too_large": "рәсемнең зурлыгы% d рөхсәт ителгән максималь күләмнән артып китә",
+      "image_too_small": "рәсем күләме% d минималь таләп ителгән% d байттан түбән",
+      "invalid_beta_value": "бета исәпләү дөрес булмаган нәтиҗә ясады (NaN яки Inf)",
+      "invalid_channels": "канал саны дөрес түгел:% d (уңай булырга тиеш)",
+      "invalid_confidence": "ышанычны исәпләү дөрес булмаган нәтиҗә ясады (NaN яки Inf)",
+      "invalid_epsilon": "яраксыз эпсилон кыйммәте:% v (чикле һәм диапазонда булырга тиеш [0, 1])",
+      "invalid_message_length": "хәбәр озынлыгын исәпләү дөрес булмаган нәтиҗә ясады (тискәре яки NaN / Inf)",
+      "missing_eoi": "яраксыз JPEG: EOI маркерын югалту",
+      "missing_soi": "JPEG дөрес түгел: SOI маркеры юк",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

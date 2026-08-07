@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>F5 wasm host</title>
+    <!-- Mirror extension/offscreen.js: load the Go wasm_exec shim, then below we
+         instantiate f5.wasm and expose a helper the test can call. Both files are
+         the SHIPPED extension files, served two levels up at the extension root. -->
+    <script src="../../wasm_exec.js"></script>
+  </head>
+  <body>
+    <h1>F5 wasm host (test harness)</h1>
+    <p id="status">loading…</p>
+    <script>
+      // Promise that resolves once globalThis.f5scan is registered, mirroring
+      // the `ready` IIFE in offscreen.js (new Go(); fetch wasm; instantiate; run).
+      window.__f5Ready = (async () => {
+        const go = new Go();
+        const resp = await fetch("../../f5.wasm");
+        const bytes = await resp.arrayBuffer();
+        const { instance } = await WebAssembly.instantiate(bytes, go.importObject);
+        go.run(instance); // registers globalThis.f5scan, then blocks on select{}
+        // go.run does not return until the program exits; f5scan is registered
+        // synchronously before the blocking select{}, so it's available now.
+        document.getElementById("status").textContent = "f5scan ready";
+        return true;
+      })();
+
+      // Test-callable: fetch a fixture JPEG (relative to this page), run f5scan,
+      // return the parsed verdict object. Throws on fetch/parse failure so the
+      // test sees a real error rather than a silent miss.
+      window.__scanFixture = async function (name, runBeta) {
+        await window.__f5Ready;
+        const resp = await fetch(name);
+        if (!resp.ok) throw new Error("fixture fetch failed: " + name + " -> " + resp.status);
+        const u8 = new Uint8Array(await resp.arrayBuffer());
+        // Sanity: confirm JPEG SOI so a wrong path doesn't masquerade as a verdict.
+        if (!(u8.length > 3 && u8[0] === 0xff && u8[1] === 0xd8 && u8[2] === 0xff)) {
+          throw new Error("not a JPEG: " + name);
+        }
+        const raw = self.f5scan(u8, !!runBeta);
+        return JSON.parse(raw);
+      };
+    </script>
+  </body>
+</html>

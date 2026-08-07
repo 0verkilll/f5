@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "nilai beta di luar julat (mesti 0-1)",
+      "calibration_failed": "penentukuran multi-QF gagal",
+      "crop_too_large": "saiz pangkas %d terlalu besar untuk %dx%d imej",
+      "decode_failed": "gagal menyahkod imej JPEG",
+      "empty_histogram": "histogram tidak mengandungi data",
+      "encoder_quality_failed": "gagal menetapkan kualiti pengekod",
+      "encoding_failed": "Pengekodan JPEG gagal",
+      "extraction_failed": "gagal mengekstrak pekali DCT",
+      "final_quality_out_of_range": "kualiti akhir di luar julat (mestilah 1-100)",
+      "invalid_beta": "nilai beta berada di luar julat yang sah [0, 1]",
+      "invalid_dimensions": "dimensi imej tidak sah",
+      "invalid_dimensions_or_channels": "dimensi atau saluran tidak sah",
+      "invalid_quality": "faktor kualiti berada di luar julat yang sah [1, 100]",
+      "invalid_result": "pengiraan menghasilkan keputusan angka yang tidak sah",
+      "matrix_k_range": "matriks k mestilah antara 1 dan 9",
+      "negative_crop_size": "saiz tanaman tidak boleh negatif",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "data piksel adalah sifar",
+      "nil_rgb_pixels": "Data piksel RGB adalah sifar",
+      "nil_ycbcr_pixels": "Data piksel YCbCr adalah sifar",
+      "no_quality_factors": "tiada faktor kualiti disediakan untuk penentukuran",
+      "not_baseline_jpeg": "bukan JPEG garis dasar: Steganalisis F5 memerlukan JPEG garis dasar (SOF0)",
+      "panic_in_analyze": "ralat yang tidak dijangka berlaku semasa analisis",
+      "panic_in_detect": "ralat yang tidak dijangka berlaku semasa pengesanan",
+      "panic_recovered": "ralat yang tidak dijangka telah dipulihkan",
+      "pixel_length_mismatch": "panjang data piksel %d tidak sepadan dengan jangkaan %d untuk %dx%d imej",
+      "quality_range": "kualiti mestilah antara 1 dan 100",
+      "stego_quality_out_of_range": "kualiti stego di luar julat (mestilah 1-100)",
+      "test_quality_out_of_range": "kualiti ujian di luar julat (mestilah 1-100)",
+      "unknown": "ralat yang tidak diketahui berlaku",
+      "validation_failed": "pengesahan input gagal"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "gagal menggunakan penapis kabur",
+      "convert_to_rgb_failed": "gagal untuk menukar kepada ruang warna RGB",
+      "convert_to_ycbcr_failed": "gagal menukar kepada ruang warna YCbCr",
+      "crop_image_failed": "gagal memangkas imej",
+      "decode_stego_image_failed": "gagal menyahkod imej stego",
+      "estimate_beta_failed": "gagal menganggarkan nilai beta",
+      "estimate_cover_histogram_failed": "gagal menganggarkan histogram penutup",
+      "extract_cover_coefficients_failed": "gagal mengekstrak pekali perlindungan",
+      "extract_stego_coefficients_failed": "gagal mengeluarkan pekali stego",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "gagal memampatkan semula imej"
+    },
+    "validation": {
+      "dimension_overflow": "limpahan dimensi: %dx %d akan melebihi nilai integer maksimum",
+      "dimension_too_large": "%s dimensi %d melebihi nilai maksimum yang dibenarkan sebanyak %d",
+      "image_empty": "data imej kosong",
+      "image_nil": "data imej adalah sifar",
+      "image_too_large": "saiz imej %d melebihi saiz maksimum yang dibenarkan iaitu %d bait",
+      "image_too_small": "saiz imej %d adalah di bawah saiz minimum yang diperlukan iaitu %d bait",
+      "invalid_beta_value": "pengiraan beta menghasilkan keputusan tidak sah (NaN atau Inf)",
+      "invalid_channels": "kiraan saluran tidak sah: %d (mesti positif)",
+      "invalid_confidence": "pengiraan keyakinan menghasilkan keputusan tidak sah (NaN atau Inf)",
+      "invalid_epsilon": "nilai epsilon tidak sah: %v (mesti terhingga dan dalam julat [0, 1])",
+      "invalid_message_length": "pengiraan panjang mesej menghasilkan keputusan tidak sah (negatif atau NaN/Inf)",
+      "missing_eoi": "JPEG tidak sah: penanda EOI tiada",
+      "missing_soi": "JPEG tidak sah: penanda SOI tiada",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

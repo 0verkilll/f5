@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "gatii beetaa daangaa ala (0-1 ta\u0026#39;uu qaba) .",
+      "calibration_failed": "safartuun QF baay\u0026#39;ee hin milkoofne",
+      "crop_too_large": "guddina midhaan %d fakkii %dx%d tiif baay\u0026#39;ee guddaadha",
+      "decode_failed": "fakkii JPEG hiikuu hin dandeenye",
+      "empty_histogram": "histogram daataa hin qabu",
+      "encoder_quality_failed": "qulqullina enkoodaraa saaguu hin dandeenye",
+      "encoding_failed": "Encoding JPEG hin milkoofne",
+      "extraction_failed": "koofiishinoota DCT baasuu hin dandeenye",
+      "final_quality_out_of_range": "qulqullina dhumaa daangaa ala (1-100 ta’uu qaba) .",
+      "invalid_beta": "gatii beetaa daangaa sirrii ta\u0026#39;e keessaa ba\u0026#39;eera [0, 1].",
+      "invalid_dimensions": "dimenshiniiwwan fakkii sirrii hin taane",
+      "invalid_dimensions_or_channels": "dimenshinii ykn chaanaalii sirrii hin taane",
+      "invalid_quality": "factor qulqullinaa daangaa sirrii ta’een ala ta’eera [1, 100].",
+      "invalid_result": "shallaggiin bu\u0026#39;aa lakkoofsaa sirrii hin taane argamsiiseera",
+      "matrix_k_range": "maatiriksiin k 1 fi 9 gidduutti ta’uu qaba",
+      "negative_crop_size": "guddinni midhaanii negaatiivii ta’uu hin danda’u",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "deetaan piikselii nil dha",
+      "nil_rgb_pixels": "Deetaan piikselii RGB nil dha",
+      "nil_ycbcr_pixels": "Deetaan piikselii YCbCr nil dha",
+      "no_quality_factors": "sababoonni qulqullinaa safartuuf hin kennamne",
+      "not_baseline_jpeg": "JPEG bu’uuraa miti: F5 steganalysis JPEG bu’uuraa (SOF0) barbaada .",
+      "panic_in_analyze": "yeroo xiinxalaatti dogongorri hin eegamne uumameera",
+      "panic_in_detect": "yeroo adda baafamuu dogongorri hin eegamne uumame",
+      "panic_recovered": "dogongorri hin eegamne deebi’ee argame",
+      "pixel_length_mismatch": "dheerinni deetaa piikselii %d fakkii %dx%d %d eegamu waliin wal hin simne",
+      "quality_range": "qulqullinni 1 hanga 100 gidduutti ta’uu qaba",
+      "stego_quality_out_of_range": "qulqullina stego daangaa ala (1-100 ta\u0026#39;uu qaba) .",
+      "test_quality_out_of_range": "qulqullina qorannoo daangaa ala (1-100 ta’uu qaba) .",
+      "unknown": "dogongorri hin beekamne uumame",
+      "validation_failed": "mirkaneessuun galtee hin milkoofne"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "filtara jajjaboo hojiirra oolchuu hin dandeenye",
+      "convert_to_rgb_failed": "gara iddoo halluu RGB jijjiiruu hin dandeenye",
+      "convert_to_ycbcr_failed": "gara iddoo halluu YCbCr jijjiiruu hin dandeenye",
+      "crop_image_failed": "fakkii murachuu hin dandeenye",
+      "decode_stego_image_failed": "fakkii stego decode gochuu hin dandeenye",
+      "estimate_beta_failed": "gatii beetaa tilmaamu hin dandeenye",
+      "estimate_cover_histogram_failed": "histogiraamii haguuggii tilmaamu hin dandeenye",
+      "extract_cover_coefficients_failed": "koofiishinoota uwwisaa baasuu hin dandeenye",
+      "extract_stego_coefficients_failed": "koofiishinoota isteegoo baasuu hin dandeenye",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "fakkii irra deebi\u0026#39;ee dhiphisuu hin dandeenye"
+    },
+    "validation": {
+      "dimension_overflow": "dhangala\u0026#39;aa dimenshinii: %dx %d gatii lakkoofsa guutuu guddaa ni caala",
+      "dimension_too_large": "%s dimension %d gatii guddaa hayyamame %d caala",
+      "image_empty": "deetaan suuraa duwwaa dha",
+      "image_nil": "daataa suuraa nil dha",
+      "image_too_large": "guddinni fakkii %d hanga guddaa hayyamame %d baayitii caala",
+      "image_too_small": "hammangaan fakkii %d guddina xiqqaa barbaadamu %d baayitii gadi ta\u0026#39;a",
+      "invalid_beta_value": "shallaggiin beetaa bu\u0026#39;aa sirrii hin taane (NaN ykn Inf) argamsiise .",
+      "invalid_channels": "lakkoofsi chaanaalii sirrii hin taane: %d (pozatiivii ta\u0026#39;uu qaba) .",
+      "invalid_confidence": "shallaggiin amantaa bu’aa sirrii hin taane (NaN ykn Inf) argamsiise .",
+      "invalid_epsilon": "gatii epsilon sirrii hin taane: %v (dhuma qabuu fi hanga [0, 1] keessa ta\u0026#39;uu qaba) .",
+      "invalid_message_length": "shallaggiin dheerina ergaa bu\u0026#39;aa sirrii hin taane (negaatiivii ykn NaN/Inf) argamsiise .",
+      "missing_eoi": "JPEG sirrii hin taane: mallattoo EOI dhabame",
+      "missing_soi": "JPEG sirrii hin taane: mallattoo SOI dhabame",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "бета вредност ван опсега (мора бити 0-1)",
+      "calibration_failed": "Калибрација вишеструког QF-а није успела",
+      "crop_too_large": "Величина исецања %d је превелика за %dx%d слику",
+      "decode_failed": "декодирање JPEG слике није успело",
+      "empty_histogram": "хистограм не садржи податке",
+      "encoder_quality_failed": "није успело подешавање квалитета енкодера",
+      "encoding_failed": "JPEG кодирање није успело",
+      "extraction_failed": "није успело издвајање DCT коефицијената",
+      "final_quality_out_of_range": "коначни квалитет ван опсега (мора бити 1-100)",
+      "invalid_beta": "бета вредност је ван важећег опсега [0, 1]",
+      "invalid_dimensions": "неважеће димензије слике",
+      "invalid_dimensions_or_channels": "неважеће димензије или канали",
+      "invalid_quality": "фактор квалитета је ван важећег опсега [1, 100]",
+      "invalid_result": "израчунавање је дало неважећи нумерички резултат",
+      "matrix_k_range": "матрица k мора бити између 1 и 9",
+      "negative_crop_size": "Величина усева не може бити негативна",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "подаци о пикселима су нула",
+      "nil_rgb_pixels": "Подаци о RGB пикселима су нула",
+      "nil_ycbcr_pixels": "Подаци о пикселима YCbCr су нула",
+      "no_quality_factors": "нису предвиђени фактори квалитета за калибрацију",
+      "not_baseline_jpeg": "није основни JPEG: F5 стегоанализа захтева основни JPEG (SOF0)",
+      "panic_in_analyze": "дошло је до неочекиване грешке током анализе",
+      "panic_in_detect": "Дошло је до неочекиване грешке током детекције",
+      "panic_recovered": "откривена је неочекивана грешка",
+      "pixel_length_mismatch": "Дужина података пиксела %d не одговара очекиваној %d за слику %dx%d",
+      "quality_range": "квалитет мора бити између 1 и 100",
+      "stego_quality_out_of_range": "Квалитет стего сигнала ван опсега (мора бити 1-100)",
+      "test_quality_out_of_range": "квалитет теста је ван опсега (мора бити 1-100)",
+      "unknown": "дошло је до непознате грешке",
+      "validation_failed": "Валидација уноса није успела"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "примена филтера замућења није успела",
+      "convert_to_rgb_failed": "није успело конвертовање у RGB простор боја",
+      "convert_to_ycbcr_failed": "конвертовање у YCbCr простор боја није успело",
+      "crop_image_failed": "није успело обрезивање слике",
+      "decode_stego_image_failed": "Декодирање стего слике није успело",
+      "estimate_beta_failed": "није успела процена бета вредности",
+      "estimate_cover_histogram_failed": "није успела процена хистограма покрића",
+      "extract_cover_coefficients_failed": "није успело издвајање коефицијената покривности",
+      "extract_stego_coefficients_failed": "није успело издвајање стего коефицијената",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "није успело поновно компресовање слике"
+    },
+    "validation": {
+      "dimension_overflow": "Прекорачење димензије: %dx %d би премашило максималну целокупанску вредност",
+      "dimension_too_large": "%s димензија %d прелази максималну дозвољену вредност %d",
+      "image_empty": "подаци о слици су празни",
+      "image_nil": "подаци о слици су нула",
+      "image_too_large": "Величина слике %d прелази максимално дозвољену величину од %d бајтова",
+      "image_too_small": "Величина слике %d је испод минималне потребне величине од %d бајтова",
+      "invalid_beta_value": "бета прорачун је дао неважећи резултат (NaN или Inf)",
+      "invalid_channels": "неважећи број канала: %d (мора бити позитиван)",
+      "invalid_confidence": "Прорачун поузданости је дао неважећи резултат (NaN или Inf)",
+      "invalid_epsilon": "неважећа вредност епсилона: %v (мора бити коначна и у опсегу [0, 1])",
+      "invalid_message_length": "израчунавање дужине поруке је дало неважећи резултат (негативан или NaN/Inf)",
+      "missing_eoi": "неважећи JPEG: недостаје EOI маркер",
+      "missing_soi": "неважећи JPEG: недостаје SOI маркер",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

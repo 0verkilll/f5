@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>F5 imagefinder host</title>
+    <!-- Load the SHIPPED settings.js (defines F5_DEFAULTS) and imagefinder.js
+         (defines window.F5ImageFinder) — same files & order as the content_scripts
+         entry in manifest.json. These are plain (non-module) globals. -->
+    <script src="../../settings.js"></script>
+    <script src="../../imagefinder.js"></script>
+    <style>
+      /* Give elements a real rendered box so renderedLongestSide() reports a size
+         and the minSize filter behaves like it does on a live page. Most images
+         here point at non-loading URLs on purpose (we test URL derivation, not
+         pixels), so we force their box size with CSS. */
+      img {
+        width: 400px;
+        height: 300px;
+        display: block;
+      }
+      img.tiny {
+        width: 10px;
+        height: 10px;
+      }
+      #lightbox img {
+        width: 200px;
+        height: 150px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>imagefinder DOM fixture</h1>
+
+    <!-- (A) plain img -->
+    <img id="plain" src="https://example.com/images/plain.jpg" alt="plain" />
+
+    <!-- (B) img with srcset (multiple widths). Largest descriptor (1600w) wins. -->
+    <img
+      id="responsive"
+      src="https://cdn.example.com/img/small.jpg"
+      srcset="
+        https://cdn.example.com/img/small.jpg   400w,
+        https://cdn.example.com/img/medium.jpg  800w,
+        https://cdn.example.com/img/large.jpg  1600w
+      "
+      alt="responsive"
+    />
+
+    <!-- (C) img with a data-src lazy attribute holding the full-res original. -->
+    <img
+      id="lazy"
+      src="https://cdn.example.com/img/placeholder.jpg"
+      data-src="https://cdn.example.com/img/lazy-original.jpg"
+      alt="lazy"
+    />
+
+    <!-- (D) lightbox: <a href="/full/photo.jpg"><img src="/thumb/photo.jpg"> -->
+    <p id="lightbox">
+      <a href="https://gallery.example.com/full/photo.jpg">
+        <img id="lightboxImg" src="https://gallery.example.com/thumb/photo.jpg" alt="lightbox" />
+      </a>
+    </p>
+
+    <!-- (E) WordPress-style sized filename: photo-1024x768.jpg -> photo.jpg -->
+    <img
+      id="wordpress"
+      src="https://blog.example.com/wp-content/uploads/2026/06/photo-1024x768.jpg"
+      alt="wordpress"
+    />
+
+    <!-- (F) CDN url with resize params: ?w=300&h=200 -> stripped original -->
+    <img
+      id="cdn"
+      src="https://images.example.com/media/cat.jpg?w=300&h=200&q=80"
+      alt="cdn"
+    />
+
+    <!-- (G) tiny 10x10 img — must be dropped by minSize. Uses a real (loading)
+         source so naturalWidth is small too; CSS also forces a 10px box. -->
+    <img
+      id="tiny"
+      class="tiny"
+      src="https://icons.example.com/spacer.gif"
+      alt="tiny"
+    />
+
+    <script>
+      // Run the collector with the news-site targeting profile and stash results
+      // (minus the live DOM node, which can't cross the evaluate boundary) on
+      // window for the test to read.
+      window.__finderError = null;
+      try {
+        const raw = window.F5ImageFinder.collect({ minSize: 64, targetOriginals: true });
+        window.__candidates = raw.map((c) => ({
+          id: c.id,
+          displaySrc: c.displaySrc,
+          scanUrl: c.scanUrl,
+          candidates: c.candidates,
+          kind: c.kind,
+          width: c.width,
+          height: c.height,
+          // Tag which fixture element this came from so the test can target it,
+          // independent of collection order. Every captured <img> here has an id.
+          elId: (c.el && c.el.id) || "",
+          tagName: (c.el && c.el.tagName) || "",
+        }));
+        window.__defaultsTargetOriginals = F5_DEFAULTS.targetOriginals;
+        window.__defaultsMinSize = F5_DEFAULTS.minSize;
+      } catch (e) {
+        window.__finderError = String(e && e.stack || e);
+      }
+    </script>
+  </body>
+</html>

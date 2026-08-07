@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "butuh %d bit, kapasitas maksimal ing k=1 yaiku %d bit",
+      "empty_coefficients": "irisan koefisien ora kena kosong",
+      "empty_password": "sandhi ora kena kosong",
+      "header_embed_failed": "Gagal nyematkan header pesen: %v",
+      "insufficient_capacity": "pesen kegedhen kanggo kapasitas koefisien sing kasedhiya",
+      "insufficient_coefficients": "koefisien ora cukup sajrone penyematan: butuh %d, entuk %d",
+      "insufficient_header_coefficients": "koefisien sing bisa digunakake kanggo penyematan header ora cukup: butuh 32 bit, mung ditemokake %d koefisien sing bisa digunakake",
+      "invalid_code_word": "tembung kode ora kena kosong",
+      "invalid_coefficient_range": "Nilai koefisien metu saka kisaran sing valid (-2048 nganti 2047)",
+      "invalid_force_k": "ForceK ora valid: kudu 0 (otomatis) utawa 1-8",
+      "invalid_k_parameter": "Parameter k kudu ana ing antarane 1 lan 8",
+      "matrix_encode_failed": "Pengkodean matriks gagal kanggo tembung kode: %v",
+      "message_embed_failed": "Gagal nyematkan pesen: %v",
+      "message_too_large": "Ukuran pesen ngluwihi maksimal sing diidinake (8.388.607 byte)",
+      "nil_random_source": "sumber acak ora kena nol: gunakake InitializePRNG (sandhi) utawa wenehake RandomSource sing wis diunggulake",
+      "permutation_failed": "gagal ngasilake koefisien permutasi: %v"
+    },
+    "log": {
+      "capacity_calculated": "Kapasitas koefisien sing diitung",
+      "coefficient_modified": "Koefisien sing dimodifikasi",
+      "embed_complete": "Penyematan F5 rampung",
+      "embed_start": "Miwiti penyematan F5",
+      "header_embedded": "Judhul pesen sing wis disemat",
+      "k_selected": "Parameter k optimal dipilih",
+      "permutation_generated": "Koefisien permutasi sing diasilake",
+      "shrinkage_detected": "Penyusutan dideteksi, bit dipasang maneh"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "larik koefisien kosong",
+      "empty_password": "sandhi ora kena kosong",
+      "file_size_exceeds_max": "Ukuran berkas %d ngluwihi ukuran maksimal sing diidinake %d",
+      "incomplete_extraction": "Ekstraksi durung rampung: mung %d saka %d byte sing diekstrak",
+      "insufficient_coefficients": "koefisien sing ora cukup kanggo ekstraksi: butuh %d, entuk %d",
+      "invalid_coefficient_range": "Nilai koefisien %d ing indeks %d metu saka kisaran sing valid (-2048 nganti 2047)",
+      "invalid_file_size": "Ukuran berkas %d ing header ora valid (kudu positif lan &lt;= %d)",
+      "invalid_k_parameter": "parameter k %d ing njaba rentang sing valid [1, 8]",
+      "permutation_failed": "gagal ngasilake koefisien permutasi: %v"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "%d ビットが必要です。k=1 での最大容量は %d ビットです。",
+      "empty_coefficients": "係数スライスは空にできません",
+      "empty_password": "パスワードは空欄にできません",
+      "header_embed_failed": "メッセージヘッダーの埋め込みに失敗しました: %v",
+      "insufficient_capacity": "メッセージが利用可能な係数容量に対して大きすぎます",
+      "insufficient_coefficients": "埋め込み中に係数が足りません: %d 必要でしたが、%d しか得られませんでした",
+      "insufficient_header_coefficients": "ヘッダー埋め込みに使用できる係数が不足しています: 32 ビット必要ですが、使用可能な係数は %d 個しか見つかりません",
+      "invalid_code_word": "コードワードは空にできません",
+      "invalid_coefficient_range": "係数値が有効な範囲外です（-2048～2047）",
+      "invalid_force_k": "無効なForceK: 0（自動）または1～8である必要があります",
+      "invalid_k_parameter": "kパラメータは1から8の間でなければなりません",
+      "matrix_encode_failed": "コードワード %v のマトリックスエンコードに失敗しました",
+      "message_embed_failed": "メッセージの埋め込みに失敗しました: %v",
+      "message_too_large": "メッセージサイズが最大値（8,388,607 バイト）を超えています",
+      "nil_random_source": "ランダムソースはnilにできません: InitializePRNG(password)を使用するか、事前にシードされたRandomSourceを指定してください",
+      "permutation_failed": "係数順列の生成に失敗しました: %v"
+    },
+    "log": {
+      "capacity_calculated": "係数容量を計算しました",
+      "coefficient_modified": "係数修正",
+      "embed_complete": "F5埋め込み完了",
+      "embed_start": "F5 埋め込みを開始",
+      "header_embedded": "メッセージヘッダーが埋め込まれました",
+      "k_selected": "最適なkパラメータが選択されました",
+      "permutation_generated": "生成された係数順列",
+      "shrinkage_detected": "収縮が検出されました。ビットを再埋め込みます。"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "係数配列が空です",
+      "empty_password": "パスワードは空欄にできません",
+      "file_size_exceeds_max": "ファイルサイズ %d が最大許容サイズ %d を超えています",
+      "incomplete_extraction": "抽出が不完全です: %d バイト中 %d バイトのみが抽出されました",
+      "insufficient_coefficients": "抽出に使用できる係数が不足しています: %d 必要、%d 取得済み",
+      "invalid_coefficient_range": "インデックス %d の係数値 %d は有効範囲外です (-2048 ～ 2047)",
+      "invalid_file_size": "ヘッダー内のファイル サイズ %d が無効です (正の値で、%d 以下である必要があります)",
+      "invalid_k_parameter": "kパラメータ%dが有効範囲[1, 8]外です",
+      "permutation_failed": "係数順列の生成に失敗しました: %v"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>F5 Scanner — Page images</title>
+    <link rel="stylesheet" href="gallery.css" />
+  </head>
+  <body>
+    <!-- Header: title, scanned page URL, timestamp, summary count chips.
+         Populated by gallery.js from the stored ScanRecord. -->
+    <header class="gx-header">
+      <div class="gx-title-row">
+        <h1 class="gx-title">
+          <span class="gx-brand">F5 Scanner</span> — Page images
+        </h1>
+        <a id="gx-page-url" class="gx-page-url" target="_blank" rel="noreferrer"></a>
+        <span id="gx-ts" class="gx-ts"></span>
+      </div>
+      <div id="gx-chips" class="gx-chips"></div>
+    </header>
+
+    <!-- Filter / sort / search toolbar. Hidden until there is a record to show. -->
+    <div id="gx-toolbar" class="gx-toolbar" hidden>
+      <div id="gx-filters" class="gx-filters"></div>
+      <span class="gx-spacer"></span>
+      <input
+        id="gx-search"
+        class="gx-search"
+        type="search"
+        placeholder="Filter by URL…"
+        autocomplete="off"
+      />
+      <select id="gx-sort" class="gx-sort" title="Sort images">
+        <option value="severity">Sort: severity</option>
+        <option value="size">Sort: file size</option>
+        <option value="dims">Sort: dimensions</option>
+        <option value="struct">Sort: struct score</option>
+      </select>
+    </div>
+
+    <!-- The thumbnail grid (or empty state) is rendered into here. -->
+    <main id="gx-main"></main>
+
+    <!-- Detail modal. Hidden by default; gx-modal-body is filled on card click. -->
+    <div id="gx-overlay" class="gx-overlay" hidden>
+      <div id="gx-modal" class="gx-modal" role="dialog" aria-modal="true">
+        <div class="gx-modal-head">
+          <span id="gx-modal-title" class="gx-modal-title"></span>
+          <span id="gx-modal-x" class="gx-modal-x" title="Close (Esc)">✕</span>
+        </div>
+        <div class="gx-modal-body">
+          <div id="gx-preview" class="gx-preview"></div>
+          <div id="gx-fields" class="gx-fields"></div>
+        </div>
+        <div id="gx-modal-actions" class="gx-modal-actions"></div>
+      </div>
+    </div>
+
+    <script src="gallery.js"></script>
+  </body>
+</html>

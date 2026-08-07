@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "potrebno je %d bitova, maksimalni kapacitet pri k=1 je %d bitova",
+      "empty_coefficients": "koeficijentni dio ne može biti prazan",
+      "empty_password": "lozinka ne može biti prazna",
+      "header_embed_failed": "nije uspjelo ugrađivanje zaglavlja poruke: %v",
+      "insufficient_capacity": "poruka prevelika za raspoloživi kapacitet koeficijenata",
+      "insufficient_coefficients": "nedovoljni koeficijenti tijekom ugrađivanja: potrebno %d, dobiveno %d",
+      "insufficient_header_coefficients": "nedovoljno upotrebljivih koeficijenata za ugradnju zaglavlja: potrebno 32 bita, pronađeno je samo %d upotrebljivih koeficijenata",
+      "invalid_code_word": "kodna riječ ne može biti prazna",
+      "invalid_coefficient_range": "Vrijednost koeficijenta izvan valjanog raspona (-2048 do 2047)",
+      "invalid_force_k": "nevažeći ForceK: mora biti 0 (automatski) ili 1-8",
+      "invalid_k_parameter": "Parametar k mora biti između 1 i 8",
+      "matrix_encode_failed": "Kodiranje matrice nije uspjelo za kodnu riječ: %v",
+      "message_embed_failed": "nije uspjelo ugrađivanje poruke: %v",
+      "message_too_large": "veličina poruke premašuje maksimalno dopuštenu veličinu (8.388.607 bajtova)",
+      "nil_random_source": "slučajni izvor ne može biti nil: koristite InitializePRNG(lozinka) ili navedite unaprijed postavljeni RandomSource",
+      "permutation_failed": "nije uspjelo generiranje permutacije koeficijenata: %v"
+    },
+    "log": {
+      "capacity_calculated": "Izračunati koeficijent kapaciteta",
+      "coefficient_modified": "Koeficijent modificiran",
+      "embed_complete": "Ugradnja F5 završena",
+      "embed_start": "Početak ugrađivanja F5",
+      "header_embedded": "Ugrađeno zaglavlje poruke",
+      "k_selected": "Odabrani optimalni k-parametar",
+      "permutation_generated": "Generirana permutacija koeficijenata",
+      "shrinkage_detected": "Otkriveno skupljanje, bit za ponovno ugrađivanje"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "niz koeficijenata je prazan",
+      "empty_password": "lozinka ne može biti prazna",
+      "file_size_exceeds_max": "Veličina datoteke %d premašuje maksimalnu dopuštenu veličinu %d",
+      "incomplete_extraction": "ekstrakcija nepotpuna: ekstrahirano je samo %d od %d bajtova",
+      "insufficient_coefficients": "nedovoljno upotrebljivih koeficijenata za ekstrakciju: potrebno %d, dobiveno %d",
+      "invalid_coefficient_range": "Vrijednost koeficijenta %d na indeksu %d je izvan valjanog raspona (-2048 do 2047)",
+      "invalid_file_size": "nevažeća veličina datoteke %d u zaglavlju (mora biti pozitivna i &lt;= %d)",
+      "invalid_k_parameter": "k parametar %d izvan valjanog raspona [1, 8]",
+      "permutation_failed": "nije uspjelo generiranje permutacije koeficijenata: %v"
+    }
+  }
+}

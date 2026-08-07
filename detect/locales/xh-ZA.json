@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "Ixabiso le-beta lingaphandle koluhlu (kufuneka libe ngu-0-1)",
+      "calibration_failed": "Ulungelelwaniso lwee-QF ezininzi aluphumelelanga",
+      "crop_too_large": "isayizi yesityalo i-%d inkulu kakhulu kwi-%dx%d yomfanekiso",
+      "decode_failed": "ayiphumelelanga ukucacisa umfanekiso weJPEG",
+      "empty_histogram": "histogram ayinadatha",
+      "encoder_quality_failed": "ayiphumelelanga ukuseta umgangatho we-encoder",
+      "encoding_failed": "Ufakelo lweekhowudi kwiJPEG aluphumelelanga",
+      "extraction_failed": "ayiphumelelanga ukukhupha i-DCT coefficients",
+      "final_quality_out_of_range": "umgangatho wokugqibela ngaphandle koluhlu (kufuneka ube yi-1-100)",
+      "invalid_beta": "ixabiso le-beta alikho kuluhlu olusebenzayo [0, 1]",
+      "invalid_dimensions": "imilinganiselo yemifanekiso engasebenziyo",
+      "invalid_dimensions_or_channels": "imilinganiselo engasebenziyo okanye imijelo",
+      "invalid_quality": "umgangatho uphume kuluhlu olusebenzayo [1, 100]",
+      "invalid_result": "ubalo luvelise iziphumo zamanani ezingasebenziyo",
+      "matrix_k_range": "Umatriki k kufuneka ibe phakathi kuka-1 no-9",
+      "negative_crop_size": "ubungakanani besityalo abunakubi",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "idatha ye-pixel ayikho",
+      "nil_rgb_pixels": "Idatha ye-pixel ye-RGB ayikho",
+      "nil_ycbcr_pixels": "Idatha ye-pixel ye-YCbCr ayikho",
+      "no_quality_factors": "akukho mgangatho unikiweyo wolungelelwaniso",
+      "not_baseline_jpeg": "hayi iJPEG esisiseko: F5 steganalysis ifuna iJPEG yesiseko (SOF0)",
+      "panic_in_analyze": "kwenzeke impazamo engalindelekanga ngexesha lohlalutyo",
+      "panic_in_detect": "kwenzeke imposiso engalindelekanga ngexesha lokubhaqwa",
+      "panic_recovered": "impazamo ebingalindelekanga ifunyenwe",
+      "pixel_length_mismatch": "ubude bedatha yephikseli %d ayifani ne %d elindelekileyo yomfanekiso we %dx%d",
+      "quality_range": "umgangatho kufuneka ube phakathi kwe-1 kunye ne-100",
+      "stego_quality_out_of_range": "umgangatho we-stego ngaphandle koluhlu (kufuneka ube ngu-1-100)",
+      "test_quality_out_of_range": "umgangatho wovavanyo ungaphandle koluhlu (kufuneka ube yi-1-100)",
+      "unknown": "kwenzeke imposiso engaziwayo",
+      "validation_failed": "ukuqinisekiswa kwegalelo kusilele"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "kusilele ukusebenzisa isihluzo sobumnyama",
+      "convert_to_rgb_failed": "ayiphumelelanga ukuguqulela kwisithuba sombala we-RGB",
+      "convert_to_ycbcr_failed": "ayiphumelelanga ukuguqulela kwisithuba sombala we-YCbCr",
+      "crop_image_failed": "ayiphumelelanga ukunqampuna umfanekiso",
+      "decode_stego_image_failed": "Ayiphumelelanga ukucacisa umfanekiso we-stego",
+      "estimate_beta_failed": "ayiphumelelanga ukuqikelela ixabiso le-beta",
+      "estimate_cover_histogram_failed": "ayiphumelelanga ukuqikelela histogram yoqweqwe",
+      "extract_cover_coefficients_failed": "ayiphumelelanga ukukhupha i-coefficients yesigqubuthelo",
+      "extract_stego_coefficients_failed": "ayiphumelelanga ukukhupha i-stego coefficients",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "Ayiphumelelanga ukuphinda ucinezele umfanekiso"
+    },
+    "validation": {
+      "dimension_overflow": "ukuphuphuma komlinganiselo: %dx %d iyakugqitha inani elipheleleyo elipheleleyo",
+      "dimension_too_large": "%s idimension %d igqithile kwixabiso eliphezulu elivumelekileyo le-%d",
+      "image_empty": "idatha yomfanekiso ayinanto",
+      "image_nil": "idatha yomfanekiso ayikho",
+      "image_too_large": "ubungakanani bomfanekiso %d bugqitha ubukhulu obuvunyelweyo beebyte ze-%d",
+      "image_too_small": "ubungakanani bomfanekiso %d bungaphantsi kobungakanani obufunekayo be %d bytes",
+      "invalid_beta_value": "Ubalo lwe-beta luvelise iziphumo ezingasebenziyo (NaN okanye i-Inf)",
+      "invalid_channels": "Isibalo sesitishi esingasebenziyo: %d (kufuneka ibe ntle)",
+      "invalid_confidence": "Ubalo lokuzithemba luvelise iziphumo ezingasebenziyo (NaN okanye i-Inf)",
+      "invalid_epsilon": "ixabiso le-epsilon elingasebenziyo: %v (kufuneka libe nesiphelo kwaye libe kuluhlu [0, 1])",
+      "invalid_message_length": "Ubalo lobude bomyalezo luvelise isiphumo esingasebenziyo (esingalunganga okanye i-NaN/Inf)",
+      "missing_eoi": "iJPEG engasebenziyo: isiphawuli se-EOI esilahlekileyo",
+      "missing_soi": "iJPEG engasebenziyo: isiphawuli seSOI esilahlekileyo",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

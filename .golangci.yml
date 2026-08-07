@@ -1,0 +1,120 @@
+version: "2"
+
+run:
+  timeout: 5m
+
+linters:
+  default: none
+  enable:
+    - errcheck        # Unchecked errors must be handled.
+    - govet           # Reports suspicious constructs.
+    - ineffassign     # Detect ineffectual assignments.
+    - staticcheck     # go vet on steroids.
+    - unused          # Unused constants, variables, functions, types.
+    - misspell        # Misspelled English words in comments.
+    - revive          # Fast, configurable style linter.
+    - gosec           # Security checker (gosec rules).
+    - gocritic        # Highly extensible diagnostics.
+    - unconvert       # Unnecessary type conversions.
+    - unparam         # Unused function parameters.
+    - prealloc        # Slice declarations that could be preallocated.
+    - copyloopvar     # Pointers to enclosing loop variables.
+    - errorlint       # Correct errors.Is/As/wrapping usage (extract sentinels).
+    - exhaustive      # Exhaustive enum switches (internal/valid Reason, verdicts).
+    - goheader        # Enforce the MIT license header on every file.
+    - forbidigo       # Ban panic/unsafe/os.Exit in library code.
+
+  settings:
+    errcheck:
+      check-type-assertions: true
+      check-blank: true
+      # Writes to stdout/stderr via the fmt.Fprint family are conventionally
+      # unchecked in command-line front ends; their errors are not actionable.
+      exclude-functions:
+        - fmt.Fprint
+        - fmt.Fprintf
+        - fmt.Fprintln
+
+    govet:
+      enable-all: true
+
+    revive:
+      rules:
+        - name: exported
+          arguments:
+            - "checkPrivateReceivers"
+            - "sayRepetitiveInsteadOfStutters"
+
+    gosec:
+      excludes:
+        - G404  # Weak RNG: SHA1PRNG is required for f5.jar parity, not for security.
+
+    gocritic:
+      enabled-tags:
+        - diagnostic
+        - style
+        - performance
+        - experimental
+        - opinionated
+      settings:
+        hugeParam:
+          # Bubble Tea models are passed by value by framework design; raise the
+          # threshold above a typical model so that idiom is not flagged, while
+          # genuinely large value params (e.g. [64]int = 512B) still are.
+          sizeThreshold: 128
+
+    exhaustive:
+      default-signifies-exhaustive: true
+
+    forbidigo:
+      analyze-types: true
+      forbid:
+        - pattern: '^panic$'
+          msg: "library code must return errors, not panic"
+        - pattern: '^os\.Exit$'
+          msg: "library code must not call os.Exit"
+        - pattern: '^unsafe\.'
+          msg: "unsafe is banned (TinyGo/WASM safety)"
+
+    goheader:
+      template: |-
+        Copyright 2026 0verkilll
+        SPDX-License-Identifier: MIT
+
+  exclusions:
+    rules:
+      # Test files: gosec heuristics misfire on test inputs ("hardcoded
+      # credentials", "integer overflow"); test helpers take unused params;
+      # tests legitimately use panic/os.Exit-adjacent patterns and t.Fatal.
+      - path: _test\.go
+        linters:
+          - gosec
+          - unparam
+          - forbidigo
+          - prealloc
+
+      # Example test files are verbose by design.
+      - path: _example_test\.go
+        linters:
+          - revive
+
+      # Runnable commands (package main) legitimately call os.Exit on error; the
+      # forbidigo os.Exit ban targets importable library code only.
+      - path: examples/
+        linters:
+          - forbidigo
+      - path: cmd/
+        linters:
+          - forbidigo
+
+formatters:
+  enable:
+    - gofmt
+    - goimports
+  settings:
+    goimports:
+      # Trailing slash is required: without it this prefix also matches the
+      # external f5core/f5prng/f5matrix/f5coefficient modules and mis-groups
+      # them as local. With it, only this module's own sub-packages match.
+      local-prefixes:
+        - github.com/0verkilll/f5/

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "beta vrednost izven območja (mora biti 0–1)",
+      "calibration_failed": "kalibracija več QF ni uspela",
+      "crop_too_large": "Velikost obreza %d je prevelika za sliko %dx%d",
+      "decode_failed": "ni uspelo dekodirati slike JPEG",
+      "empty_histogram": "histogram ne vsebuje podatkov",
+      "encoder_quality_failed": "ni uspelo nastaviti kakovosti kodirnika",
+      "encoding_failed": "Kodiranje JPEG ni uspelo",
+      "extraction_failed": "ni uspelo izluščiti koeficientov DCT",
+      "final_quality_out_of_range": "končna kakovost izven obsega (mora biti 1–100)",
+      "invalid_beta": "beta vrednost je izven veljavnega območja [0, 1]",
+      "invalid_dimensions": "neveljavne dimenzije slike",
+      "invalid_dimensions_or_channels": "neveljavne dimenzije ali kanali",
+      "invalid_quality": "faktor kakovosti je izven veljavnega območja [1, 100]",
+      "invalid_result": "izračun je dal neveljaven numerični rezultat",
+      "matrix_k_range": "matrika k mora biti med 1 in 9",
+      "negative_crop_size": "velikost pridelka ne more biti negativna",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "podatki o pikslih so nič",
+      "nil_rgb_pixels": "Podatki o slikovnih pikah RGB so nični",
+      "nil_ycbcr_pixels": "Podatki o slikovnih pikah YCbCr so nični",
+      "no_quality_factors": "za kalibracijo niso navedeni dejavniki kakovosti",
+      "not_baseline_jpeg": "ni osnovni JPEG: stegoanaliza F5 zahteva osnovni JPEG (SOF0)",
+      "panic_in_analyze": "med analizo je prišlo do nepričakovane napake",
+      "panic_in_detect": "med zaznavanjem je prišlo do nepričakovane napake",
+      "panic_recovered": "odkrita je bila nepričakovana napaka",
+      "pixel_length_mismatch": "Dolžina podatkov slikovnih pik %d se ne ujema s pričakovano %d za sliko %dx%d",
+      "quality_range": "kakovost mora biti med 1 in 100",
+      "stego_quality_out_of_range": "kakovost stego izven dosega (mora biti 1–100)",
+      "test_quality_out_of_range": "kakovost testa izven območja (mora biti 1–100)",
+      "unknown": "prišlo je do neznane napake",
+      "validation_failed": "Preverjanje vnosa ni uspelo"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "Filtra zameglitve ni bilo mogoče uporabiti",
+      "convert_to_rgb_failed": "Pretvorba v barvni prostor RGB ni uspela",
+      "convert_to_ycbcr_failed": "Pretvorba v barvni prostor YCbCr ni uspela",
+      "crop_image_failed": "obrezovanje slike ni uspelo",
+      "decode_stego_image_failed": "Dekodiranje stego slike ni uspelo",
+      "estimate_beta_failed": "ni uspelo oceniti vrednosti beta",
+      "estimate_cover_histogram_failed": "histograma kritja ni bilo mogoče oceniti",
+      "extract_cover_coefficients_failed": "koeficientov kritja ni bilo mogoče izluščiti",
+      "extract_stego_coefficients_failed": "ni uspelo izluščiti stego koeficientov",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "slike ni bilo mogoče ponovno stisniti"
+    },
+    "validation": {
+      "dimension_overflow": "Prelivanje dimenzije: %dx %d bi preseglo največjo celoštevilčno vrednost",
+      "dimension_too_large": "%s dimenzija %d presega največjo dovoljeno vrednost %d",
+      "image_empty": "podatki o sliki so prazni",
+      "image_nil": "podatki o sliki so nični",
+      "image_too_large": "Velikost slike %d presega največjo dovoljeno velikost %d bajtov",
+      "image_too_small": "Velikost slike %d je pod minimalno zahtevano velikostjo %d bajtov",
+      "invalid_beta_value": "beta izračun je dal neveljaven rezultat (NaN ali Inf)",
+      "invalid_channels": "neveljavno število kanalov: %d (mora biti pozitivno)",
+      "invalid_confidence": "Izračun zaupanja je dal neveljaven rezultat (NaN ali Inf)",
+      "invalid_epsilon": "neveljavna vrednost epsilona: %v (mora biti končna in v območju [0, 1])",
+      "invalid_message_length": "Izračun dolžine sporočila je dal neveljaven rezultat (negativen ali NaN/Inf)",
+      "missing_eoi": "neveljaven JPEG: manjka oznaka EOI",
+      "missing_soi": "neveljaven JPEG: manjka označevalec SOI",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}

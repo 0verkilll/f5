@@ -1,0 +1,41 @@
+# Binaries and build output
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+bin/
+dist/
+build/
+out/
+# The cmd/f5 binary when built with a bare `go build ./cmd/f5` at the repo root.
+/f5
+
+# Test / coverage / profiling artifacts
+*.out
+*.cover
+*.coverprofile
+coverage.*
+*.prof
+*.pprof
+testdata/fuzz/
+
+# Go workspace: dev-only, must never be published.
+go.work
+go.work.sum
+
+# Module cache leftovers
+vendor/
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+.DS_Store
+
+# Agent OS / local tooling
+.agent-os/
+.claude/

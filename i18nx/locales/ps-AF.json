@@ -1,0 +1,45 @@
+{
+  "f5messageembed": {
+    "error": {
+      "capacity_details": "%d بټونو ته اړتیا ده، په k=1 کې اعظمي ظرفیت %d بټونو دی",
+      "empty_coefficients": "د ضریب سلائس خالي نه شي پاتې کېدای",
+      "empty_password": "پټنوم تش نه شي پاتې کېدای",
+      "header_embed_failed": "د پیغام سرلیک په ځای کولو کې پاتې راغی: %v",
+      "insufficient_capacity": "پیغام د شته ضریب ظرفیت لپاره ډیر لوی دی",
+      "insufficient_coefficients": "د ځای پر ځای کولو پرمهال ناکافي ضریبونه: %d ته اړتیا ده، %d ترلاسه کړ",
+      "insufficient_header_coefficients": "د سرلیک د ځای پر ځای کولو لپاره ناکافي کارول کېدونکي کوفیفینټونه: 32 بټونو ته اړتیا ده، یوازې %d کارول کېدونکي کوفیفینټونه وموندل شول",
+      "invalid_code_word": "د کوډ کلمه خالي نه شي پاتې کېدای",
+      "invalid_coefficient_range": "د ضریب ارزښت د اعتبار وړ حد څخه بهر (-۲۰۴۸ څخه تر ۲۰۴۷ پورې)",
+      "invalid_force_k": "ناباوره ForceK: باید 0 (اتومات) یا 1-8 وي",
+      "invalid_k_parameter": "د k پیرامیټر باید د ۱ او ۸ ترمنځ وي",
+      "matrix_encode_failed": "د کوډ کلمې لپاره د میټریکس کوډ کول ناکام شول: %v",
+      "message_embed_failed": "د پیغام په ځای کولو کې پاتې راغی: %v",
+      "message_too_large": "د پیغام اندازه د اعظمي حد څخه زیاته ده (۸،۳۸۸،۶۰۷ بایټس)",
+      "nil_random_source": "ناڅاپي سرچینه صفر نشي کیدی: د پیل کولو لپاره PRNG(پاسورډ) وکاروئ یا مخکې له مخکې تخم شوی ناڅاپي سرچینه چمتو کړئ",
+      "permutation_failed": "د ضریب بدلولو په رامینځته کولو کې پاتې راغی: %v"
+    },
+    "log": {
+      "capacity_calculated": "د ضریب ظرفیت محاسبه شوی",
+      "coefficient_modified": "د ضریب تعدیل شوی",
+      "embed_complete": "د F5 ځای پر ځای کول بشپړ شول",
+      "embed_start": "د F5 ایمبیډینګ پیل کول",
+      "header_embedded": "د پیغام سرلیک ځای پر ځای شوی",
+      "k_selected": "غوره k پیرامیټر غوره شوی",
+      "permutation_generated": "د ضریب بدلول رامنځته شول",
+      "shrinkage_detected": "انقباض کشف شو، بټ بیا ځای پر ځای کول"
+    }
+  },
+  "f5messageextract": {
+    "error": {
+      "empty_coefficients": "د ضریب صف خالي دی",
+      "empty_password": "پټنوم تش نه شي پاتې کېدای",
+      "file_size_exceeds_max": "د فایل اندازه %d د اعظمي اجازه ورکړل شوي اندازې %d څخه لوړه ده",
+      "incomplete_extraction": "استخراج بشپړ نه دی: یوازې د %d بایټونو څخه %d استخراج شوي",
+      "insufficient_coefficients": "د استخراج لپاره ناکافي کارول کېدونکي ضریبونه: %d ته اړتیا ده، %d ترلاسه کړ",
+      "invalid_coefficient_range": "د %d ضریب ارزښت په %d شاخص کې د اعتبار وړ حد څخه بهر دی (-2048 څخه تر 2047 پورې)",
+      "invalid_file_size": "په سرۍ کې د فایل ناسم اندازه %d ده (باید مثبت وي او &lt;= %d وي)",
+      "invalid_k_parameter": "د k پیرامیټر %d د اعتبار وړ حد څخه بهر [1, 8]",
+      "permutation_failed": "د ضریب بدلولو په رامینځته کولو کې پاتې راغی: %v"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "steganalysis": {
+    "calibration": {
+      "error": {
+        "beta_out_of_range": "beta value out of range (must be 0-1)",
+        "empty_histograms": "histogram contains no data",
+        "final_quality_out_of_range": "final quality out of range (must be 1-100)",
+        "no_quality_factors": "no quality factors provided for calibration",
+        "stego_quality_out_of_range": "stego quality out of range (must be 1-100)",
+        "test_quality_out_of_range": "test quality out of range (must be 1-100)"
+      },
+      "pipeline": {
+        "apply_blur_failed": "failed to apply blur",
+        "convert_to_rgb_failed": "failed to convert to RGB",
+        "convert_to_ycbcr_failed": "failed to convert to YCbCr",
+        "crop_image_failed": "failed to crop image",
+        "decode_stego_image_failed": "failed to decode stego image",
+        "extract_cover_coefficients_failed": "failed to extract cover coefficients",
+        "intermediate_compress_failed": "failed to compress with test quality",
+        "intermediate_decode_failed": "failed to decode intermediate JPEG",
+        "recompress_failed": "failed to recompress image"
+      }
+    },
+    "codec": {
+      "error": {
+        "coeff_extraction_failed": "coefficient extraction failed",
+        "crop_size_too_large": "crop size too large",
+        "crop_too_large_for_dimensions": "crop size too large for image dimensions",
+        "decode_failed": "JPEG decode failed",
+        "dimension_overflow": "dimension overflow",
+        "encoder_quality_failed": "failed to set encoder quality",
+        "encoding_failed": "JPEG encoding failed",
+        "epsilon_nan_or_inf": "epsilon is NaN or Inf",
+        "epsilon_out_of_range": "epsilon out of range [0, 1]",
+        "height_exceeds_maximum": "height exceeds maximum",
+        "invalid_channels": "invalid channels",
+        "invalid_dimensions": "invalid image dimensions",
+        "invalid_dimensions_or_channels": "invalid dimensions or channels",
+        "negative_crop_size": "negative crop size",
+        "nil_encoder": "encoder is nil",
+        "nil_pixel_data": "nil pixel data",
+        "nil_rgb_pixels": "nil RGB pixels",
+        "nil_ycbcr_pixels": "nil YCbCr pixels",
+        "not_baseline": "not a baseline JPEG",
+        "pixel_buffer_length_mismatch": "pixel buffer length mismatch",
+        "pixel_count_exceeds_maximum": "pixel count exceeds maximum",
+        "quality_out_of_range": "quality out of range [1, 100]",
+        "width_exceeds_maximum": "width exceeds maximum"
+      }
+    },
+    "error": {
+      "beta_out_of_range": "مقدار بتا خارج از محدوده است (باید بین ۰ تا ۱ باشد)",
+      "calibration_failed": "کالیبراسیون چند QF ناموفق بود",
+      "crop_too_large": "اندازه برش %d برای تصویر %dx%d خیلی بزرگ است.",
+      "decode_failed": "رمزگشایی تصویر JPEG انجام نشد.",
+      "empty_histogram": "هیستوگرام حاوی هیچ داده‌ای نیست",
+      "encoder_quality_failed": "تنظیم کیفیت رمزگذار ناموفق بود",
+      "encoding_failed": "رمزگذاری JPEG ناموفق بود",
+      "extraction_failed": "ضرایب DCT استخراج نشد",
+      "final_quality_out_of_range": "کیفیت نهایی خارج از محدوده (باید ۱-۱۰۰ باشد)",
+      "invalid_beta": "مقدار بتا خارج از محدوده معتبر [0، 1] است",
+      "invalid_dimensions": "ابعاد تصویر نامعتبر",
+      "invalid_dimensions_or_channels": "ابعاد یا کانال‌های نامعتبر",
+      "invalid_quality": "ضریب کیفیت خارج از محدوده معتبر است [1، 100]",
+      "invalid_result": "محاسبه نتیجه عددی نامعتبر تولید کرد",
+      "matrix_k_range": "ماتریس k باید بین ۱ و ۴ باشد",
+      "negative_crop_size": "اندازه محصول نمی‌تواند منفی باشد",
+      "nil_encoder": "JPEG encoder is not available",
+      "nil_pixel_data": "داده‌های پیکسل صفر است",
+      "nil_rgb_pixels": "داده‌های پیکسل RGB صفر است",
+      "nil_ycbcr_pixels": "داده‌های پیکسل YCbCr صفر است",
+      "no_quality_factors": "هیچ فاکتور کیفیتی برای کالیبراسیون ارائه نشده است",
+      "not_baseline_jpeg": "JPEG پایه نیست: نهان‌کاوی F5 به JPEG پایه نیاز دارد (SOF0)",
+      "panic_in_analyze": "یک خطای غیرمنتظره در طول تجزیه و تحلیل رخ داد",
+      "panic_in_detect": "یک خطای غیرمنتظره هنگام تشخیص رخ داد",
+      "panic_recovered": "یک خطای غیرمنتظره بازیابی شد",
+      "pixel_length_mismatch": "طول داده پیکسل %d با %d مورد انتظار برای تصویر %dx%d مطابقت ندارد.",
+      "quality_range": "کیفیت باید بین ۱ تا ۱۰۰ باشد",
+      "stego_quality_out_of_range": "کیفیت استگو خارج از محدوده است (باید ۱-۱۰۰ باشد)",
+      "test_quality_out_of_range": "کیفیت آزمایش خارج از محدوده (باید ۱-۱۰۰ باشد)",
+      "unknown": "خطای ناشناخته‌ای رخ داده است",
+      "validation_failed": "اعتبارسنجی ورودی ناموفق بود"
+    },
+    "estimator": {
+      "error": {
+        "empty_histograms": "histogram contains no data",
+        "matrix_k_out_of_range": "matrix k must be between 1 and 9"
+      },
+      "pipeline": {
+        "error_at_step": "estimator pipeline error at %s",
+        "error_at_step_with_cause": "estimator pipeline error at %s: %s"
+      }
+    },
+    "pipeline": {
+      "apply_blur_failed": "فیلتر تاری اعمال نشد",
+      "convert_to_rgb_failed": "تبدیل به فضای رنگی RGB ناموفق بود",
+      "convert_to_ycbcr_failed": "تبدیل به فضای رنگی YCbCr ناموفق بود.",
+      "crop_image_failed": "برش تصویر انجام نشد",
+      "decode_stego_image_failed": "رمزگشایی تصویر استگو ناموفق بود",
+      "estimate_beta_failed": "مقدار بتا را تخمین نزدند",
+      "estimate_cover_histogram_failed": "در تخمین هیستوگرام پوشش ناموفق بود",
+      "extract_cover_coefficients_failed": "ضرایب پوشش استخراج نشد",
+      "extract_stego_coefficients_failed": "ضرایب استگو استخراج نشدند",
+      "intermediate_compress_failed": "failed to compress intermediate image during calibration",
+      "intermediate_decode_failed": "failed to decode intermediate image during calibration",
+      "recompress_failed": "فشرده‌سازی مجدد تصویر ناموفق بود"
+    },
+    "validation": {
+      "dimension_overflow": "سرریز بُعد: %dx %d از حداکثر مقدار صحیح تجاوز می‌کند",
+      "dimension_too_large": "بعد %s، %d از حداکثر مقدار مجاز %d تجاوز می‌کند.",
+      "image_empty": "اطلاعات تصویر خالی است",
+      "image_nil": "داده‌های تصویر صفر است",
+      "image_too_large": "اندازه تصویر %d از حداکثر اندازه مجاز %d بایت تجاوز می‌کند.",
+      "image_too_small": "اندازه تصویر %d کمتر از حداقل اندازه مورد نیاز %d بایت است",
+      "invalid_beta_value": "محاسبه بتا نتیجه نامعتبر (NaN یا Inf) تولید کرد",
+      "invalid_channels": "تعداد کانال نامعتبر: %d (باید مثبت باشد)",
+      "invalid_confidence": "محاسبه‌ی اطمینان، نتیجه‌ی نامعتبر (NaN یا Inf) تولید کرد.",
+      "invalid_epsilon": "مقدار اپسیلون نامعتبر: %v (باید متناهی و در بازه [0، 1] باشد)",
+      "invalid_message_length": "محاسبه طول پیام نتیجه نامعتبر (منفی یا NaN/Inf) تولید کرد.",
+      "missing_eoi": "JPEG نامعتبر: نشانگر EOI وجود ندارد",
+      "missing_soi": "JPEG نامعتبر: نشانگر SOI وجود ندارد",
+      "pixel_count_too_large": "total pixel count %d exceeds maximum allowed %d"
+    },
+    "warning": {
+      "high_beta_variance": "per-mode beta estimates show high variance (CV=%.2f) — message length estimate uses minimum per-mode beta for improved accuracy",
+      "insufficient_coefficients": "quality factor %d is too low for F5 steganography — insufficient non-zero AC coefficients for meaningful analysis",
+      "quality_high": "quality factor %d is too high for reliable calibration (Q\u003e91) — near-lossless compression limits statistical signal",
+      "quality_low": "quality factor %d is below the reliable range (Q=60-91) — detection may be less accurate",
+      "quality_unknown": "quality factor could not be detected — results should be treated with caution",
+      "quality_very_low": "quality factor %d is well below the reliable range (Q=60-91) — detection accuracy is significantly reduced"
+    }
+  }
+}
